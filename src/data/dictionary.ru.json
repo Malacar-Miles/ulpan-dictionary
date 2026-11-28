@@ -1870,6 +1870,30 @@
     },
     "word-610": {
       "meaning": "точно, именно. О времени — ровно: בשעה שלוש בדיוק — ровно в три часа."
+    },
+    "word-611": {
+      "meaning": "предпочитать"
+    },
+    "word-612": {
+      "meaning": "полный, совершенный. В ответ на מה נשמע? (как дела?) говорят בסדר גמור (бесэ́дер гаму́р) — всё отлично."
+    },
+    "word-613": {
+      "meaning": "голодный"
+    },
+    "word-614": {
+      "meaning": "конечно, наверняка"
+    },
+    "word-615": {
+      "meaning": "рис"
+    },
+    "word-616": {
+      "meaning": "кетчуп"
+    },
+    "word-617": {
+      "meaning": "газированная вода, содовая"
+    },
+    "word-618": {
+      "meaning": "тогда, в то время; в таком случае"
     }
   },
   "lexemes": {
@@ -9124,6 +9148,92 @@
       "forms": {
         "fixed": {
           "pronunciations": ["бедию́к"]
+        }
+      }
+    },
+    "word-611": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhаади́ф"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["маади́ф"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["маадифа́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["маадифи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["маадифо́т"]
+        }
+      }
+    },
+    "word-612": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["гаму́р"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["гмура́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["гмури́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["гмуро́т"]
+        }
+      }
+    },
+    "word-613": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["раэ́в"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["реэва́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["реэви́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["реэво́т"]
+        }
+      }
+    },
+    "word-614": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["бе́тах"]
+        }
+      }
+    },
+    "word-615": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["о́рез"]
+        }
+      }
+    },
+    "word-616": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ке́чоп"]
+        }
+      }
+    },
+    "word-617": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["со́да"]
+        }
+      }
+    },
+    "word-618": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["аз"]
         }
       }
     }

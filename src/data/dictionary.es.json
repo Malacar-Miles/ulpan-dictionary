@@ -1870,6 +1870,30 @@
     },
     "word-610": {
       "meaning": "exactamente, precisamente. Al indicar la hora significa «en punto»: בשעה שלוש בדיוק — a las tres en punto."
+    },
+    "word-611": {
+      "meaning": "preferir"
+    },
+    "word-612": {
+      "meaning": "completo, total. A la pregunta מה נשמע? (¿qué tal?) se puede responder בסדר גמור (beséder gamúr): todo muy bien."
+    },
+    "word-613": {
+      "meaning": "hambriento, con hambre"
+    },
+    "word-614": {
+      "meaning": "claro, seguramente"
+    },
+    "word-615": {
+      "meaning": "arroz"
+    },
+    "word-616": {
+      "meaning": "kétchup"
+    },
+    "word-617": {
+      "meaning": "agua con gas, soda"
+    },
+    "word-618": {
+      "meaning": "entonces, en aquel momento; en ese caso"
     }
   },
   "lexemes": {
@@ -9124,6 +9148,92 @@
       "forms": {
         "fixed": {
           "pronunciations": ["bediyúk"]
+        }
+      }
+    },
+    "word-611": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehaadíf"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["maadíf"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["maadifá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["maadifím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["maadifót"]
+        }
+      }
+    },
+    "word-612": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["gamúr"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["gmurá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["gmurím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["gmurót"]
+        }
+      }
+    },
+    "word-613": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["raév"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["reevá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["reevím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["reevót"]
+        }
+      }
+    },
+    "word-614": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["bétach"]
+        }
+      }
+    },
+    "word-615": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["óres"]
+        }
+      }
+    },
+    "word-616": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kétshop"]
+        }
+      }
+    },
+    "word-617": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["sóda"]
+        }
+      }
+    },
+    "word-618": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["as"]
         }
       }
     }
