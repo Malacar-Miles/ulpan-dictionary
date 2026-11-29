@@ -1894,6 +1894,57 @@
     },
     "word-618": {
       "meaning": "тогда, в то время; в таком случае"
+    },
+    "word-619": {
+      "meaning": "четверть. רבע שעה — четверть часа, 15 минут."
+    },
+    "word-620": {
+      "meaning": "полдень, время после полудня"
+    },
+    "word-621": {
+      "meaning": "продолжать"
+    },
+    "word-622": {
+      "meaning": "секунда"
+    },
+    "word-623": {
+      "meaning": "аналоговый. שעון אנלוגי — часы со стрелками."
+    },
+    "word-624": {
+      "meaning": "цифровой. שעון דיגיטלי — цифровые часы."
+    },
+    "word-625": {
+      "meaning": "полночь"
+    },
+    "word-626": {
+      "meaning": "примерно, приблизительно"
+    },
+    "word-627": {
+      "meaning": "сутки (24 часа)"
+    },
+    "word-628": {
+      "meaning": "ранний; как наречие — рано. להגיע מוקדם — приходить рано."
+    },
+    "word-629": {
+      "meaning": "почти"
+    },
+    "word-630": {
+      "meaning": "распорядок дня; повестка дня"
+    },
+    "word-631": {
+      "meaning": "готовить, подготавливать"
+    },
+    "word-632": {
+      "meaning": "вставать, подниматься. היא קמה — она встаёт. «Она просыпается» — היא מתעוררת."
+    },
+    "word-633": {
+      "meaning": "завтрак"
+    },
+    "word-634": {
+      "meaning": "одеваться"
+    },
+    "word-635": {
+      "meaning": "мыться, купаться"
     }
   },
   "lexemes": {
@@ -9234,6 +9285,227 @@
       "forms": {
         "fixed": {
           "pronunciations": ["аз"]
+        }
+      }
+    },
+    "word-619": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ре́ва"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["реваи́м"]
+        }
+      }
+    },
+    "word-620": {
+      "forms": {
+        "noun-masculine-dual": {
+          "pronunciations": ["цоhора́йим"]
+        }
+      }
+    },
+    "word-621": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhамши́х"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мамши́х"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мамшиха́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мамшихи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мамшихо́т"]
+        }
+      }
+    },
+    "word-622": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["шния́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["шнийо́т"]
+        }
+      }
+    },
+    "word-623": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["анало́ги"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["анало́гит"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["анало́гийим"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["анало́гийот"]
+        }
+      }
+    },
+    "word-624": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["дигита́ли"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["дигита́лит"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["дигита́лийим"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["дигита́лийот"]
+        }
+      }
+    },
+    "word-625": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хацо́т"]
+        }
+      }
+    },
+    "word-626": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["беэ́рех"]
+        }
+      }
+    },
+    "word-627": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["йемама́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["йемамо́т"]
+        }
+      }
+    },
+    "word-628": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["мукда́м"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["мукде́мет"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["мукдами́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["мукдамо́т"]
+        }
+      }
+    },
+    "word-629": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["кимъа́т"]
+        }
+      }
+    },
+    "word-630": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["се́дер йом"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["сидре́й йом"]
+        }
+      }
+    },
+    "word-631": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhахи́н"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мехи́н"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мехина́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мехини́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мехино́т"]
+        }
+      }
+    },
+    "word-632": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лаку́м"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["кам"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["кама́", "ка́ма"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ками́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["камо́т"]
+        }
+      }
+    },
+    "word-633": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["аруха́т бо́кер"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["арухо́т бо́кер"]
+        }
+      }
+    },
+    "word-634": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhитлабе́ш"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["митлабе́ш"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["митлабе́шет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["митлабши́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["митлабшо́т"]
+        }
+      }
+    },
+    "word-635": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhитрахе́ц"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["митрахе́ц"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["митрахе́цет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["митрахаци́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["митрахацо́т"]
         }
       }
     }

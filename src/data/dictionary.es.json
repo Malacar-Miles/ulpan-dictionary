@@ -1894,6 +1894,57 @@
     },
     "word-618": {
       "meaning": "entonces, en aquel momento; en ese caso"
+    },
+    "word-619": {
+      "meaning": "cuarto, cuarta parte. רבע שעה — un cuarto de hora, 15 minutos."
+    },
+    "word-620": {
+      "meaning": "mediodía, primeras horas de la tarde"
+    },
+    "word-621": {
+      "meaning": "continuar"
+    },
+    "word-622": {
+      "meaning": "segundo (unidad de tiempo)"
+    },
+    "word-623": {
+      "meaning": "analógico. שעון אנלוגי — reloj de agujas."
+    },
+    "word-624": {
+      "meaning": "digital. שעון דיגיטלי — reloj digital."
+    },
+    "word-625": {
+      "meaning": "medianoche"
+    },
+    "word-626": {
+      "meaning": "aproximadamente, más o menos"
+    },
+    "word-627": {
+      "meaning": "período de 24 horas"
+    },
+    "word-628": {
+      "meaning": "temprano; también se usa como adverbio. להגיע מוקדם — llegar temprano."
+    },
+    "word-629": {
+      "meaning": "casi"
+    },
+    "word-630": {
+      "meaning": "rutina diaria; orden del día"
+    },
+    "word-631": {
+      "meaning": "preparar"
+    },
+    "word-632": {
+      "meaning": "levantarse. היא קמה — ella se levanta. «Ella se despierta» se dice היא מתעוררת."
+    },
+    "word-633": {
+      "meaning": "desayuno"
+    },
+    "word-634": {
+      "meaning": "vestirse"
+    },
+    "word-635": {
+      "meaning": "lavarse, bañarse"
     }
   },
   "lexemes": {
@@ -9234,6 +9285,227 @@
       "forms": {
         "fixed": {
           "pronunciations": ["as"]
+        }
+      }
+    },
+    "word-619": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["réva"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["revaím"]
+        }
+      }
+    },
+    "word-620": {
+      "forms": {
+        "noun-masculine-dual": {
+          "pronunciations": ["zohoráyim"]
+        }
+      }
+    },
+    "word-621": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehamshích"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mamshích"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mamshichá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mamshichím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mamshichót"]
+        }
+      }
+    },
+    "word-622": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["shniyá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["shniyót"]
+        }
+      }
+    },
+    "word-623": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["analógi"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["analógit"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["analógiyim"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["analógiyot"]
+        }
+      }
+    },
+    "word-624": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["digitáli"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["digitálit"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["digitáliyim"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["digitáliyot"]
+        }
+      }
+    },
+    "word-625": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chazót"]
+        }
+      }
+    },
+    "word-626": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["beérech"]
+        }
+      }
+    },
+    "word-627": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["yemamá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["yemamót"]
+        }
+      }
+    },
+    "word-628": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["mukdám"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["mukdémet"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["mukdamím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["mukdamót"]
+        }
+      }
+    },
+    "word-629": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kimát"]
+        }
+      }
+    },
+    "word-630": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["séder yom"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["sidréy yom"]
+        }
+      }
+    },
+    "word-631": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehachín"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mechín"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mechiná"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mechiním"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mechinót"]
+        }
+      }
+    },
+    "word-632": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lakúm"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["kam"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["kamá", "káma"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["kamím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["kamót"]
+        }
+      }
+    },
+    "word-633": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["aruchát bóker"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["aruchót bóker"]
+        }
+      }
+    },
+    "word-634": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehitlabésh"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mitlabésh"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mitlabéshet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mitlabshím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mitlabshót"]
+        }
+      }
+    },
+    "word-635": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehitrachéz"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mitrachéz"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mitrachézet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mitrachazím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mitrachazót"]
         }
       }
     }
