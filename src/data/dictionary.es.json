@@ -1957,6 +1957,33 @@
     },
     "word-639": {
       "meaning": "llenar, rellenar. למלא טופס — rellenar un formulario."
+    },
+    "word-640": {
+      "meaning": "¿en qué?, ¿en cuál? La forma concuerda con el sustantivo hebreo. באיזה יום? — ¿qué día? באיזו שעה? — ¿a qué hora?"
+    },
+    "word-641": {
+      "meaning": "enseñar, dar clases"
+    },
+    "word-642": {
+      "meaning": "cepillar, sacar brillo. לצחצח שיניים — cepillarse los dientes."
+    },
+    "word-643": {
+      "meaning": "ducharse"
+    },
+    "word-644": {
+      "meaning": "fiesta, festividad"
+    },
+    "word-645": {
+      "meaning": "bajar, descender. יורד גשם — está lloviendo."
+    },
+    "word-646": {
+      "meaning": "otra vez, de nuevo"
+    },
+    "word-647": {
+      "meaning": "vuelto, cambio que se devuelve al pagar"
+    },
+    "word-648": {
+      "meaning": "vacaciones, permiso para ausentarse"
     }
   },
   "lexemes": {
@@ -9582,6 +9609,129 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["memalót"]
+        }
+      }
+    },
+    "word-640": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["beéyse"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["beéyso"]
+        },
+        "agreement-plural": {
+          "pronunciations": ["beéylu"]
+        }
+      }
+    },
+    "word-641": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lelaméd"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["melaméd"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["melamédet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["melamdím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["melamdót"]
+        }
+      }
+    },
+    "word-642": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lezachzéach"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mezachzéach"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mezachzáchat"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mezachzechím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mezachzechót"]
+        }
+      }
+    },
+    "word-643": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehitkaléach"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mitkaléach"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mitkaláchat"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mitkalchím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mitkalchót"]
+        }
+      }
+    },
+    "word-644": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["chag"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["chagím"]
+        }
+      }
+    },
+    "word-645": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["larédet"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["yoréd"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["yorédet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["yordím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["yordót"]
+        }
+      }
+    },
+    "word-646": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["shuv"]
+        }
+      }
+    },
+    "word-647": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ódef"]
+        }
+      }
+    },
+    "word-648": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chufshá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chufshót"]
         }
       }
     }

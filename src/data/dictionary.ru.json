@@ -1957,6 +1957,33 @@
     },
     "word-639": {
       "meaning": "наполнять, заполнять. למלא טופס — заполнить бланк."
+    },
+    "word-640": {
+      "meaning": "в каком? в какой? в каких? באיזה יום? — в какой день? באיזו שעה? — в котором часу?"
+    },
+    "word-641": {
+      "meaning": "преподавать, обучать кого-либо"
+    },
+    "word-642": {
+      "meaning": "чистить, начищать. לצחצח שיניים — чистить зубы."
+    },
+    "word-643": {
+      "meaning": "принимать душ"
+    },
+    "word-644": {
+      "meaning": "праздник"
+    },
+    "word-645": {
+      "meaning": "спускаться, сходить. יורד גשם — идёт дождь."
+    },
+    "word-646": {
+      "meaning": "снова, опять"
+    },
+    "word-647": {
+      "meaning": "сдача (деньги, которые возвращают после оплаты)"
+    },
+    "word-648": {
+      "meaning": "отпуск, каникулы"
     }
   },
   "lexemes": {
@@ -9582,6 +9609,129 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мемалъо́т"]
+        }
+      }
+    },
+    "word-640": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["беэ́йзе"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["беэ́йзо"]
+        },
+        "agreement-plural": {
+          "pronunciations": ["беэ́йлу"]
+        }
+      }
+    },
+    "word-641": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леламе́д"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["меламе́д"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["меламе́дет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["меламди́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["меламдо́т"]
+        }
+      }
+    },
+    "word-642": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лецахце́ах"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мецахце́ах"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мецахца́хат"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мецахцехи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мецахцехо́т"]
+        }
+      }
+    },
+    "word-643": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhиткале́ах"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["миткале́ах"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["миткала́хат"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["миткальхи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["миткальхо́т"]
+        }
+      }
+    },
+    "word-644": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["хаг"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["хаги́м"]
+        }
+      }
+    },
+    "word-645": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["ларе́дет"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["йоре́д"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["йоре́дет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["йорди́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["йордо́т"]
+        }
+      }
+    },
+    "word-646": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["шув"]
+        }
+      }
+    },
+    "word-647": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["о́деф"]
+        }
+      }
+    },
+    "word-648": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хуфша́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хуфшо́т"]
         }
       }
     }
