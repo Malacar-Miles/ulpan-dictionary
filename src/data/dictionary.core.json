@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29",
+  "updatedAt": "2026-11-30",
   "sections": [
     {
       "entries": [
@@ -2826,6 +2826,26 @@
               "defaultFormId": "noun-feminine-singular"
             }
           ]
+        },
+        {
+          "id": "word-636",
+          "addedAt": "2026-11-30",
+          "items": [
+            {
+              "lexemeId": "word-636",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-638",
+          "addedAt": "2026-11-30",
+          "items": [
+            {
+              "lexemeId": "word-638",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "places"
@@ -4763,6 +4783,26 @@
           "items": [
             {
               "lexemeId": "word-635",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-637",
+          "addedAt": "2026-11-30",
+          "items": [
+            {
+              "lexemeId": "word-637",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-639",
+          "addedAt": "2026-11-30",
+          "items": [
+            {
+              "lexemeId": "word-639",
               "defaultFormId": "infinitive"
             }
           ]
@@ -33217,6 +33257,254 @@
             {
               "hebrew": "מתרחצות",
               "hebrewWithNiqqud": "מִתְרַחֲצוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-636": {
+      "lemma": "חתול",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "חתול",
+              "hebrewWithNiqqud": "חָתוּל"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "חתולה",
+              "hebrewWithNiqqud": "חֲתוּלָה"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "חתולים",
+              "hebrewWithNiqqud": "חֲתוּלִים"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "חתולות",
+              "hebrewWithNiqqud": "חֲתוּלוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-637": {
+      "lemma": "לישון",
+      "partOfSpeech": "verb",
+      "root": "י־ש־ן",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "לישון",
+              "hebrewWithNiqqud": "לִישֹׁן"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ישן",
+              "hebrewWithNiqqud": "יָשֵׁן"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ישנה",
+              "hebrewWithNiqqud": "יְשֵׁנָה"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "ישנים",
+              "hebrewWithNiqqud": "יְשֵׁנִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "ישנות",
+              "hebrewWithNiqqud": "יְשֵׁנוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-638": {
+      "lemma": "חוף",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "חוף",
+              "hebrewWithNiqqud": "חוֹף"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "חופים",
+              "hebrewWithNiqqud": "חוֹפִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-639": {
+      "lemma": "למלא",
+      "partOfSpeech": "verb",
+      "root": "מ־ל־א",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "למלא",
+              "hebrewWithNiqqud": "לְמַלֵּא"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ממלא",
+              "hebrewWithNiqqud": "מְמַלֵּא"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ממלאה",
+              "hebrewWithNiqqud": "מְמַלְּאָה"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "ממלאים",
+              "hebrewWithNiqqud": "מְמַלְּאִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "ממלאות",
+              "hebrewWithNiqqud": "מְמַלְּאוֹת"
             }
           ]
         }

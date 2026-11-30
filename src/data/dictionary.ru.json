@@ -1945,6 +1945,18 @@
     },
     "word-635": {
       "meaning": "мыться, купаться"
+    },
+    "word-636": {
+      "meaning": "кот, кошка"
+    },
+    "word-637": {
+      "meaning": "спать"
+    },
+    "word-638": {
+      "meaning": "берег, пляж"
+    },
+    "word-639": {
+      "meaning": "наполнять, заполнять. למלא טופס — заполнить бланк."
     }
   },
   "lexemes": {
@@ -9506,6 +9518,70 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["митрахацо́т"]
+        }
+      }
+    },
+    "word-636": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["хату́ль"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["хатули́м"]
+        },
+        "noun-feminine-singular": {
+          "pronunciations": ["хатула́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хатуло́т"]
+        }
+      }
+    },
+    "word-637": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лишо́н"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["яше́н"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["йешена́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["йешени́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["йешено́т"]
+        }
+      }
+    },
+    "word-638": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["хоф"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["хофи́м"]
+        }
+      }
+    },
+    "word-639": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лемале́"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мемале́"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мемалъа́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мемалъи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мемалъо́т"]
         }
       }
     }

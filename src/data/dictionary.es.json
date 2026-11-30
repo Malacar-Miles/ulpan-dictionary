@@ -1945,6 +1945,18 @@
     },
     "word-635": {
       "meaning": "lavarse, bañarse"
+    },
+    "word-636": {
+      "meaning": "gato, gata"
+    },
+    "word-637": {
+      "meaning": "dormir"
+    },
+    "word-638": {
+      "meaning": "costa, playa"
+    },
+    "word-639": {
+      "meaning": "llenar, rellenar. למלא טופס — rellenar un formulario."
     }
   },
   "lexemes": {
@@ -9506,6 +9518,70 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mitrachazót"]
+        }
+      }
+    },
+    "word-636": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["chatúl"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["chatulím"]
+        },
+        "noun-feminine-singular": {
+          "pronunciations": ["chatulá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chatulót"]
+        }
+      }
+    },
+    "word-637": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lishón"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["yashén"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["yeshená"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["yeshením"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["yeshenót"]
+        }
+      }
+    },
+    "word-638": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["chof"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["chofím"]
+        }
+      }
+    },
+    "word-639": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lemalé"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["memalé"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["memalá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["memalím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["memalót"]
         }
       }
     }
