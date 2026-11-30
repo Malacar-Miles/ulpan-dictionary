@@ -1,14 +1,23 @@
 import { expect, test } from '@playwright/test';
 
-test('copies default Hebrew forms from the entire dictionary', async ({ context, page }) => {
+const copyPromptLabel = 'Скопировать запрос для перевода слов с фото';
+const promptCopied = 'Скопирован запрос к чат-боту для перевода новых слов с фото.';
+
+test('copies localized photo instructions followed by the entire Hebrew word list', async ({
+  context,
+  page,
+}) => {
   await context.grantPermissions(['clipboard-read', 'clipboard-write']);
   await page.goto('/');
   await page.getByRole('searchbox').fill('zzzznotaword');
   await expect(page.getByText('Ничего не нашлось')).toBeVisible();
-  await page.getByRole('button', { name: 'Скопировать все слова' }).click();
-  await expect(page.getByText('Список слов скопирован.')).toBeVisible();
+  await page.getByRole('button', { name: copyPromptLabel }).click();
+  await expect(page.getByText(promptCopied)).toBeVisible();
 
-  const wordList = await page.evaluate(() => navigator.clipboard.readText());
+  const russianPrompt = await page.evaluate(() => navigator.clipboard.readText());
+  expect(russianPrompt).toMatch(/^Найди на приложенной фотографии/);
+  expect(russianPrompt).toContain('Список знакомых слов и выражений (по одному на строку)\n\n');
+  const wordList = russianPrompt.split('\n\n').pop()!;
   const lines = wordList.split('\n');
   expect(lines.length).toBeGreaterThan(1);
   expect(new Set(lines).size).toBe(lines.length);
@@ -19,9 +28,18 @@ test('copies default Hebrew forms from the entire dictionary', async ({ context,
   await page.getByRole('button', { name: 'Язык интерфейса' }).click();
   await page.getByRole('button', { name: 'Español' }).click();
   await page.getByRole('checkbox', { name: 'Niqqud' }).uncheck();
-  await page.getByRole('button', { name: 'Copiar todas las palabras' }).click();
-  await expect(page.getByText('Se copió la lista de palabras.')).toBeVisible();
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(wordList);
+  await page
+    .getByRole('button', { name: 'Copiar instrucciones para traducir palabras de una foto' })
+    .click();
+  await expect(
+    page.getByText(
+      'Instrucciones copiadas para traducir palabras nuevas de una foto con un chatbot.',
+    ),
+  ).toBeVisible();
+  const spanishPrompt = await page.evaluate(() => navigator.clipboard.readText());
+  expect(spanishPrompt).toMatch(/^Identifica las palabras y expresiones nuevas/);
+  expect(spanishPrompt).toContain('Lista de palabras y expresiones conocidas (una por línea)\n\n');
+  expect(spanishPrompt.split('\n\n').pop()).toBe(wordList);
 });
 
 test('recovers from clipboard rejection and gives neutral feedback when copying is unconfirmed', async ({
@@ -37,11 +55,12 @@ test('recovers from clipboard rejection and gives neutral feedback when copying 
     };
   });
 
-  const copy = page.getByRole('button', { name: 'Скопировать все слова' });
+  const copy = page.getByRole('button', { name: copyPromptLabel });
   await copy.click();
-  await expect(page.getByText('Список слов скопирован.')).toBeVisible();
-  const list = await page.evaluate(() => navigator.clipboard.readText());
-  expect(list.split('\n')).toContain('ללמוד');
+  await expect(page.getByText(promptCopied)).toBeVisible();
+  const prompt = await page.evaluate(() => navigator.clipboard.readText());
+  expect(prompt).toMatch(/^Найди на приложенной фотографии/);
+  expect(prompt.split('\n')).toContain('ללמוד');
 
   await page.evaluate(async () => {
     await Clipboard.prototype.writeText.call(navigator.clipboard, 'Previous clipboard contents');
@@ -53,9 +72,9 @@ test('recovers from clipboard rejection and gives neutral feedback when copying 
   });
 
   await copy.click();
-  await expect(page.getByText('Попробуй вставить список.', { exact: false })).toBeVisible();
-  await expect(page.getByText('Список слов скопирован.')).toBeHidden();
-  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(list);
+  await expect(page.getByText('Попробуй вставить запрос.', { exact: false })).toBeVisible();
+  await expect(page.getByText(promptCopied)).toBeHidden();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(prompt);
 });
 
 test('copy feedback fades through a single toast and dismisses automatically', async ({
@@ -78,8 +97,8 @@ test('copy feedback fades through a single toast and dismisses automatically', a
     });
   });
 
-  const copy = page.getByRole('button', { name: 'Скопировать все слова' });
-  const toast = page.getByText('Список слов скопирован.', { exact: true });
+  const copy = page.getByRole('button', { name: copyPromptLabel });
+  const toast = page.getByText(promptCopied, { exact: true });
   await copy.click();
   await expect(toast).toHaveAttribute('data-fade', 'in');
   await expect(toast).toHaveCSS('opacity', '1');

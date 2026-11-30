@@ -46,9 +46,9 @@ type Messages = {
   emptyHint: string;
   resetSearch: string;
   footer: string;
-  copyHebrewWords: string;
-  hebrewWordsCopied: string;
-  hebrewWordsCopyUnconfirmed: string;
+  copyPhotoPrompt: string;
+  photoPromptCopied: string;
+  photoPromptCopyUnconfirmed: string;
   records: (count: number, date: string) => string;
 };
 
@@ -101,9 +101,9 @@ export const catalogs: Record<Locale, Messages> = {
     emptyHint: 'Попробуй изменить запрос или выбрать другую тему.',
     resetSearch: 'Сбросить поиск',
     footer: 'СЛОВАРЬ УЛЬПАНА',
-    copyHebrewWords: 'Скопировать все слова',
-    hebrewWordsCopied: 'Список слов скопирован.',
-    hebrewWordsCopyUnconfirmed: 'Попробуй вставить список. Если он не вставился, скопируй ещё раз.',
+    copyPhotoPrompt: 'Скопировать запрос для перевода слов с фото',
+    photoPromptCopied: 'Скопирован запрос к чат-боту для перевода новых слов с фото.',
+    photoPromptCopyUnconfirmed: 'Попробуй вставить запрос. Если он не вставился, скопируй ещё раз.',
     records: (count, date) => {
       const category = new Intl.PluralRules('ru').select(count);
       const noun = category === 'one' ? 'запись' : category === 'few' ? 'записи' : 'записей';
@@ -160,9 +160,11 @@ export const catalogs: Record<Locale, Messages> = {
     emptyHint: 'Prueba otra búsqueda o selecciona otro tema.',
     resetSearch: 'Borrar búsqueda',
     footer: 'DICCIONARIO DEL ULPÁN',
-    copyHebrewWords: 'Copiar todas las palabras',
-    hebrewWordsCopied: 'Se copió la lista de palabras.',
-    hebrewWordsCopyUnconfirmed: 'Intenta pegar la lista. Si no aparece, vuelve a copiarla.',
+    copyPhotoPrompt: 'Copiar instrucciones para traducir palabras de una foto',
+    photoPromptCopied:
+      'Instrucciones copiadas para traducir palabras nuevas de una foto con un chatbot.',
+    photoPromptCopyUnconfirmed:
+      'Intenta pegar las instrucciones. Si no aparecen, vuelve a copiarlas.',
     records: (count, date) => `${count} ${count === 1 ? 'entrada' : 'entradas'} · Act. ${date}`,
   },
 };

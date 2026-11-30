@@ -3,6 +3,7 @@ import type { PrintSelectionProps } from '../hooks/usePrintSelection';
 import { memo, useCallback, useState } from 'react';
 import { VIRTUALIZE_RESULTS } from '../config';
 import { useLocale } from '../localization/context';
+import { photoTranslationPrompts } from '../localization/photoTranslationPrompts';
 import { copyWithClipboardEvent } from '../helpers/clipboard';
 import type { DictionarySection as Section } from '../types';
 import { VirtualDictionarySections } from './VirtualDictionarySections';
@@ -42,19 +43,20 @@ export const DictionaryResults = memo(
     onToggleSection,
   }: DictionaryResultsProps) => {
     const Sections = VIRTUALIZE_RESULTS ? VirtualDictionarySections : DictionarySections;
-    const { messages } = useLocale();
+    const { locale, messages } = useLocale();
     const [copying, setCopying] = useState(false);
-    const copyWords = async () => {
+    const copyPhotoPrompt = async () => {
       if (copying) return;
       setCopying(true);
+      const prompt = `${photoTranslationPrompts[locale]}\n\n${hebrewWordList}`;
       let copied = true;
       try {
-        await navigator.clipboard.writeText(hebrewWordList);
+        await navigator.clipboard.writeText(prompt);
       } catch {
-        copied = copyWithClipboardEvent(hebrewWordList);
+        copied = copyWithClipboardEvent(prompt);
       }
       setCopying(false);
-      onToast(copied ? messages.hebrewWordsCopied : messages.hebrewWordsCopyUnconfirmed);
+      onToast(copied ? messages.photoPromptCopied : messages.photoPromptCopyUnconfirmed);
     };
     const [expansion, setExpansion] = useState(() => ({
       query,
@@ -86,16 +88,16 @@ export const DictionaryResults = memo(
           <IconButton
             className={styles['copy-button']}
             disabled={!hebrewWordList}
-            aria-label={messages.copyHebrewWords}
+            aria-label={messages.copyPhotoPrompt}
             aria-disabled={copying || undefined}
-            title={messages.copyHebrewWords}
-            onClick={copyWords}
+            title={messages.copyPhotoPrompt}
+            onClick={copyPhotoPrompt}
           >
             <svg
               aria-hidden="true"
-              width="20"
+              width="57"
               height="20"
-              viewBox="0 0 24 24"
+              viewBox="0 0 68 24"
               fill="none"
               stroke="currentColor"
               strokeWidth="1.7"
@@ -104,6 +106,13 @@ export const DictionaryResults = memo(
             >
               <rect x="8" y="8" width="12" height="13" rx="2" />
               <path d="M6 16H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1" />
+              <path d="M27 12h13m-5-5 5 5-5 5" />
+              <g transform="translate(44 -2)">
+                <rect x="4" y="7" width="16" height="14" rx="3" />
+                <path d="M12 7V4m-1-1h2M1 12v4m22-4v4M9 17h6" />
+                <circle cx="8.5" cy="12.5" r="1" fill="currentColor" stroke="none" />
+                <circle cx="15.5" cy="12.5" r="1" fill="currentColor" stroke="none" />
+              </g>
             </svg>
           </IconButton>
         </div>

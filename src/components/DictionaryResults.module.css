@@ -33,6 +33,9 @@
   font-weight: 500;
   color: #718d80;
 }
+.results-meta > .copy-button {
+  width: 72px;
+}
 .results-head h2 {
   font-size: 25px;
   letter-spacing: -0.04em;
