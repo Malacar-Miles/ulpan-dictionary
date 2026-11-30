@@ -6,6 +6,7 @@ import { useLocale } from '../localization/context';
 import { LanguageSwitcher } from './LanguageSwitcher';
 import { NiqqudToggle } from './NiqqudToggle';
 import { HandwritingToggle } from './HandwritingToggle';
+import { IconButton } from './IconButton';
 
 type DisplayControlsProps = {
   showTranslation: boolean;
@@ -37,9 +38,7 @@ export const DisplayControls = ({
             <span>{messages.translation}</span>
           </label>
         </div>
-        <button
-          className={styles['language-menu-button']}
-          type="button"
+        <IconButton
           ref={buttonRef}
           aria-label={messages.language}
           aria-expanded={isOpen}
@@ -59,7 +58,7 @@ export const DisplayControls = ({
             <ellipse cx="12" cy="12" rx="4" ry="9" />
             <path d="M3 12h18" />
           </svg>
-        </button>
+        </IconButton>
       </div>
       <Collapse isOpen={isOpen} panelId={panelId} panelRef={panelRef} close={close}>
         <div className={styles['language-options']}>

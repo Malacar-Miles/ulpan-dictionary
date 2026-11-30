@@ -21,10 +21,10 @@
   margin-bottom: 30px;
 }
 .results-meta {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 12px;
+  display: grid;
+  grid-template-columns: 1fr auto auto;
+  align-items: center;
+  gap: 8px 12px;
   margin-bottom: 8px;
 }
 .records-caption {
@@ -57,6 +57,17 @@
   color: #80502c;
 }
 @media (max-width: 470px) {
+  .results-meta {
+    grid-template-columns: 1fr auto;
+    gap: 4px 12px;
+  }
+  .records-caption {
+    grid-column: 1;
+    text-align: start;
+  }
+  .copy-button {
+    grid-area: 1 / 2 / span 2;
+  }
   .results-head h2 {
     font-size: 21px;
   }

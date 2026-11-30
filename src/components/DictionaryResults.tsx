@@ -3,14 +3,18 @@ import type { PrintSelectionProps } from '../hooks/usePrintSelection';
 import { memo, useCallback, useState } from 'react';
 import { VIRTUALIZE_RESULTS } from '../config';
 import { useLocale } from '../localization/context';
+import { copyWithClipboardEvent } from '../helpers/clipboard';
 import type { DictionarySection as Section } from '../types';
 import { VirtualDictionarySections } from './VirtualDictionarySections';
 import { DictionarySections } from './DictionarySection';
 import { EmptyResults } from './EmptyResults';
+import { IconButton } from './IconButton';
 type DictionaryResultsProps = {
   showFallbackNotice: boolean;
   total: number;
   updated: string;
+  hebrewWordList: string;
+  onToast: (message: string) => void;
   title: string;
   count: number;
   sections: Section[];
@@ -24,6 +28,8 @@ export const DictionaryResults = memo(
     showFallbackNotice,
     total,
     updated,
+    hebrewWordList,
+    onToast,
     title,
     count,
     sections,
@@ -37,6 +43,19 @@ export const DictionaryResults = memo(
   }: DictionaryResultsProps) => {
     const Sections = VIRTUALIZE_RESULTS ? VirtualDictionarySections : DictionarySections;
     const { messages } = useLocale();
+    const [copying, setCopying] = useState(false);
+    const copyWords = async () => {
+      if (copying) return;
+      setCopying(true);
+      let copied = true;
+      try {
+        await navigator.clipboard.writeText(hebrewWordList);
+      } catch {
+        copied = copyWithClipboardEvent(hebrewWordList);
+      }
+      setCopying(false);
+      onToast(copied ? messages.hebrewWordsCopied : messages.hebrewWordsCopyUnconfirmed);
+    };
     const [expansion, setExpansion] = useState(() => ({
       query,
       activeTopic,
@@ -64,6 +83,29 @@ export const DictionaryResults = memo(
             <span></span> {messages.dictionary}
           </p>
           <span className={styles['records-caption']}>{messages.records(total, updated)}</span>
+          <IconButton
+            className={styles['copy-button']}
+            disabled={!hebrewWordList}
+            aria-label={messages.copyHebrewWords}
+            aria-disabled={copying || undefined}
+            title={messages.copyHebrewWords}
+            onClick={copyWords}
+          >
+            <svg
+              aria-hidden="true"
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.7"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
+              <rect x="8" y="8" width="12" height="13" rx="2" />
+              <path d="M6 16H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1" />
+            </svg>
+          </IconButton>
         </div>
         <div className={styles['results-head']}>
           <h2>{title}</h2>

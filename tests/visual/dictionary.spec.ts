@@ -1,5 +1,106 @@
 import { expect, test } from '@playwright/test';
 
+test('copies default Hebrew forms from the entire dictionary', async ({ context, page }) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/');
+  await page.getByRole('searchbox').fill('zzzznotaword');
+  await expect(page.getByText('Ничего не нашлось')).toBeVisible();
+  await page.getByRole('button', { name: 'Скопировать все слова' }).click();
+  await expect(page.getByText('Список слов скопирован.')).toBeVisible();
+
+  const wordList = await page.evaluate(() => navigator.clipboard.readText());
+  const lines = wordList.split('\n');
+  expect(lines.length).toBeGreaterThan(1);
+  expect(new Set(lines).size).toBe(lines.length);
+  expect(lines.every((line) => /^[א-ת־]+(?: [א-ת־]+)*$/u.test(line))).toBe(true);
+  expect(lines).toEqual(expect.arrayContaining(['מה נשמע', 'ללמוד', 'אותו', 'מורה']));
+  expect(lines).not.toContain('לומדת');
+
+  await page.getByRole('button', { name: 'Язык интерфейса' }).click();
+  await page.getByRole('button', { name: 'Español' }).click();
+  await page.getByRole('checkbox', { name: 'Niqqud' }).uncheck();
+  await page.getByRole('button', { name: 'Copiar todas las palabras' }).click();
+  await expect(page.getByText('Se copió la lista de palabras.')).toBeVisible();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(wordList);
+});
+
+test('recovers from clipboard rejection and gives neutral feedback when copying is unconfirmed', async ({
+  context,
+  page,
+}) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.goto('/');
+  await page.evaluate(async () => {
+    await navigator.clipboard.writeText('Previous clipboard contents');
+    navigator.clipboard.writeText = async () => {
+      throw new DOMException('Clipboard write rejected', 'NotAllowedError');
+    };
+  });
+
+  const copy = page.getByRole('button', { name: 'Скопировать все слова' });
+  await copy.click();
+  await expect(page.getByText('Список слов скопирован.')).toBeVisible();
+  const list = await page.evaluate(() => navigator.clipboard.readText());
+  expect(list.split('\n')).toContain('ללמוד');
+
+  await page.evaluate(async () => {
+    await Clipboard.prototype.writeText.call(navigator.clipboard, 'Previous clipboard contents');
+    navigator.clipboard.writeText = async (text) => {
+      await Clipboard.prototype.writeText.call(navigator.clipboard, text);
+      throw new DOMException('Clipboard write rejected', 'NotAllowedError');
+    };
+    document.execCommand = () => false;
+  });
+
+  await copy.click();
+  await expect(page.getByText('Попробуй вставить список.', { exact: false })).toBeVisible();
+  await expect(page.getByText('Список слов скопирован.')).toBeHidden();
+  expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(list);
+});
+
+test('copy feedback fades through a single toast and dismisses automatically', async ({
+  context,
+  page,
+}) => {
+  await context.grantPermissions(['clipboard-read', 'clipboard-write']);
+  await page.emulateMedia({ reducedMotion: 'no-preference' });
+  await page.goto('/');
+  await page.evaluate(() => {
+    document.addEventListener('transitionrun', (event) => {
+      const target = event.target;
+      if (
+        event.propertyName === 'opacity' &&
+        target instanceof HTMLElement &&
+        target.parentElement?.matches('[aria-live="polite"][aria-atomic="true"]')
+      ) {
+        target.dataset.fade = target.hasAttribute('data-leaving') ? 'out' : 'in';
+      }
+    });
+  });
+
+  const copy = page.getByRole('button', { name: 'Скопировать все слова' });
+  const toast = page.getByText('Список слов скопирован.', { exact: true });
+  await copy.click();
+  await expect(toast).toHaveAttribute('data-fade', 'in');
+  await expect(toast).toHaveCSS('opacity', '1');
+  await expect(toast).toHaveCSS('pointer-events', 'none');
+  expect(
+    await toast.evaluate((element) => {
+      const { left, top, width } = element.getBoundingClientRect();
+      return top > 0 && top < 32 && Math.abs(left + width / 2 - window.innerWidth / 2) < 1;
+    }),
+  ).toBe(true);
+
+  const firstToast = await toast.elementHandle();
+  await copy.click();
+  await expect.poll(() => firstToast.getAttribute('data-fade')).toBe('out');
+  await expect.poll(() => firstToast.evaluate((element) => element.isConnected)).toBe(false);
+  await expect(toast).toHaveCount(1);
+  await expect(toast).toHaveAttribute('data-fade', 'in');
+  await expect(toast).toHaveCSS('opacity', '1');
+  await expect(toast).toHaveCount(0, { timeout: 4000 });
+});
+
 test('dictionary appearance and display states', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('article').first()).toBeVisible();

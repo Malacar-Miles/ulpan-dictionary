@@ -1,7 +1,7 @@
 import styles from './App.module.css';
 import { ShowTranslationContext } from './translationContext';
 import { useTranslationPreference } from './hooks/useTranslationPreference';
-import { useState } from 'react';
+import { useCallback, useRef, useState } from 'react';
 import { usePrintSelection } from './hooks/usePrintSelection';
 import { PrintPreview } from './components/PrintPreview';
 import { useLocale } from './localization/context';
@@ -10,6 +10,7 @@ import { DictionaryHeader } from './components/DictionaryHeader';
 import { DictionaryControls } from './components/DictionaryControls';
 import { DictionaryResults } from './components/DictionaryResults';
 import { DictionaryFooter } from './components/DictionaryFooter';
+import { Toast, type ToastHandle } from './components/Toast';
 import { useHandwritingPreference } from './hooks/useHandwritingPreference';
 import { useDictionary } from './hooks/useDictionary';
 import { useDictionaryLayout } from './hooks/useDictionaryLayout';
@@ -19,6 +20,9 @@ const DictionaryApp = () => {
   const { showTranslation, setShowTranslation } = useTranslationPreference();
   const selection = usePrintSelection(dictionary.sections);
   const [printOpen, setPrintOpen] = useState(false);
+  const [printDialog, setPrintDialog] = useState<HTMLDialogElement | null>(null);
+  const toast = useRef<ToastHandle>(null);
+  const showToast = useCallback((message: string) => toast.current?.show(message), []);
   const { messages } = useLocale();
   const { handwriting, changeHandwriting } = useHandwritingPreference();
   const { controlsRef, scrollRef, preserveSearchFocus } = useDictionaryLayout(
@@ -71,6 +75,8 @@ const DictionaryApp = () => {
               onToggleSection={selection.onToggleSection}
               total={dictionary.total}
               updated={dictionary.updated}
+              hebrewWordList={dictionary.hebrewWordList}
+              onToast={showToast}
               showFallbackNotice={dictionary.showFallbackNotice}
               title={dictionary.resultsTitle}
               count={dictionary.count}
@@ -90,8 +96,10 @@ const DictionaryApp = () => {
           initialNiqqud={dictionary.showNiqqud}
           initialHandwriting={handwriting}
           onClose={() => setPrintOpen(false)}
+          onDialogChange={setPrintDialog}
         />
       )}
+      <Toast ref={toast} container={printOpen ? printDialog : null} />
     </div>
   );
 };

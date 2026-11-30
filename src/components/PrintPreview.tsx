@@ -14,11 +14,13 @@ export const PrintPreview = ({
   initialNiqqud,
   initialHandwriting,
   onClose,
+  onDialogChange,
 }: {
   entries: DictionaryEntry[];
   initialNiqqud: boolean;
   initialHandwriting: boolean;
   onClose: () => void;
+  onDialogChange: (element: HTMLDialogElement | null) => void;
 }) => {
   const { locale, messages } = useLocale();
   const titleId = useId();
@@ -36,8 +38,12 @@ export const PrintPreview = ({
     const element = dialog.current!;
     element.showModal();
     heading.current?.focus({ preventScroll: true });
-    return () => element.close();
-  }, []);
+    onDialogChange(element);
+    return () => {
+      element.close();
+      onDialogChange(null);
+    };
+  }, [onDialogChange]);
 
   useEffect(() => {
     let active = true;

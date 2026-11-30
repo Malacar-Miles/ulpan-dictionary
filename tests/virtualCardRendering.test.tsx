@@ -69,6 +69,8 @@ it('updates virtual positioning without rerendering cards, while content and exp
             showFallbackNotice={false}
             total={3}
             updated=""
+            hebrewWordList=""
+            onToast={() => {}}
             title={section.title}
             count={3}
             onReset={() => {}}

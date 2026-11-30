@@ -10,6 +10,23 @@ import type { Locale } from '../localization/catalogs';
 
 export const ALL_TOPICS = 'all';
 
+export const formatHebrewWordList = (data: DictionaryData) => {
+  const words = new Set<string>();
+  for (const section of data.sections) {
+    for (const entry of section.entries) {
+      for (const { lexemeId, defaultFormId } of entry.items) {
+        const form = data.lexemes[lexemeId].forms.find(({ id }) => id === defaultFormId)!;
+        const word = form.variants[0].hebrew
+          .normalize('NFD')
+          .replace(/[\p{M}?]/gu, '')
+          .trim();
+        if (word) words.add(word);
+      }
+    }
+  }
+  return [...words].join('\n');
+};
+
 export const localizeSections = (
   data: DictionaryData,
   text: DictionaryLocalization,

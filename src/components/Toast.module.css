@@ -1,0 +1,48 @@
+.toast {
+  position: fixed;
+  inset: max(12px, env(safe-area-inset-top)) 0 auto;
+  z-index: 1000;
+  width: fit-content;
+  max-width: min(440px, calc(100% - 24px));
+  margin: 0 auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  overflow: visible;
+  pointer-events: none;
+}
+
+.message {
+  padding: 11px 16px;
+  border-radius: var(--radius-control);
+  background: #243f35;
+  color: white;
+  box-shadow: 0 4px 16px #14291f40;
+  font: 600 13px / 1.45 var(--font-ui);
+  text-align: center;
+  overflow-wrap: anywhere;
+  opacity: 1;
+  transition: opacity var(--toast-fade-duration) ease;
+}
+
+.message[data-leaving] {
+  opacity: 0;
+}
+
+@starting-style {
+  .message {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .message {
+    transition: none;
+  }
+}
+
+@media print {
+  .toast {
+    display: none;
+  }
+}

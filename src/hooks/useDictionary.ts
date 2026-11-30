@@ -6,6 +6,7 @@ import {
   filterSections,
   groupByDateAdded,
   countEntries,
+  formatHebrewWordList,
   formatUpdatedDate,
 } from '../helpers/dictionary';
 import { useLocale } from '../localization/context';
@@ -17,7 +18,9 @@ export const useDictionary = () => {
   const { locale, messages } = useLocale();
   const { snapshot, retry } = useDictionaryData(locale);
   const data = snapshot.status === 'ready' ? snapshot.data : undefined;
+  const core = data?.core;
   const sections = data?.sections ?? emptySections;
+  const hebrewWordList = useMemo(() => (core ? formatHebrewWordList(core) : ''), [core]);
   const { showNiqqud, setShowNiqqud } = useNiqqudPreference();
   const [query, setQuery] = useState('');
   const resultsQuery = useDeferredValue(query);
@@ -55,6 +58,7 @@ export const useDictionary = () => {
     showNiqqud,
     results,
     sections,
+    hebrewWordList,
     changeQuery,
     clearQuery,
     changeNiqqud,

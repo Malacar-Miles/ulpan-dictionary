@@ -46,6 +46,9 @@ type Messages = {
   emptyHint: string;
   resetSearch: string;
   footer: string;
+  copyHebrewWords: string;
+  hebrewWordsCopied: string;
+  hebrewWordsCopyUnconfirmed: string;
   records: (count: number, date: string) => string;
 };
 
@@ -98,6 +101,9 @@ export const catalogs: Record<Locale, Messages> = {
     emptyHint: 'Попробуй изменить запрос или выбрать другую тему.',
     resetSearch: 'Сбросить поиск',
     footer: 'СЛОВАРЬ УЛЬПАНА',
+    copyHebrewWords: 'Скопировать все слова',
+    hebrewWordsCopied: 'Список слов скопирован.',
+    hebrewWordsCopyUnconfirmed: 'Попробуй вставить список. Если он не вставился, скопируй ещё раз.',
     records: (count, date) => {
       const category = new Intl.PluralRules('ru').select(count);
       const noun = category === 'one' ? 'запись' : category === 'few' ? 'записи' : 'записей';
@@ -154,6 +160,9 @@ export const catalogs: Record<Locale, Messages> = {
     emptyHint: 'Prueba otra búsqueda o selecciona otro tema.',
     resetSearch: 'Borrar búsqueda',
     footer: 'DICCIONARIO DEL ULPÁN',
+    copyHebrewWords: 'Copiar todas las palabras',
+    hebrewWordsCopied: 'Se copió la lista de palabras.',
+    hebrewWordsCopyUnconfirmed: 'Intenta pegar la lista. Si no aparece, vuelve a copiarla.',
     records: (count, date) => `${count} ${count === 1 ? 'entrada' : 'entradas'} · Act. ${date}`,
   },
 };
