@@ -37,6 +37,18 @@ describe('dictionary search', () => {
       'אמא',
     );
   });
+
+  it('finds and highlights pointed -ayim endings with either one or two yods', () => {
+    const entry = { hebrew: 'מוחרתיים', hebrewWithNiqqud: 'מָחֳרָתַיִם' };
+    for (const query of ['מחרתים', 'מחרתיים']) {
+      expect(matches(Object.values(entry), query)).toBe(true);
+      expect(highlightRanges(entry.hebrewWithNiqqud, query)).toEqual([
+        { start: 0, end: entry.hebrewWithNiqqud.length },
+      ]);
+      expect(getEntrySpellings(entry, query, false).alternate).toBe(entry.hebrewWithNiqqud);
+    }
+    expect(matches(['סְפָרִים'], 'ספריים')).toBe(false);
+  });
 });
 
 it('normalizes Spanish accents without conflating ñ/n or h/ch', () => {
