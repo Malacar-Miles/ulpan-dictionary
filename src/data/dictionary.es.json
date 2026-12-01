@@ -1984,6 +1984,36 @@
     },
     "word-648": {
       "meaning": "vacaciones, permiso para ausentarse"
+    },
+    "word-649": {
+      "meaning": "nuevo"
+    },
+    "word-650": {
+      "meaning": "abierto"
+    },
+    "word-651": {
+      "meaning": "antes de, delante de"
+    },
+    "word-652": {
+      "meaning": "después de, detrás de"
+    },
+    "word-653": {
+      "meaning": "o"
+    },
+    "word-654": {
+      "meaning": "recibir, obtener, aceptar"
+    },
+    "word-655": {
+      "meaning": "pasado mañana"
+    },
+    "word-656": {
+      "meaning": "nadar"
+    },
+    "word-657": {
+      "meaning": "piscina, estanque"
+    },
+    "word-658": {
+      "meaning": "conferencia, charla"
     }
   },
   "lexemes": {
@@ -9732,6 +9762,124 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["chufshót"]
+        }
+      }
+    },
+    "word-649": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["chadásh"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["chadashá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["chadashím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["chadashót"]
+        }
+      }
+    },
+    "word-650": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["patúach"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["ptuchá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["ptuchím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["ptuchót"]
+        }
+      }
+    },
+    "word-651": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["lifnéi"]
+        }
+      }
+    },
+    "word-652": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["acharéi"]
+        }
+      }
+    },
+    "word-653": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["o"]
+        }
+      }
+    },
+    "word-654": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lekabél"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mekabél"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mekabélet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mekablím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mekablót"]
+        }
+      }
+    },
+    "word-655": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["mochoratáyim", "mochoratáyim"]
+        }
+      }
+    },
+    "word-656": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lischót"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["soché"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["sochá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sochím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sochót"]
+        }
+      }
+    },
+    "word-657": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["brechá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["brechót"]
+        }
+      }
+    },
+    "word-658": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["harzaá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["harzaót"]
         }
       }
     }

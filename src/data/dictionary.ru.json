@@ -1984,6 +1984,36 @@
     },
     "word-648": {
       "meaning": "отпуск, каникулы"
+    },
+    "word-649": {
+      "meaning": "новый"
+    },
+    "word-650": {
+      "meaning": "открытый"
+    },
+    "word-651": {
+      "meaning": "до, перед"
+    },
+    "word-652": {
+      "meaning": "после, за"
+    },
+    "word-653": {
+      "meaning": "или"
+    },
+    "word-654": {
+      "meaning": "получать, принимать"
+    },
+    "word-655": {
+      "meaning": "послезавтра"
+    },
+    "word-656": {
+      "meaning": "плавать"
+    },
+    "word-657": {
+      "meaning": "бассейн, водоём"
+    },
+    "word-658": {
+      "meaning": "лекция, доклад"
     }
   },
   "lexemes": {
@@ -9732,6 +9762,124 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["хуфшо́т"]
+        }
+      }
+    },
+    "word-649": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["хада́ш"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["хадаша́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["хадаши́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["хадашо́т"]
+        }
+      }
+    },
+    "word-650": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["пату́ах"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["птуха́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["птухи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["птухо́т"]
+        }
+      }
+    },
+    "word-651": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["лифнэ́й"]
+        }
+      }
+    },
+    "word-652": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ахарэ́й"]
+        }
+      }
+    },
+    "word-653": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["о"]
+        }
+      }
+    },
+    "word-654": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лекабэ́ль"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мекабэ́ль"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мекабэ́лет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мекабли́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мекабло́т"]
+        }
+      }
+    },
+    "word-655": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["мохората́йим", "мохората́йим"]
+        }
+      }
+    },
+    "word-656": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лисхо́т"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["сохэ́"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["соха́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["сохи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["сохо́т"]
+        }
+      }
+    },
+    "word-657": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["брэха́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["брэхо́т"]
+        }
+      }
+    },
+    "word-658": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["hарцаа́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["hарцао́т"]
         }
       }
     }
