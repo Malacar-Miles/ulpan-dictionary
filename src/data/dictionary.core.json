@@ -6021,6 +6021,16 @@
               "defaultFormId": "agreement-masculine-singular"
             }
           ]
+        },
+        {
+          "id": "word-679",
+          "addedAt": "2026-12-03",
+          "items": [
+            {
+              "lexemeId": "word-679",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "adjectives"
@@ -35805,6 +35815,73 @@
             {
               "hebrew": "כדים",
               "hebrewWithNiqqud": "כַּדִּים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-679": {
+      "lemma": "דתי",
+      "partOfSpeech": "adjective",
+      "root": null,
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "דתי",
+              "hebrewWithNiqqud": "דָּתִי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "דתייה",
+              "hebrewWithNiqqud": "דָּתִיָּה"
+            },
+            {
+              "hebrew": "דתית",
+              "hebrewWithNiqqud": "דָּתִית"
+            }
+          ]
+        },
+        {
+          "id": "agreement-masculine-plural",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "דתיים",
+              "hebrewWithNiqqud": "דָּתִיִּים"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-plural",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "דתיות",
+              "hebrewWithNiqqud": "דָּתִיּוֹת"
             }
           ]
         }

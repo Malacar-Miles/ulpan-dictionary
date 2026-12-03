@@ -2074,6 +2074,9 @@
     },
     "word-678": {
       "meaning": "cántaro, jarra"
+    },
+    "word-679": {
+      "meaning": "religioso, creyente. Para una mujer se usa דתייה o דתית. En los demás casos, la forma femenina es דתית, por ejemplo מסורת דתית — tradición religiosa"
     }
   },
   "lexemes": {
@@ -10216,6 +10219,22 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["kadím"]
+        }
+      }
+    },
+    "word-679": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["datí"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["datiyá", "datít"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["datiyím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["datiyót"]
         }
       }
     }

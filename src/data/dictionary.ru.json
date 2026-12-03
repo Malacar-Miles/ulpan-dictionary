@@ -2074,6 +2074,9 @@
     },
     "word-678": {
       "meaning": "кувшин, сосуд"
+    },
+    "word-679": {
+      "meaning": "религиозный, верующий. О женщине говорят דתייה или דתית. В остальных случаях женская форма — דתית, например מסורת דתית — религиозная традиция"
     }
   },
   "lexemes": {
@@ -10216,6 +10219,22 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["кади́м"]
+        }
+      }
+    },
+    "word-679": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["дати́"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["датия́", "дати́т"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["датийи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["датийо́т"]
         }
       }
     }
