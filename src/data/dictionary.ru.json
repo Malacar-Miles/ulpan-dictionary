@@ -411,7 +411,7 @@
       "meaning": "кондиционер"
     },
     "word-089": {
-      "meaning": "лампа, светильник"
+      "meaning": "лампа, светильник. В Иерусалимском храме — менора (семисвечник)"
     },
     "word-090": {
       "meaning": "карта"
@@ -2014,6 +2014,66 @@
     },
     "word-658": {
       "meaning": "лекция, доклад"
+    },
+    "word-659": {
+      "meaning": "закрывать"
+    },
+    "word-660": {
+      "meaning": "открывать"
+    },
+    "word-661": {
+      "meaning": "филиал, отделение"
+    },
+    "word-662": {
+      "meaning": "закрытый"
+    },
+    "word-663": {
+      "meaning": "запрещённый. Перед инфинитивом означает «нельзя». אסור לעשן — курить запрещено"
+    },
+    "word-664": {
+      "meaning": "ритуальное обрезание"
+    },
+    "word-665": {
+      "meaning": "Иерусалимский храм"
+    },
+    "word-666": {
+      "meaning": "религия"
+    },
+    "word-667": {
+      "meaning": "заповедь, доброе дело"
+    },
+    "word-668": {
+      "meaning": "решать, принимать решение"
+    },
+    "word-669": {
+      "meaning": "война"
+    },
+    "word-670": {
+      "meaning": "грек, гречанка"
+    },
+    "word-671": {
+      "meaning": "армия"
+    },
+    "word-672": {
+      "meaning": "побеждать, выигрывать"
+    },
+    "word-673": {
+      "meaning": "чистить, убирать"
+    },
+    "word-674": {
+      "meaning": "гореть, быть включённым. המנורה דולקת — лампа горит"
+    },
+    "word-675": {
+      "meaning": "золото"
+    },
+    "word-676": {
+      "meaning": "масло (растительное или техническое)"
+    },
+    "word-677": {
+      "meaning": "чистый, ритуально чистый. שמן טהור — чистое масло"
+    },
+    "word-678": {
+      "meaning": "кувшин, сосуд"
     }
   },
   "lexemes": {
@@ -9880,6 +9940,282 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["hарцао́т"]
+        }
+      }
+    },
+    "word-659": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лисго́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["соге́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["соге́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["согри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["согро́т"]
+        }
+      }
+    },
+    "word-660": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лифто́ах"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["поте́ах"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["пота́хат"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["потхи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["потхо́т"]
+        }
+      }
+    },
+    "word-661": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["сниф"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["снифи́м"]
+        }
+      }
+    },
+    "word-662": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["сагу́р"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["сгура́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["сгури́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["сгуро́т"]
+        }
+      }
+    },
+    "word-663": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["асу́р"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["асура́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["асури́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["асуро́т"]
+        }
+      }
+    },
+    "word-664": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["брит мила́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["брито́т мила́"]
+        }
+      }
+    },
+    "word-665": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["бейт hамикда́ш"]
+        }
+      }
+    },
+    "word-666": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["дат"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["дато́т"]
+        }
+      }
+    },
+    "word-667": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["мицва́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["мицво́т"]
+        }
+      }
+    },
+    "word-668": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhахли́т"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["махли́т"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["махлита́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["махлити́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["махлито́т"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hехли́ту"],
+          "gloss": "они решили"
+        }
+      }
+    },
+    "word-669": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["мильхама́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["мильхамо́т"]
+        }
+      }
+    },
+    "word-670": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["йевани́"]
+        },
+        "noun-feminine-singular": {
+          "pronunciations": ["йевания́"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["йевани́м"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["йеванийо́т"]
+        }
+      }
+    },
+    "word-671": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["цава́"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["цвао́т"]
+        }
+      }
+    },
+    "word-672": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["ленаце́ах"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["менаце́ах"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["менаца́хат"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["менацхи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["менацхо́т"]
+        }
+      }
+    },
+    "word-673": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["ленако́т"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["менаке́"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["менака́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["менаки́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["менако́т"]
+        }
+      }
+    },
+    "word-674": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лидло́к"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["доле́к"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["доле́кет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["дольки́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["долько́т"]
+        }
+      }
+    },
+    "word-675": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["заhа́в"]
+        }
+      }
+    },
+    "word-676": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ше́мен"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["шмани́м"]
+        }
+      }
+    },
+    "word-677": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["таhо́р"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["теhора́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["теhори́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["теhоро́т"]
+        }
+      }
+    },
+    "word-678": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["кад"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["кади́м"]
         }
       }
     }

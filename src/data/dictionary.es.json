@@ -411,7 +411,7 @@
       "meaning": "aire acondicionado"
     },
     "word-089": {
-      "meaning": "lámpara"
+      "meaning": "lámpara. En el Templo de Jerusalén, la menorá (candelabro de siete brazos)"
     },
     "word-090": {
       "meaning": "mapa"
@@ -2014,6 +2014,66 @@
     },
     "word-658": {
       "meaning": "conferencia, charla"
+    },
+    "word-659": {
+      "meaning": "cerrar"
+    },
+    "word-660": {
+      "meaning": "abrir"
+    },
+    "word-661": {
+      "meaning": "sucursal, delegación"
+    },
+    "word-662": {
+      "meaning": "cerrado"
+    },
+    "word-663": {
+      "meaning": "prohibido. Ante un infinitivo significa «no se permite». אסור לעשן — está prohibido fumar"
+    },
+    "word-664": {
+      "meaning": "circuncisión ritual"
+    },
+    "word-665": {
+      "meaning": "Templo de Jerusalén"
+    },
+    "word-666": {
+      "meaning": "religión"
+    },
+    "word-667": {
+      "meaning": "mandamiento, buena acción"
+    },
+    "word-668": {
+      "meaning": "decidir, tomar una decisión"
+    },
+    "word-669": {
+      "meaning": "guerra"
+    },
+    "word-670": {
+      "meaning": "griego, griega"
+    },
+    "word-671": {
+      "meaning": "ejército"
+    },
+    "word-672": {
+      "meaning": "vencer, ganar"
+    },
+    "word-673": {
+      "meaning": "limpiar"
+    },
+    "word-674": {
+      "meaning": "arder, estar encendido. המנורה דולקת — la lámpara está encendida"
+    },
+    "word-675": {
+      "meaning": "oro"
+    },
+    "word-676": {
+      "meaning": "aceite"
+    },
+    "word-677": {
+      "meaning": "puro, ritualmente puro. שמן טהור — aceite puro"
+    },
+    "word-678": {
+      "meaning": "cántaro, jarra"
     }
   },
   "lexemes": {
@@ -9880,6 +9940,282 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["harzaót"]
+        }
+      }
+    },
+    "word-659": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lisgór"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["sogér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["sogéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sogrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sogrót"]
+        }
+      }
+    },
+    "word-660": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["liftóach"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["potéach"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["potáchat"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["potchím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["potchót"]
+        }
+      }
+    },
+    "word-661": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["snif"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["snifím"]
+        }
+      }
+    },
+    "word-662": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["sagúr"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["sgurá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["sgurím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["sgurót"]
+        }
+      }
+    },
+    "word-663": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["asúr"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["asurá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["asurím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["asurót"]
+        }
+      }
+    },
+    "word-664": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["brit milá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["britót milá"]
+        }
+      }
+    },
+    "word-665": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["beyt hamikdásh"]
+        }
+      }
+    },
+    "word-666": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["dat"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["datót"]
+        }
+      }
+    },
+    "word-667": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["mizvá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["mizvót"]
+        }
+      }
+    },
+    "word-668": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehachlít"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["machlít"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["machlitá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["machlitím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["machlitót"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hechlítu"],
+          "gloss": "decidieron"
+        }
+      }
+    },
+    "word-669": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["milchamá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["milchamót"]
+        }
+      }
+    },
+    "word-670": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["yevaní"]
+        },
+        "noun-feminine-singular": {
+          "pronunciations": ["yevaniyá"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["yevaním"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["yevaniyót"]
+        }
+      }
+    },
+    "word-671": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["zavá"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["zvaót"]
+        }
+      }
+    },
+    "word-672": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lenazéach"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["menazéach"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["menazáchat"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["menazchím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["menazchót"]
+        }
+      }
+    },
+    "word-673": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lenakót"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["menaké"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["menaká"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["menakím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["menakót"]
+        }
+      }
+    },
+    "word-674": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lidlók"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["dolék"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["doléket"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["dolkím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["dolkót"]
+        }
+      }
+    },
+    "word-675": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["saháv"]
+        }
+      }
+    },
+    "word-676": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["shémen"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["shmaním"]
+        }
+      }
+    },
+    "word-677": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["tahór"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["tehorá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["tehorím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["tehorót"]
+        }
+      }
+    },
+    "word-678": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kad"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kadím"]
         }
       }
     }
