@@ -2077,6 +2077,99 @@
     },
     "word-679": {
       "meaning": "религиозный, верующий. О женщине говорят דתייה или דתית. В остальных случаях женская форма — דתית, например מסורת דתית — религиозная традиция"
+    },
+    "word-680": {
+      "meaning": "быть. В настоящем времени связку обычно опускают. אני בבית — я дома"
+    },
+    "word-681": {
+      "meaning": "не (при запрете или просьбе с глаголом в будущем времени). אל תדאג — не волнуйся"
+    },
+    "word-682": {
+      "meaning": "беспокоиться, волноваться. לדאוג ל־ — беспокоиться о ком-либо, заботиться о ком-либо"
+    },
+    "word-683": {
+      "meaning": "звонить по телефону, связываться"
+    },
+    "word-684": {
+      "meaning": "занятый (о месте или телефонной линии). הקו תפוס — линия занята"
+    },
+    "word-685": {
+      "meaning": "линия, черта, маршрут"
+    },
+    "word-686": {
+      "meaning": "основа, база"
+    },
+    "word-687": {
+      "meaning": "скучать, тосковать по кому-либо или чему-либо. להתגעגע ל־ — скучать по…"
+    },
+    "word-688": {
+      "meaning": "кухня"
+    },
+    "word-689": {
+      "meaning": "общение, коммуникация, связь. כלי תקשורת — средства массовой информации"
+    },
+    "word-690": {
+      "meaning": "искать"
+    },
+    "word-691": {
+      "meaning": "серьёзный"
+    },
+    "word-692": {
+      "meaning": "связь, контакт, отношения. Также узел"
+    },
+    "word-693": {
+      "meaning": "место, объект (например, исторический), сайт в интернете"
+    },
+    "word-694": {
+      "meaning": "знакомство, ознакомление. אתר היכרויות — сайт знакомств"
+    },
+    "word-695": {
+      "meaning": "компания, фирма, общество"
+    },
+    "word-696": {
+      "meaning": "вид, тип, пол, грамматический род"
+    },
+    "word-697": {
+      "meaning": "низкий, невысокий (в том числе о росте)"
+    },
+    "word-698": {
+      "meaning": "толстый, полный"
+    },
+    "word-699": {
+      "meaning": "худой, стройный"
+    },
+    "word-700": {
+      "meaning": "очаровательный, прелестный"
+    },
+    "word-701": {
+      "meaning": "заканчивать, завершать"
+    },
+    "word-702": {
+      "meaning": "поле"
+    },
+    "word-703": {
+      "meaning": "аэропорт, аэродром"
+    },
+    "word-704": {
+      "meaning": "президент, глава государства"
+    },
+    "word-705": {
+      "meaning": "правительство"
+    },
+    "word-706": {
+      "meaning": "внутренняя часть. משרד הפנים — Министерство внутренних дел"
+    },
+    "word-707": {
+      "meaning": "всё ещё, по-прежнему. עדיין לא — ещё не"
+    },
+    "word-708": {
+      "meaning": "сидение (действие или положение тела), пребывание или проживание в каком-либо месте, заседание или совещание, ешива (учебное заведение, где изучают Тору и Талмуд)"
+    },
+    "word-709": {
+      "meaning": "любовь"
+    },
+    "word-710": {
+      "meaning": "раз. Как наречие — однажды, когда-то, прежде"
     }
   },
   "lexemes": {
@@ -10235,6 +10328,391 @@
         },
         "agreement-feminine-plural": {
           "pronunciations": ["датийо́т"]
+        }
+      }
+    },
+    "word-680": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лиhйо́т"]
+        }
+      }
+    },
+    "word-681": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["аль"]
+        }
+      }
+    },
+    "word-682": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лидъо́г"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["доэ́г"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["доэ́гет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["доаги́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["доаго́т"]
+        }
+      }
+    },
+    "word-683": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhиткаше́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["миткаше́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["миткаше́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["миткашри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["миткашро́т"]
+        }
+      }
+    },
+    "word-684": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["тафу́с"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["тфуса́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["тфуси́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["тфусо́т"]
+        }
+      }
+    },
+    "word-685": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["кав"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["кави́м"]
+        }
+      }
+    },
+    "word-686": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["баси́с"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["бсиси́м"]
+        }
+      }
+    },
+    "word-687": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhитгааге́а"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["митгааге́а"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["митгаага́ат"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["митгаагъи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["митгаагъо́т"]
+        }
+      }
+    },
+    "word-688": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["митба́х"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["митбахи́м"]
+        }
+      }
+    },
+    "word-689": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["тикшо́рет"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["тикшоро́т"]
+        }
+      }
+    },
+    "word-690": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лехапе́с"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мехапе́с"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мехапе́сет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мехапси́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мехапсо́т"]
+        }
+      }
+    },
+    "word-691": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["рецини́"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["рецини́т"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["рецинийи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["рецинийо́т"]
+        }
+      }
+    },
+    "word-692": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ке́шер"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["кшари́м"]
+        }
+      }
+    },
+    "word-693": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ата́р"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["атари́м"]
+        }
+      }
+    },
+    "word-694": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["hекеру́т"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["hекеруйо́т"]
+        }
+      }
+    },
+    "word-695": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хевра́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хаваро́т"]
+        }
+      }
+    },
+    "word-696": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["мин"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["мини́м"]
+        }
+      }
+    },
+    "word-697": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["наму́х"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["немуха́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["немухи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["немухо́т"]
+        }
+      }
+    },
+    "word-698": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["шаме́н"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["шмена́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["шмени́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["шмено́т"]
+        }
+      }
+    },
+    "word-699": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["разе́"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["раза́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["рази́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["разо́т"]
+        }
+      }
+    },
+    "word-700": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["макси́м"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["максима́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["максими́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["максимо́т"]
+        }
+      }
+    },
+    "word-701": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лигмо́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["гоме́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["гоме́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["гомри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["гомро́т"]
+        }
+      }
+    },
+    "word-702": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["саде́"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["садо́т"]
+        }
+      }
+    },
+    "word-703": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["сде теуфа́"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["сдот теуфа́"]
+        }
+      }
+    },
+    "word-704": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["наси́"]
+        },
+        "noun-feminine-singular": {
+          "pronunciations": ["несиа́"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["несии́м"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["несио́т"]
+        }
+      }
+    },
+    "word-705": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["мемшала́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["мемшало́т"]
+        }
+      }
+    },
+    "word-706": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["пним"]
+        }
+      }
+    },
+    "word-707": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ада́йин"]
+        }
+      }
+    },
+    "word-708": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["йешива́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["йешиво́т"]
+        }
+      }
+    },
+    "word-709": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["аhава́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["аhаво́т"]
+        }
+      }
+    },
+    "word-710": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["па́ам"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["пеами́м"]
         }
       }
     }

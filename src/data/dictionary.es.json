@@ -2077,6 +2077,99 @@
     },
     "word-679": {
       "meaning": "religioso, creyente. Para una mujer se usa דתייה o דתית. En los demás casos, la forma femenina es דתית, por ejemplo מסורת דתית — tradición religiosa"
+    },
+    "word-680": {
+      "meaning": "ser, estar. En presente suele omitirse la cópula. אני בבית — estoy en casa"
+    },
+    "word-681": {
+      "meaning": "no (para prohibiciones o peticiones, con el verbo en futuro). אל תדאג — no te preocupes"
+    },
+    "word-682": {
+      "meaning": "preocuparse. לדאוג ל־ — preocuparse por alguien, cuidar de alguien"
+    },
+    "word-683": {
+      "meaning": "llamar por teléfono, ponerse en contacto"
+    },
+    "word-684": {
+      "meaning": "ocupado (un asiento o una línea telefónica). הקו תפוס — la línea está ocupada"
+    },
+    "word-685": {
+      "meaning": "línea, raya, ruta"
+    },
+    "word-686": {
+      "meaning": "base, fundamento"
+    },
+    "word-687": {
+      "meaning": "extrañar, echar de menos a alguien o algo. El complemento lleva ל־"
+    },
+    "word-688": {
+      "meaning": "cocina"
+    },
+    "word-689": {
+      "meaning": "comunicación. כלי תקשורת — medios de comunicación"
+    },
+    "word-690": {
+      "meaning": "buscar"
+    },
+    "word-691": {
+      "meaning": "serio"
+    },
+    "word-692": {
+      "meaning": "vínculo, contacto, relación. También nudo"
+    },
+    "word-693": {
+      "meaning": "lugar, sitio de interés, sitio web"
+    },
+    "word-694": {
+      "meaning": "conocimiento de alguien o algo. אתר היכרויות — sitio de citas"
+    },
+    "word-695": {
+      "meaning": "empresa, compañía, sociedad"
+    },
+    "word-696": {
+      "meaning": "especie, tipo, sexo, género gramatical"
+    },
+    "word-697": {
+      "meaning": "bajo, de baja estatura"
+    },
+    "word-698": {
+      "meaning": "gordo, corpulento"
+    },
+    "word-699": {
+      "meaning": "delgado, flaco"
+    },
+    "word-700": {
+      "meaning": "encantador"
+    },
+    "word-701": {
+      "meaning": "terminar, acabar"
+    },
+    "word-702": {
+      "meaning": "campo"
+    },
+    "word-703": {
+      "meaning": "aeropuerto, aeródromo"
+    },
+    "word-704": {
+      "meaning": "presidente, presidenta, jefe o jefa de Estado"
+    },
+    "word-705": {
+      "meaning": "gobierno"
+    },
+    "word-706": {
+      "meaning": "interior, parte interna. משרד הפנים — Ministerio del Interior"
+    },
+    "word-707": {
+      "meaning": "todavía, aún. עדיין לא — todavía no"
+    },
+    "word-708": {
+      "meaning": "acción de sentarse o postura sentada, estancia o residencia en un lugar, sesión o reunión, yeshivá (centro de estudios de la Torá y el Talmud)"
+    },
+    "word-709": {
+      "meaning": "amor"
+    },
+    "word-710": {
+      "meaning": "vez. Como adverbio — una vez, en otro tiempo, antes"
     }
   },
   "lexemes": {
@@ -10235,6 +10328,391 @@
         },
         "agreement-feminine-plural": {
           "pronunciations": ["datiyót"]
+        }
+      }
+    },
+    "word-680": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lihyót"]
+        }
+      }
+    },
+    "word-681": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["al"]
+        }
+      }
+    },
+    "word-682": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lidóg"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["doég"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["doéget"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["doagím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["doagót"]
+        }
+      }
+    },
+    "word-683": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehitkashér"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mitkashér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mitkashéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mitkashrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mitkashrót"]
+        }
+      }
+    },
+    "word-684": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["tafús"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["tfusá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["tfusím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["tfusót"]
+        }
+      }
+    },
+    "word-685": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kav"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kavím"]
+        }
+      }
+    },
+    "word-686": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["basís"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["bsisím"]
+        }
+      }
+    },
+    "word-687": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehitgaagéa"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mitgaagéa"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mitgaagáat"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mitgaagím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mitgaagót"]
+        }
+      }
+    },
+    "word-688": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["mitbách"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["mitbachím"]
+        }
+      }
+    },
+    "word-689": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["tikshóret"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["tikshorót"]
+        }
+      }
+    },
+    "word-690": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lechapés"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mechapés"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mechapéset"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mechapsím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mechapsót"]
+        }
+      }
+    },
+    "word-691": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["reziní"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["rezinít"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["reziniyím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["reziniyót"]
+        }
+      }
+    },
+    "word-692": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["késher"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ksharím"]
+        }
+      }
+    },
+    "word-693": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["atár"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["atarím"]
+        }
+      }
+    },
+    "word-694": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["hekerút"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["hekeruyót"]
+        }
+      }
+    },
+    "word-695": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chevrá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chavarót"]
+        }
+      }
+    },
+    "word-696": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["min"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["miním"]
+        }
+      }
+    },
+    "word-697": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["namúch"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["nemuchá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["nemuchím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["nemuchót"]
+        }
+      }
+    },
+    "word-698": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["shamén"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["shmená"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["shmením"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["shmenót"]
+        }
+      }
+    },
+    "word-699": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["rasé"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["rasá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["rasím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["rasót"]
+        }
+      }
+    },
+    "word-700": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["maksím"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["maksimá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["maksimím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["maksimót"]
+        }
+      }
+    },
+    "word-701": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["ligmór"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["gomér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["goméret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["gomrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["gomrót"]
+        }
+      }
+    },
+    "word-702": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["sadé"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["sadót"]
+        }
+      }
+    },
+    "word-703": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["sde teufá"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["sdot teufá"]
+        }
+      }
+    },
+    "word-704": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["nasí"]
+        },
+        "noun-feminine-singular": {
+          "pronunciations": ["nesiá"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["nesiím"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["nesiót"]
+        }
+      }
+    },
+    "word-705": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["memshalá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["memshalót"]
+        }
+      }
+    },
+    "word-706": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["pnim"]
+        }
+      }
+    },
+    "word-707": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["adáyin"]
+        }
+      }
+    },
+    "word-708": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["yeshivá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["yeshivót"]
+        }
+      }
+    },
+    "word-709": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["ahavá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["ahavót"]
+        }
+      }
+    },
+    "word-710": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["páam"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["peamím"]
         }
       }
     }
