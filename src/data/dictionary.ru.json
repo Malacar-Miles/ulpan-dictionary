@@ -2170,6 +2170,21 @@
     },
     "word-710": {
       "meaning": "раз. Как наречие — однажды, когда-то, прежде"
+    },
+    "word-711": {
+      "meaning": "рот, уста"
+    },
+    "word-712": {
+      "meaning": "кино, кинематограф. О кинотеатре говорят также בית קולנוע, во множественном числе — בתי קולנוע"
+    },
+    "word-713": {
+      "meaning": "публика, аудитория, зрители или слушатели"
+    },
+    "word-714": {
+      "meaning": "вывеска, табличка"
+    },
+    "word-715": {
+      "meaning": "приём. קבלת קהל — приём посетителей"
     }
   },
   "lexemes": {
@@ -10713,6 +10728,53 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["пеами́м"]
+        }
+      }
+    },
+    "word-711": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["пе"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["пийо́т"]
+        }
+      }
+    },
+    "word-712": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["кольно́а"]
+        }
+      }
+    },
+    "word-713": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["каhа́ль"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["кеhали́м"]
+        }
+      }
+    },
+    "word-714": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ше́лет"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["шлати́м"]
+        }
+      }
+    },
+    "word-715": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["кабала́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["кабало́т"]
         }
       }
     }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "sections": [
     {
       "entries": [
@@ -1188,6 +1188,26 @@
           "items": [
             {
               "lexemeId": "word-704",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-711",
+          "addedAt": "2026-12-13",
+          "items": [
+            {
+              "lexemeId": "word-711",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-713",
+          "addedAt": "2026-12-13",
+          "items": [
+            {
+              "lexemeId": "word-713",
               "defaultFormId": "noun-masculine-singular"
             }
           ]
@@ -2996,6 +3016,26 @@
               "defaultFormId": "noun-masculine-singular"
             }
           ]
+        },
+        {
+          "id": "word-712",
+          "addedAt": "2026-12-13",
+          "items": [
+            {
+              "lexemeId": "word-712",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-714",
+          "addedAt": "2026-12-13",
+          "items": [
+            {
+              "lexemeId": "word-714",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "places"
@@ -4278,6 +4318,16 @@
           "items": [
             {
               "lexemeId": "word-710",
+              "defaultFormId": "noun-feminine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-715",
+          "addedAt": "2026-12-13",
+          "items": [
+            {
+              "lexemeId": "word-715",
               "defaultFormId": "noun-feminine-singular"
             }
           ]
@@ -37610,6 +37660,167 @@
             {
               "hebrew": "פעמים",
               "hebrewWithNiqqud": "פְּעָמִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-711": {
+      "lemma": "פה",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "פה",
+              "hebrewWithNiqqud": "פֶּה"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "פיות",
+              "hebrewWithNiqqud": "פִּיּוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-712": {
+      "lemma": "קולנוע",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "קולנוע",
+              "hebrewWithNiqqud": "קוֹלְנוֹעַ"
+            }
+          ]
+        }
+      ]
+    },
+    "word-713": {
+      "lemma": "קהל",
+      "partOfSpeech": "noun",
+      "root": "ק־ה־ל",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "קהל",
+              "hebrewWithNiqqud": "קָהָל"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "קהלים",
+              "hebrewWithNiqqud": "קְהָלִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-714": {
+      "lemma": "שלט",
+      "partOfSpeech": "noun",
+      "root": "ש־ל־ט",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שלט",
+              "hebrewWithNiqqud": "שֶׁלֶט"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שלטים",
+              "hebrewWithNiqqud": "שְׁלָטִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-715": {
+      "lemma": "קבלה",
+      "partOfSpeech": "noun",
+      "root": "ק־ב־ל",
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "קבלה",
+              "hebrewWithNiqqud": "קַבָּלָה"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "קבלות",
+              "hebrewWithNiqqud": "קַבָּלוֹת"
             }
           ]
         }

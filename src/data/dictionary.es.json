@@ -2170,6 +2170,21 @@
     },
     "word-710": {
       "meaning": "vez. Como adverbio — una vez, en otro tiempo, antes"
+    },
+    "word-711": {
+      "meaning": "boca"
+    },
+    "word-712": {
+      "meaning": "cine como arte o sala de proyección. Para la sala también se dice בית קולנוע, en plural בתי קולנוע"
+    },
+    "word-713": {
+      "meaning": "público, audiencia, espectadores u oyentes"
+    },
+    "word-714": {
+      "meaning": "letrero, cartel"
+    },
+    "word-715": {
+      "meaning": "recepción. קבלת קהל — atención al público"
     }
   },
   "lexemes": {
@@ -10713,6 +10728,53 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["peamím"]
+        }
+      }
+    },
+    "word-711": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["pe"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["piyót"]
+        }
+      }
+    },
+    "word-712": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kolnóa"]
+        }
+      }
+    },
+    "word-713": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kahál"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kehalím"]
+        }
+      }
+    },
+    "word-714": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["shélet"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["shlatím"]
+        }
+      }
+    },
+    "word-715": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["kabalá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["kabalót"]
         }
       }
     }
