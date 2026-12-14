@@ -2185,6 +2185,33 @@
     },
     "word-715": {
       "meaning": "recepción. קבלת קהל — atención al público"
+    },
+    "word-716": {
+      "meaning": "llamar por teléfono, sonar. לצלצל למישהו — llamar a alguien"
+    },
+    "word-717": {
+      "meaning": "paquete, bulto"
+    },
+    "word-718": {
+      "meaning": "WhatsApp, aplicación de mensajería. Tras la preposición ב־ se escribe בווטסאפ — en WhatsApp"
+    },
+    "word-719": {
+      "meaning": "enviar mensajes de texto, mandar un SMS (coloquial)"
+    },
+    "word-720": {
+      "meaning": "fijar, establecer. לקבוע פגישה — concertar una cita"
+    },
+    "word-721": {
+      "meaning": "cita romántica"
+    },
+    "word-722": {
+      "meaning": "libre, disponible. אתה פנוי? — ¿Estás libre?"
+    },
+    "word-723": {
+      "meaning": "piel, cuero"
+    },
+    "word-724": {
+      "meaning": "ascensor"
     }
   },
   "lexemes": {
@@ -10775,6 +10802,126 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["kabalót"]
+        }
+      }
+    },
+    "word-716": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lezalzél"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mezalzél"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mezalzélet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mezalzelím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mezalzelót"]
+        }
+      }
+    },
+    "word-717": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chavilá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chavilót"]
+        }
+      }
+    },
+    "word-718": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["vatsáp", "vatsáp"]
+        }
+      }
+    },
+    "word-719": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lesamés"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mesamés"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mesaméset"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mesamsím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mesamsót"]
+        }
+      }
+    },
+    "word-720": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["likbóa"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["kovéa"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["kováat"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["kovím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["kovót"]
+        }
+      }
+    },
+    "word-721": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["deyt"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["déytim"]
+        }
+      }
+    },
+    "word-722": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["panúy"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["pnuyá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["pnuyím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["pnuyót"]
+        }
+      }
+    },
+    "word-723": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["or"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["orót"]
+        }
+      }
+    },
+    "word-724": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["maalít"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["maaliyót"]
         }
       }
     }

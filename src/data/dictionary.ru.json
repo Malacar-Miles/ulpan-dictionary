@@ -2185,6 +2185,33 @@
     },
     "word-715": {
       "meaning": "приём. קבלת קהל — приём посетителей"
+    },
+    "word-716": {
+      "meaning": "звонить, звенеть. לצלצל למישהו — позвонить кому-либо"
+    },
+    "word-717": {
+      "meaning": "посылка, пакет, свёрток"
+    },
+    "word-718": {
+      "meaning": "WhatsApp, приложение для обмена сообщениями. После предлога ב־ пишется בווטסאפ — в WhatsApp"
+    },
+    "word-719": {
+      "meaning": "отправлять СМС, писать сообщения (разговорное)"
+    },
+    "word-720": {
+      "meaning": "назначать, устанавливать. לקבוע פגישה — назначить встречу, договориться о встрече"
+    },
+    "word-721": {
+      "meaning": "свидание (романтическая встреча)"
+    },
+    "word-722": {
+      "meaning": "свободный, незанятый. אתה פנוי? — Ты свободен?"
+    },
+    "word-723": {
+      "meaning": "кожа, шкура"
+    },
+    "word-724": {
+      "meaning": "лифт"
     }
   },
   "lexemes": {
@@ -10775,6 +10802,126 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["кабало́т"]
+        }
+      }
+    },
+    "word-716": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лецальце́ль"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мецальце́ль"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мецальце́лет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мецальцели́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мецальцело́т"]
+        }
+      }
+    },
+    "word-717": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хавила́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хавило́т"]
+        }
+      }
+    },
+    "word-718": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ватса́п", "ватса́п"]
+        }
+      }
+    },
+    "word-719": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лесаме́с"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["месаме́с"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["месаме́сет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["месамси́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["месамсо́т"]
+        }
+      }
+    },
+    "word-720": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["ликбо́а"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["кове́а"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["кова́ат"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ковъи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ковъо́т"]
+        }
+      }
+    },
+    "word-721": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["дейт"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["де́йтим"]
+        }
+      }
+    },
+    "word-722": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["пану́й"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["пнуя́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["пнуйи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["пнуйо́т"]
+        }
+      }
+    },
+    "word-723": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ор"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["оро́т"]
+        }
+      }
+    },
+    "word-724": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["маали́т"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["маалийо́т"]
         }
       }
     }
