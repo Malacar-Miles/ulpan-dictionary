@@ -924,7 +924,7 @@
       "meaning": "esperar. Se usa ל־ ante la persona o cosa que se espera."
     },
     "word-389": {
-      "meaning": "conocer a alguien o algo, reconocer"
+      "meaning": "conocer a alguien o algo, reconocer. Se usa את delante del complemento directo definido. את מי אתה מכיר? — ¿A quién conoces?"
     },
     "word-392": {
       "meaning": "llorar"
@@ -2212,6 +2212,30 @@
     },
     "word-724": {
       "meaning": "ascensor"
+    },
+    "word-725": {
+      "meaning": "se puede, es posible. אפשר להיכנס? — ¿Se puede entrar?"
+    },
+    "word-726": {
+      "meaning": "partícula de negación equivalente a «no» o «in-». אי אפשר — no se puede, es imposible."
+    },
+    "word-727": {
+      "meaning": "sabroso, rico"
+    },
+    "word-728": {
+      "meaning": "gritar"
+    },
+    "word-729": {
+      "meaning": "cuando (conjunción). Se escribe unido a la palabra siguiente. כשאני רעב… — Cuando tengo hambre… (habla un hombre)."
+    },
+    "word-730": {
+      "meaning": "sediento. אני צמא — Tengo sed (habla un hombre)."
+    },
+    "word-731": {
+      "meaning": "invitar, pedir, encargar"
+    },
+    "word-732": {
+      "meaning": "prenda de vestir"
     }
   },
   "lexemes": {
@@ -5694,7 +5718,8 @@
           "pronunciations": ["magía"]
         },
         "present-feminine-singular": {
-          "pronunciations": ["magiá"]
+          "pronunciations": ["magiyá"],
+          "gloss": "ella llega (también magiá)"
         },
         "present-masculine-plural": {
           "pronunciations": ["magiím"]
@@ -10922,6 +10947,107 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["maaliyót"]
+        }
+      }
+    },
+    "word-725": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["efshár"]
+        }
+      }
+    },
+    "word-726": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["i"]
+        }
+      }
+    },
+    "word-727": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["taím"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["teimá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["teimím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["teimót"]
+        }
+      }
+    },
+    "word-728": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lizók"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["zoék"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["zoéket"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["zoakím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["zoakót"]
+        }
+      }
+    },
+    "word-729": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kshe"]
+        }
+      }
+    },
+    "word-730": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["zamé"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["zmeá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["zmeím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["zmeót"]
+        }
+      }
+    },
+    "word-731": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehasmín"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["masmín"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["masminá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["masminím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["masminót"]
+        }
+      }
+    },
+    "word-732": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["béged"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["bgadím"]
         }
       }
     }

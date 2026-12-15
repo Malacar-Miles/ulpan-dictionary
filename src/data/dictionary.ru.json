@@ -924,7 +924,7 @@
       "meaning": "ждать. Перед тем, кого или чего ждут, ставится ל־."
     },
     "word-389": {
-      "meaning": "знать, быть знакомым с кем-либо или чем-либо, узнавать"
+      "meaning": "знать, быть знакомым с кем-либо или чем-либо, узнавать. Перед определённым прямым дополнением ставится את. את מי אתה מכיר? — Кого ты знаешь?"
     },
     "word-392": {
       "meaning": "плакать"
@@ -2212,6 +2212,30 @@
     },
     "word-724": {
       "meaning": "лифт"
+    },
+    "word-725": {
+      "meaning": "можно, возможно. אפשר להיכנס? — Можно войти?"
+    },
+    "word-726": {
+      "meaning": "не-, без- (отрицательная частица). אי אפשר — нельзя, невозможно."
+    },
+    "word-727": {
+      "meaning": "вкусный"
+    },
+    "word-728": {
+      "meaning": "кричать"
+    },
+    "word-729": {
+      "meaning": "когда (союз). Пишется слитно со следующим словом. כשאני רעב… — Когда я голоден…"
+    },
+    "word-730": {
+      "meaning": "испытывающий жажду. אני צמא — Я хочу пить (говорит мужчина)."
+    },
+    "word-731": {
+      "meaning": "приглашать, заказывать"
+    },
+    "word-732": {
+      "meaning": "предмет одежды"
     }
   },
   "lexemes": {
@@ -5694,7 +5718,8 @@
           "pronunciations": ["маги́а"]
         },
         "present-feminine-singular": {
-          "pronunciations": ["магиа́"]
+          "pronunciations": ["магийа́"],
+          "gloss": "она прибывает (также магиа́)"
         },
         "present-masculine-plural": {
           "pronunciations": ["магии́м"]
@@ -10922,6 +10947,107 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["маалийо́т"]
+        }
+      }
+    },
+    "word-725": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["эфша́р"]
+        }
+      }
+    },
+    "word-726": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["и"]
+        }
+      }
+    },
+    "word-727": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["таи́м"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["теима́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["теими́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["теимо́т"]
+        }
+      }
+    },
+    "word-728": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лицъо́к"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["цоэ́к"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["цоэ́кет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["цоаки́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["цоако́т"]
+        }
+      }
+    },
+    "word-729": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["кше"]
+        }
+      }
+    },
+    "word-730": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["цамэ́"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["цмеа́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["цмеи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["цмео́т"]
+        }
+      }
+    },
+    "word-731": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhазми́н"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мазми́н"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мазмина́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мазмини́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мазмино́т"]
+        }
+      }
+    },
+    "word-732": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["бе́гед"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["бгади́м"]
         }
       }
     }

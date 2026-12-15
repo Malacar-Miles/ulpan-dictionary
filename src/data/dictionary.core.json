@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "sections": [
     {
       "entries": [
@@ -3066,6 +3066,16 @@
               "defaultFormId": "noun-feminine-singular"
             }
           ]
+        },
+        {
+          "id": "word-732",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-732",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "places"
@@ -5446,6 +5456,36 @@
               "defaultFormId": "infinitive"
             }
           ]
+        },
+        {
+          "id": "word-725",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-725",
+              "defaultFormId": "fixed"
+            }
+          ]
+        },
+        {
+          "id": "word-728",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-728",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-731",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-731",
+              "defaultFormId": "infinitive"
+            }
+          ]
         }
       ],
       "id": "verbs"
@@ -6471,6 +6511,26 @@
               "defaultFormId": "agreement-masculine-singular"
             }
           ]
+        },
+        {
+          "id": "word-727",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-727",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-730",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-730",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "adjectives"
@@ -6988,6 +7048,26 @@
           "items": [
             {
               "lexemeId": "word-681",
+              "defaultFormId": "fixed"
+            }
+          ]
+        },
+        {
+          "id": "word-726",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-726",
+              "defaultFormId": "fixed"
+            }
+          ]
+        },
+        {
+          "id": "word-729",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-729",
               "defaultFormId": "fixed"
             }
           ]
@@ -38364,6 +38444,374 @@
             {
               "hebrew": "מעליות",
               "hebrewWithNiqqud": "מַעֲלִיּוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-725": {
+      "lemma": "אפשר",
+      "partOfSpeech": "adverb",
+      "root": null,
+      "forms": [
+        {
+          "id": "fixed",
+          "grammar": {
+            "kind": "fixed"
+          },
+          "variants": [
+            {
+              "hebrew": "אפשר",
+              "hebrewWithNiqqud": "אֶפְשָׁר"
+            }
+          ]
+        }
+      ]
+    },
+    "word-726": {
+      "lemma": "אי",
+      "partOfSpeech": "particle",
+      "root": null,
+      "forms": [
+        {
+          "id": "fixed",
+          "grammar": {
+            "kind": "fixed"
+          },
+          "variants": [
+            {
+              "hebrew": "אי",
+              "hebrewWithNiqqud": "אִי"
+            }
+          ]
+        }
+      ]
+    },
+    "word-727": {
+      "lemma": "טעים",
+      "partOfSpeech": "adjective",
+      "root": "ט־ע־ם",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "טעים",
+              "hebrewWithNiqqud": "טָעִים"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "טעימה",
+              "hebrewWithNiqqud": "טְעִימָה"
+            }
+          ]
+        },
+        {
+          "id": "agreement-masculine-plural",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "טעימים",
+              "hebrewWithNiqqud": "טְעִימִים"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-plural",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "טעימות",
+              "hebrewWithNiqqud": "טְעִימוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-728": {
+      "lemma": "לצעוק",
+      "partOfSpeech": "verb",
+      "root": "צ־ע־ק",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "לצעוק",
+              "hebrewWithNiqqud": "לִצְעֹק"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "צועק",
+              "hebrewWithNiqqud": "צוֹעֵק"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "צועקת",
+              "hebrewWithNiqqud": "צוֹעֶקֶת"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "צועקים",
+              "hebrewWithNiqqud": "צוֹעֲקִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "צועקות",
+              "hebrewWithNiqqud": "צוֹעֲקוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-729": {
+      "lemma": "כש־",
+      "partOfSpeech": "conjunction",
+      "root": null,
+      "forms": [
+        {
+          "id": "fixed",
+          "grammar": {
+            "kind": "fixed"
+          },
+          "variants": [
+            {
+              "hebrew": "כש־",
+              "hebrewWithNiqqud": "כְּשֶׁ־"
+            }
+          ]
+        }
+      ]
+    },
+    "word-730": {
+      "lemma": "צמא",
+      "partOfSpeech": "adjective",
+      "root": "צ־מ־א",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "צמא",
+              "hebrewWithNiqqud": "צָמֵא"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "צמאה",
+              "hebrewWithNiqqud": "צְמֵאָה"
+            }
+          ]
+        },
+        {
+          "id": "agreement-masculine-plural",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "צמאים",
+              "hebrewWithNiqqud": "צְמֵאִים"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-plural",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "צמאות",
+              "hebrewWithNiqqud": "צְמֵאוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-731": {
+      "lemma": "להזמין",
+      "partOfSpeech": "verb",
+      "root": "ז־מ־ן",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "להזמין",
+              "hebrewWithNiqqud": "לְהַזְמִין"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מזמין",
+              "hebrewWithNiqqud": "מַזְמִין"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מזמינה",
+              "hebrewWithNiqqud": "מַזְמִינָה"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מזמינים",
+              "hebrewWithNiqqud": "מַזְמִינִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מזמינות",
+              "hebrewWithNiqqud": "מַזְמִינוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-732": {
+      "lemma": "בגד",
+      "partOfSpeech": "noun",
+      "root": "ב־ג־ד",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "בגד",
+              "hebrewWithNiqqud": "בֶּגֶד"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "בגדים",
+              "hebrewWithNiqqud": "בְּגָדִים"
             }
           ]
         }
