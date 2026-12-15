@@ -53,16 +53,45 @@ export const queryParts = (query: string, locale: Locale = 'ru') => {
     .filter(Boolean);
 };
 
-export const matches = (fields: string[], query: string, locale: Locale = 'ru') => {
-  const parts = queryParts(query, locale);
-  if (!parts.length) return true;
-  const values = fields.flatMap((field) => searchForms(field, locale).map(({ value }) => value));
-  const whole = searchable(query, locale).value;
-  return (
-    values.some((value) => value.includes(whole)) ||
-    parts.every((part) => values.some((value) => value.includes(part)))
-  );
+const isWholeWord = ({ value, ranges }: ReturnType<typeof searchable>, needle: string) => {
+  for (let i = value.indexOf(needle); i >= 0; i = value.indexOf(needle, i + 1)) {
+    const end = i + needle.length;
+    if (
+      (i === 0 || ranges[i - 1].end < ranges[i].start) &&
+      (end === ranges.length || ranges[end - 1].end < ranges[end].start)
+    )
+      return true;
+  }
+  return false;
 };
+
+// Fields are grouped from highest to lowest priority. A whole word in any
+// group beats a substring in every group.
+export const createSearchRanker = (query: string, locale: Locale) => {
+  const whole = searchable(query, locale).value;
+  if (!whole) return null;
+  const parts = queryParts(query, locale);
+  return (groups: string[][]) => {
+    const fields = groups.flatMap((group, priority) =>
+      group.flatMap((text) => searchForms(text, locale).map((form) => ({ form, priority }))),
+    );
+    const rank = (needle: string) => {
+      let best = Infinity;
+      for (const { form, priority } of fields) {
+        if (!form.value.includes(needle)) continue;
+        if (isWholeWord(form, needle)) return priority;
+        best = Math.min(best, groups.length + priority);
+      }
+      return best;
+    };
+    const phrase = rank(whole);
+    // When terms span fields, all must match. The weakest term sets the rank.
+    return parts.length > 1 && phrase === Infinity ? Math.max(...parts.map(rank)) : phrase;
+  };
+};
+
+export const matches = (fields: string[], query: string, locale: Locale = 'ru') =>
+  createSearchRanker(query, locale)?.([fields]) !== Infinity;
 
 export const highlightRanges = (text: string, query: string, locale: Locale = 'ru') => {
   const forms = searchForms(text, locale);

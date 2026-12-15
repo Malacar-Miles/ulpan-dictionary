@@ -18,13 +18,17 @@ export const SectionHeading = memo(
     return (
       <>
         <div className={styles['section-title']}>
-          <h3>{section.title}</h3>
-          <span>{section.entries.length}</span>
+          {section.title && (
+            <>
+              <h3>{section.title}</h3>
+              <span>{section.entries.length}</span>
+            </>
+          )}
           <div />
           <button
             type="button"
             className={styles['section-select']}
-            aria-label={`${action}: ${section.title}`}
+            aria-label={section.title ? `${action}: ${section.title}` : action}
             aria-pressed={allSelected ? true : someSelected ? 'mixed' : false}
             onClick={() => onToggleSection(section.entries.map((entry) => entry.id))}
           >

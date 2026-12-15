@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { highlightRanges, matches, searchable } from '../src/search';
-import { getEntrySpellings } from '../src/helpers/dictionary';
+import { createSearchRanker, highlightRanges, matches, searchable } from '../src/search';
+import { ALL_TOPICS, filterSections, getEntrySpellings } from '../src/helpers/dictionary';
 
 describe('dictionary search', () => {
   it('normalizes accents, niqqud, punctuation, case, spaces, and transcription variants', () => {
@@ -64,4 +64,67 @@ it('normalizes Spanish accents without conflating ñ/n or h/ch', () => {
   expect(highlightRanges('cancio\u0301n', 'cancion', 'es')).toEqual([{ start: 0, end: 8 }]);
   expect(highlightRanges('an\u0303o', 'año', 'es')).toEqual([{ start: 0, end: 4 }]);
   expect(highlightRanges('שָׁלוֹם', 'שלום', 'es')).toEqual([{ start: 0, end: 7 }]);
+});
+
+describe('ranked dictionary results', () => {
+  const card = (
+    id: string,
+    addedAt: string,
+    hebrew: string,
+    hebrewWithNiqqud = '',
+    pronunciation = '',
+    meaning = '',
+  ) => {
+    const row = { key: id, label: '', hebrew, hebrewWithNiqqud, pronunciation };
+    return { id, addedAt, meaning, rows: [row], defaultRow: row };
+  };
+  const old = '2026-01-01',
+    recent = '2026-02-01';
+  const sections = [
+    {
+      id: 'a',
+      title: 'A',
+      note: '',
+      entries: [
+        card('partial', recent, 'שלום'),
+        card('meaning', recent, 'א', '', '', 'один, שם!'),
+        card('old', old, 'שם'),
+      ],
+    },
+    {
+      id: 'b',
+      title: 'B',
+      note: '',
+      entries: [
+        card('pointed', recent, 'ב', 'שֵׁם'),
+        card('new', recent, 'שם טוב'),
+        card('substring', recent, 'משם'),
+      ],
+    },
+  ];
+  it('sorts across topics and uses the selected grouping only for ties', () => {
+    const results = (byDate: boolean) => filterSections(sections, 'שם', ALL_TOPICS, 'ru', byDate);
+    expect(results(false).map((section) => section.title)).toEqual(['']);
+    expect(results(false)[0].entries.map((e) => e.id)).toEqual([
+      'old',
+      'new',
+      'pointed',
+      'meaning',
+      'substring',
+    ]);
+    expect(results(true)[0].entries.map((e) => e.id)).toEqual([
+      'new',
+      'old',
+      'pointed',
+      'meaning',
+      'substring',
+    ]);
+    expect(filterSections(sections, 'שם', 'a')[0].title).toBe('A');
+    expect(filterSections(sections, '?!', ALL_TOPICS)).toEqual(sections);
+  });
+  it('prioritizes complete words, including later occurrences, then transcription', () => {
+    const rank = createSearchRanker('si', 'es')!;
+    expect(rank([[], [], ['sí'], []])).toBeLessThan(rank([[], [], [], ['silla, sí']]));
+    expect(rank([[], [], [], ['silla, sí']])).toBeLessThan(rank([[], [], ['silla'], []]));
+  });
 });

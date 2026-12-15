@@ -4,7 +4,6 @@ import type { DictionarySection } from '../types';
 import {
   ALL_TOPICS,
   filterSections,
-  groupByDateAdded,
   countEntries,
   formatHebrewWordList,
   formatUpdatedDate,
@@ -32,10 +31,20 @@ export const useDictionary = () => {
     if (topic !== null) setSelectedTopic(topic);
   };
   const { results, showFallbackNotice } = useMemo(() => {
-    const matches = filterSections(sections, resultsQuery, activeTopic ?? ALL_TOPICS, locale);
-    if (activeTopic === null)
-      return { results: groupByDateAdded(matches, locale), showFallbackNotice: false };
-    if (matches.length || activeTopic === ALL_TOPICS || !resultsQuery.trim()) {
+    const matches = filterSections(
+      sections,
+      resultsQuery,
+      activeTopic ?? ALL_TOPICS,
+      locale,
+      activeTopic === null,
+    );
+
+    if (
+      activeTopic === null ||
+      matches.length ||
+      activeTopic === ALL_TOPICS ||
+      !resultsQuery.trim()
+    ) {
       return { results: matches, showFallbackNotice: false };
     }
     const allMatches = filterSections(sections, resultsQuery, ALL_TOPICS, locale);

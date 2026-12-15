@@ -1,5 +1,5 @@
 import { grammarLabel } from '../localization/grammar';
-import { matches, highlightRanges } from '../search';
+import { createSearchRanker, highlightRanges } from '../search';
 import type {
   DictionaryData,
   DictionaryLocalization,
@@ -75,16 +75,40 @@ export const filterSections = (
   query: string,
   activeTopic: string,
   locale: Locale = 'ru',
-) =>
-  sections
-    .filter((section) => activeTopic === ALL_TOPICS || section.id === activeTopic)
-    .map((section) => ({
-      ...section,
-      entries: section.entries.filter((entry) =>
-        matches([entry.meaning, ...entry.rows.flatMap(rowFields)], query, locale),
-      ),
-    }))
-    .filter((section) => section.entries.length > 0);
+  byDate = false,
+): DictionarySection[] => {
+  const scope = sections.filter(
+    (section) => activeTopic === ALL_TOPICS || section.id === activeTopic,
+  );
+  const rank = createSearchRanker(query, locale);
+  if (!rank) return byDate ? groupByDateAdded(scope, locale) : scope;
+
+  const hits = scope
+    .flatMap((section) =>
+      section.entries.map((entry) => {
+        const groups: string[][] = [[], [], [], [entry.meaning]];
+        for (const row of entry.rows)
+          rowFields(row).forEach((field, i) => {
+            if (field) groups[i].push(field);
+          });
+        return { entry, section, score: rank(groups) };
+      }),
+    )
+    .filter((hit) => Number.isFinite(hit.score));
+  if (!hits.length) return [];
+
+  // Stable sort preserves topic and card order for equal scores and dates.
+  hits.sort(
+    (a, b) => a.score - b.score || (byDate ? b.entry.addedAt.localeCompare(a.entry.addedAt) : 0),
+  );
+  const entries = hits.map((hit) => hit.entry);
+  const first = hits[0];
+  if (byDate && hits.every((hit) => hit.entry.addedAt === first.entry.addedAt))
+    return groupByDateAdded([{ ...first.section, entries }], locale);
+  if (!byDate && hits.every((hit) => hit.section === first.section))
+    return [{ ...first.section, entries }];
+  return [{ id: 'search-results', title: '', note: '', entries }];
+};
 
 export const groupByDateAdded = (
   sections: DictionarySection[],
