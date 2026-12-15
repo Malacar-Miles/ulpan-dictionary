@@ -29,7 +29,9 @@ type Messages = {
   searchHint: string;
   niqqud: string;
   handwriting: string;
+  handwritingShort?: string;
   translation: string;
+  translationShort?: string;
   revealTranslation: string;
   language: string;
   dictionaryViews: string;
@@ -142,7 +144,9 @@ export const catalogs: Record<Locale, Messages> = {
     searchHint: 'HEBREO · PRONUNCIACIÓN · TRADUCCIÓN',
     niqqud: 'Niqqud',
     handwriting: 'Manuscrita',
+    handwritingShort: 'Manuscr.',
     translation: 'Traducción',
+    translationShort: 'Trad.',
     revealTranslation: 'Mostrar traducción durante 5 segundos',
     language: 'Idioma de la interfaz',
     dictionaryViews: 'Vistas del diccionario',

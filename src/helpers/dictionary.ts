@@ -96,7 +96,7 @@ export const groupByDateAdded = (
       const date = entry.addedAt;
       let group = groups.get(date);
       if (!group) {
-        group = { id: date, title: formatUpdatedDate(date, locale), note: '', entries: [] };
+        group = { id: date, title: formatGroupDate(date, locale), note: '', entries: [] };
         groups.set(date, group);
       }
       group.entries.push(entry);
@@ -109,6 +109,9 @@ export const countEntries = (items: DictionarySection[]) =>
   items.reduce((sum, section) => sum + section.entries.length, 0);
 
 export const formatUpdatedDate = (date: string, locale: Locale = 'ru') =>
+  locale === 'ru' ? date.split('-').reverse().join('.') : formatGroupDate(date, locale);
+
+export const formatGroupDate = (date: string, locale: Locale = 'ru') =>
   new Intl.DateTimeFormat(locale, {
     day: 'numeric',
     month: locale === 'es' ? 'numeric' : 'long',

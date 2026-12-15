@@ -105,3 +105,11 @@
     font-size: 16px;
   }
 }
+
+@media (width < 375px) {
+  .search-wrap {
+    --search-padding: 6px;
+    --search-icon-gap: 5px;
+    height: 44px;
+  }
+}

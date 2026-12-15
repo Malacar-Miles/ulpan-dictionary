@@ -34,8 +34,16 @@ export const DisplayControls = ({
           <NiqqudToggle checked={showNiqqud} onChange={onNiqqudChange} />
           <HandwritingToggle checked={handwriting} onChange={onHandwritingChange} />
           <label data-preserve-search-focus className={styles['niqqud-toggle']}>
-            <input type="checkbox" checked={showTranslation} onChange={onTranslationChange} />
-            <span>{messages.translation}</span>
+            <input
+              type="checkbox"
+              aria-label={messages.translation}
+              checked={showTranslation}
+              onChange={onTranslationChange}
+            />
+            <span className={styles['full-label']}>{messages.translation}</span>
+            {messages.translationShort && (
+              <span className={styles['short-label']}>{messages.translationShort}</span>
+            )}
           </label>
         </div>
         <IconButton

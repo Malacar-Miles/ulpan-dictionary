@@ -11,8 +11,16 @@ export const HandwritingToggle = ({ checked, onChange }: HandwritingToggleProps)
   const { messages } = useLocale();
   return (
     <label data-preserve-search-focus className={displayControlsStyles['handwriting-toggle']}>
-      <input type="checkbox" checked={checked} onChange={onChange} />
-      <span>{messages.handwriting}</span>
+      <input
+        type="checkbox"
+        aria-label={messages.handwriting}
+        checked={checked}
+        onChange={onChange}
+      />
+      <span className={displayControlsStyles['full-label']}>{messages.handwriting}</span>
+      {messages.handwritingShort && (
+        <span className={displayControlsStyles['short-label']}>{messages.handwritingShort}</span>
+      )}
     </label>
   );
 };

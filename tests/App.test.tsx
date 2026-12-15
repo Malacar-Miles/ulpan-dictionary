@@ -13,7 +13,7 @@ import dictionary from '../src/data/dictionary.core.json';
 import ru from '../src/data/dictionary.ru.json';
 import es from '../src/data/dictionary.es.json';
 import { createDictionaryRepository, dictionaryRepository } from '../src/helpers/dictionaryLoader';
-import { formatUpdatedDate } from '../src/helpers/dictionary';
+import { formatGroupDate, formatUpdatedDate } from '../src/helpers/dictionary';
 
 beforeEach(async () => {
   const repository = createDictionaryRepository();
@@ -428,7 +428,7 @@ it('switches directly from the topic chooser to newest-first addition dates acro
   expect(topics.getAttribute('aria-expanded')).toBe('false');
   const sections = [...container.querySelectorAll(`main .${dictionarySectionStyles['section']}`)];
   expect(sections.map((section) => section.querySelector('h3')?.textContent)).toEqual(
-    dates.map((date) => formatUpdatedDate(date)),
+    dates.map((date) => formatGroupDate(date)),
   );
   sections.forEach((section, i) => {
     expect(
@@ -585,3 +585,7 @@ it.each([false, true])(
     );
   },
 );
+
+it('formats the Russian update caption with a two-digit day and month', () => {
+  expect(formatUpdatedDate('2026-03-07')).toBe('07.03.2026');
+});

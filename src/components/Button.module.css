@@ -46,3 +46,9 @@
     border-color: var(--color-control-border);
   }
 }
+
+@media (width < 375px) {
+  .button {
+    padding: 6px 7px;
+  }
+}

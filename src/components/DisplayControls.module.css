@@ -9,7 +9,8 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 14px;
+  gap: 6px 14px;
+  padding-block: 8px;
 }
 .niqqud-toggle,
 .handwriting-toggle {
@@ -43,5 +44,26 @@
 @media (max-width: 470px) {
   .niqqud-row {
     margin-top: 0;
+  }
+}
+
+.short-label {
+  display: none;
+}
+@media (width < 375px) {
+  .niqqud-row {
+    gap: 4px;
+  }
+  .display-toggles {
+    column-gap: 9px;
+  }
+  .display-toggles label {
+    gap: 5px;
+  }
+  .display-toggles .short-label {
+    display: inline;
+  }
+  .display-toggles .full-label:has(+ .short-label) {
+    display: none;
   }
 }

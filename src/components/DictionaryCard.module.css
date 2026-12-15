@@ -7,7 +7,9 @@
   border: 1px solid #e8ede6;
   border-radius: var(--radius-card);
   min-height: 150px;
-  padding: 18px 19px;
+  --card-padding-block: 18px;
+  --card-padding-inline: 19px;
+  padding: var(--card-padding-block) var(--card-padding-inline);
   box-shadow: 0 3px 12px #43604b08;
   min-width: 0;
   height: auto;
@@ -182,8 +184,8 @@
 
 .print-select-slot {
   position: absolute;
-  top: calc(18px + var(--card-heading-height) / 2 - 9px);
-  left: 19px;
+  top: calc(var(--card-padding-block) + var(--card-heading-height) / 2 - 9px);
+  left: var(--card-padding-inline);
   z-index: 1;
   flex: none;
   width: 18px;
@@ -215,4 +217,15 @@
 }
 .card:has(.print-select input:checked) {
   border-color: var(--color-selected-border);
+}
+
+@media (width < 375px) {
+  .card {
+    --card-padding-block: 10px;
+    --card-padding-inline: 10px;
+  }
+  .forms-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, 1.35fr);
+    column-gap: 0.3rem;
+  }
 }
