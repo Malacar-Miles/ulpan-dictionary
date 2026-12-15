@@ -1221,6 +1221,26 @@
               "defaultFormId": "noun-masculine-singular"
             }
           ]
+        },
+        {
+          "id": "word-736",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-736",
+              "defaultFormId": "noun-feminine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-740",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-740",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "people"
@@ -3076,6 +3096,66 @@
               "defaultFormId": "noun-masculine-singular"
             }
           ]
+        },
+        {
+          "id": "word-737",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-737",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-739",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-739",
+              "defaultFormId": "noun-feminine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-742",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-742",
+              "defaultFormId": "noun-feminine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-743",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-743",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-744",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-744",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-746",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-746",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "places"
@@ -4419,6 +4499,46 @@
             {
               "lexemeId": "word-735",
               "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-738",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-738",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-741",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-741",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-745",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-745",
+              "defaultFormId": "noun-masculine-plural"
+            }
+          ]
+        },
+        {
+          "id": "word-748",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-748",
+              "defaultFormId": "fixed"
             }
           ]
         }
@@ -6559,6 +6679,16 @@
             {
               "lexemeId": "word-730",
               "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-747",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-747",
+              "defaultFormId": "fixed"
             }
           ]
         }
@@ -10958,6 +11088,17 @@
               "hebrewWithNiqqud": "רְחוֹבוֹת"
             }
           ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "רח׳"
+            }
+          ]
         }
       ],
       "partOfSpeech": "noun",
@@ -14630,6 +14771,17 @@
             {
               "hebrew": "עמודים",
               "hebrewWithNiqqud": "עַמּוּדִים"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "עמ׳"
             }
           ]
         }
@@ -24978,6 +25130,17 @@
             {
               "hebrew": "בדרך כלל",
               "hebrewWithNiqqud": "בְּדֶרֶךְ כְּלָל"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "בד״כ"
             }
           ]
         }
@@ -38990,6 +39153,538 @@
           "variants": [
             {
               "hebrew": "ק״ג"
+            }
+          ]
+        }
+      ]
+    },
+    "word-736": {
+      "lemma": "תעודת זהות",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "תעודת זהות",
+              "hebrewWithNiqqud": "תְּעוּדַת זֶהוּת"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "תעודות זהות",
+              "hebrewWithNiqqud": "תְּעוּדוֹת זֶהוּת"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "ת״ז"
+            }
+          ]
+        }
+      ]
+    },
+    "word-737": {
+      "lemma": "טלפון",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "טלפון",
+              "hebrewWithNiqqud": "טֶלֶפוֹן"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "טלפונים",
+              "hebrewWithNiqqud": "טֶלֶפוֹנִים"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "טל׳"
+            }
+          ]
+        }
+      ]
+    },
+    "word-738": {
+      "lemma": "שקל חדש",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שקל חדש",
+              "hebrewWithNiqqud": "שֶׁקֶל חָדָשׁ"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שקלים חדשים",
+              "hebrewWithNiqqud": "שְׁקָלִים חֲדָשִׁים"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "ש״ח"
+            }
+          ]
+        }
+      ]
+    },
+    "word-739": {
+      "lemma": "תל אביב",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "תל אביב",
+              "hebrewWithNiqqud": "תֵּל אָבִיב"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "ת״א"
+            }
+          ]
+        }
+      ]
+    },
+    "word-740": {
+      "lemma": "דוקטור",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "דוקטור",
+              "hebrewWithNiqqud": "דּוֹקְטוֹר"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "דוקטורית",
+              "hebrewWithNiqqud": "דּוֹקְטוֹרִית"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "דוקטורים",
+              "hebrewWithNiqqud": "דּוֹקְטוֹרִים"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "דוקטוריות",
+              "hebrewWithNiqqud": "דּוֹקְטוֹרִיּוֹת"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "ד״ר"
+            }
+          ]
+        }
+      ]
+    },
+    "word-741": {
+      "lemma": "דואר אלקטרוני",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "דואר אלקטרוני",
+              "hebrewWithNiqqud": "דֹּאַר אֶלֶקְטְרוֹנִי"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "דוא״ל"
+            }
+          ]
+        }
+      ]
+    },
+    "word-742": {
+      "lemma": "קופת חולים",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "קופת חולים",
+              "hebrewWithNiqqud": "קֻפַּת חוֹלִים"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "קופות חולים",
+              "hebrewWithNiqqud": "קֻפּוֹת חוֹלִים"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "קופ״ח"
+            }
+          ]
+        }
+      ]
+    },
+    "word-743": {
+      "lemma": "בית חולים",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "בית חולים",
+              "hebrewWithNiqqud": "בֵּית חוֹלִים"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "בתי חולים",
+              "hebrewWithNiqqud": "בָּתֵּי חוֹלִים"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "בי״ח"
+            }
+          ]
+        }
+      ]
+    },
+    "word-744": {
+      "lemma": "חוץ לארץ",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ לארץ",
+              "hebrewWithNiqqud": "חוּץ לָאָרֶץ"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "חו״ל"
+            }
+          ]
+        }
+      ]
+    },
+    "word-745": {
+      "lemma": "שיעורי בית",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שיעורי בית",
+              "hebrewWithNiqqud": "שִׁעוּרֵי בַּיִת"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "ש״ב"
+            }
+          ]
+        }
+      ]
+    },
+    "word-746": {
+      "lemma": "בית ספר",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "בית ספר",
+              "hebrewWithNiqqud": "בֵּית סֵפֶר"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "בתי ספר",
+              "hebrewWithNiqqud": "בָּתֵּי סֵפֶר"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "בי״ס"
+            }
+          ]
+        }
+      ]
+    },
+    "word-747": {
+      "lemma": "לדוגמה",
+      "partOfSpeech": "adverb",
+      "root": null,
+      "forms": [
+        {
+          "id": "fixed",
+          "grammar": {
+            "kind": "fixed"
+          },
+          "variants": [
+            {
+              "hebrew": "לדוגמה",
+              "hebrewWithNiqqud": "לְדֻגְמָה"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "לדוג׳"
+            }
+          ]
+        }
+      ]
+    },
+    "word-748": {
+      "lemma": "אחר הצוהריים",
+      "partOfSpeech": "adverb",
+      "forms": [
+        {
+          "id": "fixed",
+          "grammar": {
+            "kind": "fixed"
+          },
+          "variants": [
+            {
+              "hebrew": "אחר הצוהריים",
+              "hebrewWithNiqqud": "אַחַר הַצָּהֳרַיִם"
+            },
+            {
+              "hebrew": "אחר הצהריים",
+              "hebrewWithNiqqud": "אַחַר הַצָּהֳרַיִם"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "אחה״צ"
             }
           ]
         }

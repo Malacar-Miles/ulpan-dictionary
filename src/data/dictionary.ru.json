@@ -2245,6 +2245,45 @@
     },
     "word-735": {
       "meaning": "килограмм (кг)"
+    },
+    "word-736": {
+      "meaning": "удостоверение личности"
+    },
+    "word-737": {
+      "meaning": "телефон"
+    },
+    "word-738": {
+      "meaning": "новый израильский шекель (₪)"
+    },
+    "word-739": {
+      "meaning": "Тель-Авив"
+    },
+    "word-740": {
+      "meaning": "доктор (учёная степень или обращение к врачу). Перед именем и мужчины, и женщины читается до́ктор."
+    },
+    "word-741": {
+      "meaning": "электронная почта"
+    },
+    "word-742": {
+      "meaning": "больничная касса"
+    },
+    "word-743": {
+      "meaning": "больница"
+    },
+    "word-744": {
+      "meaning": "заграница. בחו״ל — за границей, לחו״ל — за границу."
+    },
+    "word-745": {
+      "meaning": "домашнее задание, домашняя работа. В иврите употребляется во множественном числе."
+    },
+    "word-746": {
+      "meaning": "школа"
+    },
+    "word-747": {
+      "meaning": "например, к примеру"
+    },
+    "word-748": {
+      "meaning": "после полудня, во второй половине дня"
     }
   },
   "lexemes": {
@@ -3288,6 +3327,9 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["рехово́т"]
+        },
+        "abbreviation": {
+          "pronunciations": ["рехо́в"]
         }
       }
     },
@@ -4347,6 +4389,9 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["амуди́м"]
+        },
+        "abbreviation": {
+          "pronunciations": ["аму́д"]
         }
       }
     },
@@ -7239,6 +7284,9 @@
     "word-419": {
       "forms": {
         "fixed": {
+          "pronunciations": ["беде́рех клаль"]
+        },
+        "abbreviation": {
           "pronunciations": ["беде́рех клаль"]
         }
       }
@@ -11099,6 +11147,163 @@
         },
         "abbreviation": {
           "pronunciations": ["килогра́м"]
+        }
+      }
+    },
+    "word-736": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["теуда́т зеhу́т"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["теудо́т зеhу́т"]
+        },
+        "abbreviation": {
+          "pronunciations": ["теуда́т зеhу́т"]
+        }
+      }
+    },
+    "word-737": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["тэ́лефон"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["телефо́ним"]
+        },
+        "abbreviation": {
+          "pronunciations": ["тэ́лефон"]
+        }
+      }
+    },
+    "word-738": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ше́кель хада́ш"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["шкали́м хадаши́м"]
+        },
+        "abbreviation": {
+          "pronunciations": ["шах"]
+        }
+      }
+    },
+    "word-739": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["тель ави́в"]
+        },
+        "abbreviation": {
+          "pronunciations": ["тель ави́в"]
+        }
+      }
+    },
+    "word-740": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["до́ктор"]
+        },
+        "noun-feminine-singular": {
+          "pronunciations": ["докто́рит"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["докто́рим"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["докто́рийот"]
+        },
+        "abbreviation": {
+          "pronunciations": ["до́ктор"]
+        }
+      }
+    },
+    "word-741": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["до́ар электро́ни"]
+        },
+        "abbreviation": {
+          "pronunciations": ["до́аль"]
+        }
+      }
+    },
+    "word-742": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["купа́т холи́м"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["купо́т холи́м"]
+        },
+        "abbreviation": {
+          "pronunciations": ["купа́т холи́м"]
+        }
+      }
+    },
+    "word-743": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["бейт холи́м"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["бате́й холи́м"]
+        },
+        "abbreviation": {
+          "pronunciations": ["бейт холи́м"]
+        }
+      }
+    },
+    "word-744": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["хуц лаа́рец"]
+        },
+        "abbreviation": {
+          "pronunciations": ["хуль"]
+        }
+      }
+    },
+    "word-745": {
+      "forms": {
+        "noun-masculine-plural": {
+          "pronunciations": ["шиуре́й ба́йит"]
+        },
+        "abbreviation": {
+          "pronunciations": ["шиуре́й ба́йит"]
+        }
+      }
+    },
+    "word-746": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["бейт се́фер"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["бате́й се́фер"]
+        },
+        "abbreviation": {
+          "pronunciations": ["бейт се́фер"]
+        }
+      }
+    },
+    "word-747": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ледугма́"]
+        },
+        "abbreviation": {
+          "pronunciations": ["ледугма́"]
+        }
+      }
+    },
+    "word-748": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["аха́р hацоhора́йим", "аха́р hацоhора́йим"]
+        },
+        "abbreviation": {
+          "pronunciations": ["аха́р hацоhора́йим"]
         }
       }
     }

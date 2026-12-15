@@ -2245,6 +2245,45 @@
     },
     "word-735": {
       "meaning": "kilogramo (kg)"
+    },
+    "word-736": {
+      "meaning": "documento de identidad"
+    },
+    "word-737": {
+      "meaning": "teléfono"
+    },
+    "word-738": {
+      "meaning": "nuevo séquel israelí (₪)"
+    },
+    "word-739": {
+      "meaning": "Tel Aviv"
+    },
+    "word-740": {
+      "meaning": "doctor, doctora (título académico o tratamiento médico). Ante el nombre de un hombre o de una mujer se lee dóktor."
+    },
+    "word-741": {
+      "meaning": "correo electrónico"
+    },
+    "word-742": {
+      "meaning": "entidad de seguro médico en Israel"
+    },
+    "word-743": {
+      "meaning": "hospital"
+    },
+    "word-744": {
+      "meaning": "el extranjero. בחו״ל — en el extranjero, לחו״ל — al extranjero."
+    },
+    "word-745": {
+      "meaning": "deberes, tarea para casa. En hebreo se usa en plural."
+    },
+    "word-746": {
+      "meaning": "escuela"
+    },
+    "word-747": {
+      "meaning": "por ejemplo"
+    },
+    "word-748": {
+      "meaning": "por la tarde, después del mediodía"
     }
   },
   "lexemes": {
@@ -3288,6 +3327,9 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["rechovót"]
+        },
+        "abbreviation": {
+          "pronunciations": ["rechóv"]
         }
       }
     },
@@ -4347,6 +4389,9 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["amudím"]
+        },
+        "abbreviation": {
+          "pronunciations": ["amúd"]
         }
       }
     },
@@ -7239,6 +7284,9 @@
     "word-419": {
       "forms": {
         "fixed": {
+          "pronunciations": ["bedérech klal"]
+        },
+        "abbreviation": {
           "pronunciations": ["bedérech klal"]
         }
       }
@@ -11099,6 +11147,163 @@
         },
         "abbreviation": {
           "pronunciations": ["kilográm"]
+        }
+      }
+    },
+    "word-736": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["teudát sehút"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["teudót sehút"]
+        },
+        "abbreviation": {
+          "pronunciations": ["teudát sehút"]
+        }
+      }
+    },
+    "word-737": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["télefon"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["telefónim"]
+        },
+        "abbreviation": {
+          "pronunciations": ["télefon"]
+        }
+      }
+    },
+    "word-738": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["shékel chadásh"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["shkalím chadashím"]
+        },
+        "abbreviation": {
+          "pronunciations": ["shach"]
+        }
+      }
+    },
+    "word-739": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["tel avív"]
+        },
+        "abbreviation": {
+          "pronunciations": ["tel avív"]
+        }
+      }
+    },
+    "word-740": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["dóktor"]
+        },
+        "noun-feminine-singular": {
+          "pronunciations": ["doktórit"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["doktórim"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["doktóriyot"]
+        },
+        "abbreviation": {
+          "pronunciations": ["dóktor"]
+        }
+      }
+    },
+    "word-741": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["dóar elektróni"]
+        },
+        "abbreviation": {
+          "pronunciations": ["dóal"]
+        }
+      }
+    },
+    "word-742": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["kupát cholím"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["kupót cholím"]
+        },
+        "abbreviation": {
+          "pronunciations": ["kupát cholím"]
+        }
+      }
+    },
+    "word-743": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["beyt cholím"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["batéy cholím"]
+        },
+        "abbreviation": {
+          "pronunciations": ["beyt cholím"]
+        }
+      }
+    },
+    "word-744": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["chuz laárez"]
+        },
+        "abbreviation": {
+          "pronunciations": ["chul"]
+        }
+      }
+    },
+    "word-745": {
+      "forms": {
+        "noun-masculine-plural": {
+          "pronunciations": ["shiuréy báyit"]
+        },
+        "abbreviation": {
+          "pronunciations": ["shiuréy báyit"]
+        }
+      }
+    },
+    "word-746": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["beyt séfer"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["batéy séfer"]
+        },
+        "abbreviation": {
+          "pronunciations": ["beyt séfer"]
+        }
+      }
+    },
+    "word-747": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ledugmá"]
+        },
+        "abbreviation": {
+          "pronunciations": ["ledugmá"]
+        }
+      }
+    },
+    "word-748": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["achár hazohoráyim", "achár hazohoráyim"]
+        },
+        "abbreviation": {
+          "pronunciations": ["achár hazohoráyim"]
         }
       }
     }
