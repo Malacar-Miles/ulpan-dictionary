@@ -2236,6 +2236,15 @@
     },
     "word-732": {
       "meaning": "prenda de vestir"
+    },
+    "word-733": {
+      "meaning": "fin de semana"
+    },
+    "word-734": {
+      "meaning": "metro cuadrado (m²)"
+    },
+    "word-735": {
+      "meaning": "kilogramo (kg)"
     }
   },
   "lexemes": {
@@ -4405,6 +4414,9 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["misparím"]
+        },
+        "abbreviation": {
+          "pronunciations": ["mispár"]
         }
       }
     },
@@ -11048,6 +11060,45 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["bgadím"]
+        }
+      }
+    },
+    "word-733": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["sof shavúa"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["soféy shavúa"]
+        },
+        "abbreviation": {
+          "pronunciations": ["sofásh"]
+        }
+      }
+    },
+    "word-734": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["méter ravúa"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["métrim revuím"]
+        },
+        "abbreviation": {
+          "pronunciations": ["méter ravúa"]
+        }
+      }
+    },
+    "word-735": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kilográm"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kilogramím"]
+        },
+        "abbreviation": {
+          "pronunciations": ["kilográm"]
         }
       }
     }

@@ -2,6 +2,7 @@ import type { Agreement, Grammar } from '../types';
 import type { Locale } from './catalogs';
 
 const labels: Record<string, [string, string]> = {
+  abbreviation: ['Сокращение', 'Abreviatura'],
   fixed: ['Устойчивое выражение / слово', 'Expresión o palabra fija'],
   noun: ['Сущ.', 'Sust.'],
   present: ['Наст. вр.', 'Presente'],

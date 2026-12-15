@@ -2236,6 +2236,15 @@
     },
     "word-732": {
       "meaning": "предмет одежды"
+    },
+    "word-733": {
+      "meaning": "выходные, конец недели"
+    },
+    "word-734": {
+      "meaning": "квадратный метр (м²)"
+    },
+    "word-735": {
+      "meaning": "килограмм (кг)"
     }
   },
   "lexemes": {
@@ -4405,6 +4414,9 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["миспари́м"]
+        },
+        "abbreviation": {
+          "pronunciations": ["миспа́р"]
         }
       }
     },
@@ -11048,6 +11060,45 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["бгади́м"]
+        }
+      }
+    },
+    "word-733": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["соф шаву́а"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["софе́й шаву́а"]
+        },
+        "abbreviation": {
+          "pronunciations": ["софа́ш"]
+        }
+      }
+    },
+    "word-734": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ме́тер раву́а"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ме́трим ревуи́м"]
+        },
+        "abbreviation": {
+          "pronunciations": ["ме́тер раву́а"]
+        }
+      }
+    },
+    "word-735": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["килогра́м"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["килограми́м"]
+        },
+        "abbreviation": {
+          "pronunciations": ["килогра́м"]
         }
       }
     }

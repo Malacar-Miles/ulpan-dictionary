@@ -4391,6 +4391,36 @@
               "defaultFormId": "noun-masculine-singular"
             }
           ]
+        },
+        {
+          "id": "word-733",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-733",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-734",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-734",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-735",
+          "addedAt": "2026-12-15",
+          "items": [
+            {
+              "lexemeId": "word-735",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "study"
@@ -14830,6 +14860,17 @@
             {
               "hebrew": "מספרים",
               "hebrewWithNiqqud": "מִסְפָּרִים"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "מס׳"
             }
           ]
         }
@@ -38812,6 +38853,143 @@
             {
               "hebrew": "בגדים",
               "hebrewWithNiqqud": "בְּגָדִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-733": {
+      "lemma": "סוף שבוע",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "סוף שבוע",
+              "hebrewWithNiqqud": "סוֹף שָׁבוּעַ"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "סופי שבוע",
+              "hebrewWithNiqqud": "סוֹפֵי שָׁבוּעַ"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "סופ״ש",
+              "hebrewWithNiqqud": "סוֹפָ״שׁ"
+            }
+          ]
+        }
+      ]
+    },
+    "word-734": {
+      "lemma": "מטר רבוע",
+      "partOfSpeech": "noun",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מטר רבוע",
+              "hebrewWithNiqqud": "מֶטֶר רָבוּעַ"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מטרים רבועים",
+              "hebrewWithNiqqud": "מֶטְרִים רְבוּעִים"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "מ״ר"
+            }
+          ]
+        }
+      ]
+    },
+    "word-735": {
+      "lemma": "קילוגרם",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "קילוגרם",
+              "hebrewWithNiqqud": "קִילוֹגְרָם"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "קילוגרמים",
+              "hebrewWithNiqqud": "קִילוֹגְרָמִים"
+            }
+          ]
+        },
+        {
+          "id": "abbreviation",
+          "grammar": {
+            "kind": "abbreviation"
+          },
+          "variants": [
+            {
+              "hebrew": "ק״ג"
             }
           ]
         }
