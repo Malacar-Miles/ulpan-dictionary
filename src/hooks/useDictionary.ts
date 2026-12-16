@@ -1,3 +1,4 @@
+import { binyanName } from '../helpers/binyan';
 import { useCallback, useDeferredValue, useMemo, useState, type ChangeEvent } from 'react';
 import { useDictionaryData } from './useDictionaryData';
 import type { DictionarySection } from '../types';
@@ -103,6 +104,6 @@ export const useDictionary = () => {
         : showFallbackNotice || activeTopic === ALL_TOPICS
           ? messages.allWords
           : (sections.find((section) => section.id === activeTopic)?.title ?? messages.allWords) +
-            (binyan ? ' · ' + binyan : ''),
+            (binyan ? ' · ' + binyanName(binyan, showNiqqud) : ''),
   };
 };

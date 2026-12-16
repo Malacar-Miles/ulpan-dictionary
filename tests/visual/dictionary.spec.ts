@@ -217,8 +217,10 @@ test('binyan filter opens inside topics and resets with All', async ({ page }) =
   await page.getByRole('button', { name: 'Глаголы и состояния', exact: true }).click();
   const group = page.getByRole('group', { name: 'Биньян' });
   await expect(trigger).toHaveAttribute('aria-expanded', 'true');
-  await group.getByRole('button', { name: 'הפעיל' }).click();
+  await group.getByRole('button', { name: 'הִפְעִיל' }).click();
   await expect(trigger).toHaveAttribute('aria-expanded', 'false');
+  await expect(page.locator('article [title="Биньян"]').first()).toHaveText('הִפְעִיל');
+  await page.getByRole('checkbox', { name: 'Никуд' }).uncheck();
   await expect(page.locator('article [title="Биньян"]').first()).toHaveText('הפעיל');
   await trigger.click();
   await expect(group.getByRole('button', { name: 'הפעיל' })).toHaveAttribute(

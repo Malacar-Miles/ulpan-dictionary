@@ -72,6 +72,7 @@ export const DictionaryControls = ({
           onHandwritingChange={onHandwritingChange}
         />
         <TopicFilters
+          showNiqqud={showNiqqud}
           binyanFilter={binyanFilter}
           topics={topics}
           activeTopic={activeTopic}

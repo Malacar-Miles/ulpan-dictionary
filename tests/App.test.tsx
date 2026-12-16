@@ -62,9 +62,19 @@ describe('dictionary interface', () => {
     const card = screen.getByRole('article');
     const badge = () =>
       card.querySelector('[aria-hidden="false"] .' + dictionaryCardStyles['binyan'] + ' mark');
-    expect(badge()?.textContent).toBe('פעל');
+    expect(badge()?.textContent).toBe('פָּעַל');
     fireEvent.click(card);
-    expect(badge()?.textContent).toBe('פעל');
+    expect(badge()?.textContent).toBe('פָּעַל');
+  });
+  it('distinguishes pointed piel from paal and highlights either spelling', () => {
+    render(<App />);
+    const search = screen.getByRole('searchbox');
+    for (const value of ['פִּעֵל', 'פיעל']) {
+      fireEvent.change(search, { target: { value } });
+      const badges = document.querySelectorAll('.' + dictionaryCardStyles['binyan'] + ' mark');
+      expect(badges.length).toBeGreaterThan(0);
+      for (const badge of badges) expect(badge.textContent).toBe('פִּעֵל');
+    }
   });
   it('replaces the default with a table and reveals a searched inflection', () => {
     localStorage.setItem('ulpan-dictionary-language', 'es');
@@ -270,7 +280,10 @@ it('keeps topics open for binyan selection and restores all verb cards', () => {
   const group = screen.getByRole('group', { name: 'Биньян' });
   const cards = () => container.querySelectorAll(`.${dictionaryCardStyles['card']}`);
   const total = cards().length;
-  fireEvent.click(within(group).getByRole('button', { name: 'הפעיל' }));
+  fireEvent.click(within(group).getByRole('button', { name: 'הִפְעִיל' }));
+  expect(container.querySelector('h2')?.textContent).toContain('הִפְעִיל');
+  fireEvent.click(screen.getByRole('checkbox', { name: 'Никуд' }));
+  expect(container.querySelector('h2')?.textContent).toContain('הפעיל');
   expect(topics.getAttribute('aria-expanded')).toBe('false');
   expect(cards().length).toBeGreaterThan(0);
   expect(cards().length).toBeLessThan(total);

@@ -1,3 +1,4 @@
+import { binyanName } from '../helpers/binyan';
 import styles from './DictionaryCard.module.css';
 import { memo, useContext, useId, type ReactNode } from 'react';
 import { ShowTranslationContext } from '../translationContext';
@@ -35,13 +36,11 @@ export const DictionaryCard = memo(
       showTranslation ? content : <TranslationBlur>{content}</TranslationBlur>;
     const animate = expanded !== undefined;
     const { rows, defaultRow } = entry;
-    const binyan = entry.binyan && (
-      <span className={styles['binyan']} title={locale === 'ru' ? 'Биньян' : 'Binyán'}>
+    const label = entry.binyan && binyanName(entry.binyan, showNiqqud);
+    const binyan = entry.binyan && label && (
+      <span className={styles['binyan']} title={messages.binyan}>
         <bdi lang="he" dir="rtl">
-          <Highlight
-            text={entry.binyan}
-            query={matchesBinyan(entry.binyan, query) ? entry.binyan : ''}
-          />
+          <Highlight text={label} query={matchesBinyan(entry.binyan, query) ? label : ''} />
         </bdi>
       </span>
     );

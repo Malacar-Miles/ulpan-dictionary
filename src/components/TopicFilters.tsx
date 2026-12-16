@@ -1,3 +1,4 @@
+import { binyanName } from '../helpers/binyan';
 import buttonStyles from './Button.module.css';
 import styles from './TopicFilters.module.css';
 import { useSyncExternalStore } from 'react';
@@ -16,6 +17,7 @@ const subscribeToTabSize = (notify: () => void) => {
 };
 
 type TopicFiltersProps = {
+  showNiqqud: boolean;
   binyanFilter: BinyanFilter;
   topics: Topic[];
   activeTopic: string | null;
@@ -24,6 +26,7 @@ type TopicFiltersProps = {
   onSelect: (topic: string | null) => void;
 };
 export const TopicFilters = ({
+  showNiqqud,
   binyanFilter,
   topics,
   activeTopic,
@@ -117,7 +120,7 @@ export const TopicFilters = ({
                   close();
                 }}
               >
-                {value ?? messages.allBinyanim}
+                {value ? binyanName(value, showNiqqud) : messages.allBinyanim}
               </button>
             ))}
           </div>

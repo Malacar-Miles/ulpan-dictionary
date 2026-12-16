@@ -1,3 +1,4 @@
+import { binyanName } from './binyan';
 import { grammarLabel } from '../localization/grammar';
 import { createSearchRanker, highlightRanges, matchesBinyan } from '../search';
 import type {
@@ -89,7 +90,8 @@ export const filterSections = (
     .flatMap((section) =>
       section.entries.map((entry) => {
         const groups: string[][] = [[], [], [], [entry.meaning]];
-        if (entry.binyan && matchesBinyan(entry.binyan, query)) groups[0].push(entry.binyan);
+        if (entry.binyan && matchesBinyan(entry.binyan, query))
+          groups[0].push(entry.binyan, binyanName(entry.binyan, true));
         for (const row of entry.rows)
           rowFields(row).forEach((field, i) => {
             if (field) groups[i].push(field);

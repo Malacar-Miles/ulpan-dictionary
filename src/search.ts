@@ -1,3 +1,4 @@
+import { normalizeBinyanQuery } from './helpers/binyan';
 import type { Locale } from './localization/catalogs';
 
 /** Normalize text while retaining original character boundaries for highlighting. */
@@ -54,8 +55,10 @@ export const queryParts = (query: string, locale: Locale = 'ru') => {
 };
 
 // A substring would make פעל match נפעל and התפעל as well.
-export const matchesBinyan = (binyan: string, query: string) =>
-  queryParts(query).includes(binyan) || searchable(query).value === binyan;
+export const matchesBinyan = (binyan: string, query: string) => {
+  const normalized = normalizeBinyanQuery(query);
+  return queryParts(normalized).includes(binyan) || searchable(normalized).value === binyan;
+};
 
 const isWholeWord = ({ value, ranges }: ReturnType<typeof searchable>, needle: string) => {
   for (let i = value.indexOf(needle); i >= 0; i = value.indexOf(needle, i + 1)) {
