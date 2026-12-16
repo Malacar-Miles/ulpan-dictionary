@@ -27,7 +27,7 @@ const DictionaryApp = () => {
   const { handwriting, changeHandwriting } = useHandwritingPreference();
   const { controlsRef, scrollRef, preserveSearchFocus } = useDictionaryLayout(
     dictionary.resultsQuery,
-    dictionary.activeTopic,
+    dictionary.filterKey,
   );
 
   return (
@@ -49,6 +49,7 @@ const DictionaryApp = () => {
         onTranslationChange={(event) => setShowTranslation(event.target.checked)}
         showNiqqud={dictionary.showNiqqud}
         onNiqqudChange={dictionary.changeNiqqud}
+        binyanFilter={dictionary.binyanFilter}
         topics={dictionary.topics}
         activeTopic={dictionary.activeTopic}
         selectedTopic={dictionary.selectedTopic}
@@ -82,7 +83,7 @@ const DictionaryApp = () => {
               count={dictionary.count}
               sections={dictionary.results}
               query={dictionary.resultsQuery}
-              activeTopic={dictionary.activeTopic}
+              activeTopic={dictionary.filterKey}
               showNiqqud={dictionary.showNiqqud}
               onReset={dictionary.clearQuery}
             />

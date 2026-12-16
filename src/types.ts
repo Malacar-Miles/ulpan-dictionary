@@ -57,6 +57,11 @@ export type DictionaryData = {
     }[];
   }[];
 };
+export type BinyanFilter = {
+  options: string[];
+  value: string | null;
+  onChange: (value: string | null) => void;
+};
 export type Topic = { id: string; title: string };
 
 export type DictionaryLocalization = {

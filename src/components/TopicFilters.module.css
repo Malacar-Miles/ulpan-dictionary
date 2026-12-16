@@ -7,6 +7,10 @@
   gap: 6px;
   padding: 10px 5px 5px;
 }
+.binyan-options {
+  margin-top: 5px;
+  border-top: 1px solid #d3dfd8;
+}
 .topic-options button[aria-pressed='true'] {
   background: #d4e5db;
   border-color: var(--color-selected-border);

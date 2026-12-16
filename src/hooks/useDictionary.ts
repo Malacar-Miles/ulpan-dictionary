@@ -3,6 +3,7 @@ import { useDictionaryData } from './useDictionaryData';
 import type { DictionarySection } from '../types';
 import {
   ALL_TOPICS,
+  VERBS_TOPIC,
   filterSections,
   countEntries,
   formatHebrewWordList,
@@ -26,13 +27,27 @@ export const useDictionary = () => {
   const [selectedTopic, setSelectedTopic] = useState(ALL_TOPICS);
   const [byDate, setByDate] = useState(false);
   const activeTopic = byDate ? null : selectedTopic;
+  const [binyan, setBinyan] = useState<string | null>(null);
+  const binyanOptions = useMemo(() => {
+    const verbs = sections.find((section) => section.id === VERBS_TOPIC);
+    return [...new Set(verbs?.entries.flatMap((entry) => (entry.binyan ? [entry.binyan] : [])))];
+  }, [sections]);
   const setActiveTopic = (topic: string | null) => {
+    if (topic !== VERBS_TOPIC) setBinyan(null);
     setByDate(topic === null);
     if (topic !== null) setSelectedTopic(topic);
   };
   const { results, showFallbackNotice } = useMemo(() => {
+    const scope = binyan
+      ? sections
+          .filter((section) => section.id === VERBS_TOPIC)
+          .map((section) => ({
+            ...section,
+            entries: section.entries.filter((entry) => entry.binyan === binyan),
+          }))
+      : sections;
     const matches = filterSections(
-      sections,
+      scope,
       resultsQuery,
       activeTopic ?? ALL_TOPICS,
       locale,
@@ -49,7 +64,7 @@ export const useDictionary = () => {
     }
     const allMatches = filterSections(sections, resultsQuery, ALL_TOPICS, locale);
     return { results: allMatches, showFallbackNotice: allMatches.length > 0 };
-  }, [sections, resultsQuery, activeTopic, locale]);
+  }, [sections, resultsQuery, activeTopic, locale, binyan]);
   const clearQuery = useCallback(() => setQuery(''), []);
   const changeQuery = (event: ChangeEvent<HTMLInputElement>) => setQuery(event.target.value);
   const changeNiqqud = (event: ChangeEvent<HTMLInputElement>) =>
@@ -63,6 +78,8 @@ export const useDictionary = () => {
     resultsQuery,
     activeTopic,
     selectedTopic,
+    binyanFilter: { options: binyanOptions, value: binyan, onChange: setBinyan },
+    filterKey: binyan ? `${activeTopic}/${binyan}` : activeTopic,
     showFallbackNotice,
     showNiqqud,
     results,
@@ -85,6 +102,7 @@ export const useDictionary = () => {
         ? messages.byDateAdded
         : showFallbackNotice || activeTopic === ALL_TOPICS
           ? messages.allWords
-          : (sections.find((section) => section.id === activeTopic)?.title ?? messages.allWords),
+          : (sections.find((section) => section.id === activeTopic)?.title ?? messages.allWords) +
+            (binyan ? ' · ' + binyan : ''),
   };
 };

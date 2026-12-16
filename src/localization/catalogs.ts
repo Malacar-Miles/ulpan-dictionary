@@ -38,6 +38,8 @@ type Messages = {
   byTopicShort: string;
   byDateShort: string;
   byDateAdded: string;
+  allBinyanim: string;
+  binyan: string;
   allTopics: string;
   allWords: string;
   found: string;
@@ -93,6 +95,8 @@ export const catalogs: Record<Locale, Messages> = {
     byTopicShort: 'По темам',
     byDateShort: 'По дате',
     byDateAdded: 'По дате добавления',
+    allBinyanim: 'Все',
+    binyan: 'Биньян',
     allTopics: 'Все темы',
     allWords: 'Все слова',
     found: 'Найдено:',
@@ -153,6 +157,8 @@ export const catalogs: Record<Locale, Messages> = {
     byTopicShort: 'Por tema',
     byDateShort: 'Por fecha',
     byDateAdded: 'Por fecha de incorporación',
+    allBinyanim: 'Todos',
+    binyan: 'Binyán',
     allTopics: 'Todos los temas',
     allWords: 'Todas las palabras',
     found: 'Resultados:',

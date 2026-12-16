@@ -260,11 +260,33 @@ describe('dictionary interface', () => {
   });
 });
 
+it('keeps topics open for binyan selection and restores all verb cards', () => {
+  vi.spyOn(config, 'VIRTUALIZE_RESULTS', 'get').mockReturnValue(false);
+  const { container } = render(<App />);
+  const topics = screen.getByRole('button', { name: 'Все темы' });
+  fireEvent.click(topics);
+  fireEvent.click(screen.getByRole('button', { name: 'Глаголы и состояния' }));
+  expect(topics.getAttribute('aria-expanded')).toBe('true');
+  const group = screen.getByRole('group', { name: 'Биньян' });
+  const cards = () => container.querySelectorAll(`.${dictionaryCardStyles['card']}`);
+  const total = cards().length;
+  fireEvent.click(within(group).getByRole('button', { name: 'הפעיל' }));
+  expect(topics.getAttribute('aria-expanded')).toBe('false');
+  expect(cards().length).toBeGreaterThan(0);
+  expect(cards().length).toBeLessThan(total);
+  for (const card of cards())
+    expect(card.querySelector(`.${dictionaryCardStyles['binyan']}`)?.textContent).toBe('הפעיל');
+  fireEvent.click(topics);
+  fireEvent.click(within(group).getByRole('button', { name: 'Все' }));
+  expect(cards().length).toBe(total);
+});
+
 describe('localization', () => {
   it('switches language without losing the topic, query, or display preferences', () => {
     const { container, unmount } = render(<App />);
     fireEvent.click(screen.getByRole('button', { name: 'Все темы' }));
     fireEvent.click(screen.getByRole('button', { name: 'Глаголы и состояния' }));
+    fireEvent.click(screen.getByRole('button', { name: 'Все' }));
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'הולך' } });
     fireEvent.click(screen.getByRole('checkbox', { name: 'Никуд' }));
     fireEvent.click(screen.getByRole('checkbox', { name: 'Пропись' }));

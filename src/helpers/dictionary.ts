@@ -8,6 +8,7 @@ import type {
 } from '../types';
 import type { Locale } from '../localization/catalogs';
 
+export const VERBS_TOPIC = 'verbs';
 export const ALL_TOPICS = 'all';
 
 export const formatHebrewWordList = (data: DictionaryData) => {

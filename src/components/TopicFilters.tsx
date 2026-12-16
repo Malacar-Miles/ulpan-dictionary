@@ -1,8 +1,8 @@
 import buttonStyles from './Button.module.css';
 import styles from './TopicFilters.module.css';
 import { useSyncExternalStore } from 'react';
-import { ALL_TOPICS } from '../helpers/dictionary';
-import type { Topic } from '../types';
+import { ALL_TOPICS, VERBS_TOPIC } from '../helpers/dictionary';
+import type { Topic, BinyanFilter } from '../types';
 import { useLocale } from '../localization/context';
 import { Collapse } from './Collapse';
 import { useCollapse } from '../hooks/useCollapse';
@@ -16,6 +16,7 @@ const subscribeToTabSize = (notify: () => void) => {
 };
 
 type TopicFiltersProps = {
+  binyanFilter: BinyanFilter;
   topics: Topic[];
   activeTopic: string | null;
   selectedTopic: string;
@@ -23,6 +24,7 @@ type TopicFiltersProps = {
   onSelect: (topic: string | null) => void;
 };
 export const TopicFilters = ({
+  binyanFilter,
   topics,
   activeTopic,
   selectedTopic,
@@ -32,6 +34,8 @@ export const TopicFilters = ({
   const compact = useSyncExternalStore(subscribeToTabSize, hasCompactTabs);
   const { messages } = useLocale();
   const { isOpen, panelId, buttonRef, panelRef, toggle, close } = useCollapse();
+  const subpanel = useCollapse();
+  const showBinyanim = isOpen && activeTopic === VERBS_TOPIC && subpanel.isOpen;
   return (
     <nav
       className={
@@ -62,6 +66,7 @@ export const TopicFilters = ({
           type="button"
           aria-pressed={activeTopic === null}
           onClick={() => {
+            subpanel.close();
             close();
             onSelect(null);
           }}
@@ -77,7 +82,15 @@ export const TopicFilters = ({
               key={id}
               type="button"
               aria-pressed={activeTopic === id}
+              aria-expanded={id === VERBS_TOPIC ? showBinyanim : undefined}
+              aria-controls={id === VERBS_TOPIC ? subpanel.panelId : undefined}
               onClick={() => {
+                if (id === VERBS_TOPIC) {
+                  onSelect(id);
+                  subpanel.toggle();
+                  return;
+                }
+                subpanel.close();
                 onSelect(id);
                 close();
               }}
@@ -86,6 +99,29 @@ export const TopicFilters = ({
             </button>
           ))}
         </div>
+        <Collapse isOpen={showBinyanim} panelId={subpanel.panelId} panelRef={subpanel.panelRef}>
+          <div
+            className={styles['topic-options'] + ' ' + styles['binyan-options']}
+            role="group"
+            aria-label={messages.binyan}
+          >
+            {[null, ...binyanFilter.options].map((value) => (
+              <button
+                type="button"
+                className={buttonStyles['button']}
+                key={value ?? 'all'}
+                aria-pressed={binyanFilter.value === value}
+                lang={value ? 'he' : undefined}
+                onClick={() => {
+                  binyanFilter.onChange(value);
+                  close();
+                }}
+              >
+                {value ?? messages.allBinyanim}
+              </button>
+            ))}
+          </div>
+        </Collapse>
       </Collapse>
     </nav>
   );

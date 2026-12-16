@@ -12,7 +12,7 @@
   overflow: hidden;
   opacity: 0;
 }
-.collapse.is-open .collapse-content {
+.collapse.is-open > .collapse-content {
   opacity: 1;
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -27,7 +27,7 @@
   .collapse-content {
     transition: opacity 160ms ease-out;
   }
-  .collapse.is-open .collapse-content {
+  .collapse.is-open > .collapse-content {
     transition-delay: 160ms;
   }
 }

@@ -2,7 +2,7 @@ import layoutStyles from '../Layout.module.css';
 import styles from './DictionaryControls.module.css';
 import { PrintSelectionBar } from './PrintSelectionBar';
 import { DisplayControls } from './DisplayControls';
-import type { Topic } from '../types';
+import type { Topic, BinyanFilter } from '../types';
 import type { ChangeEventHandler, PointerEventHandler, RefObject } from 'react';
 import { SearchField } from './SearchField';
 import { TopicFilters } from './TopicFilters';
@@ -24,6 +24,7 @@ type DictionaryControlsProps = {
   onTranslationChange: ChangeEventHandler<HTMLInputElement>;
   showNiqqud: boolean;
   onNiqqudChange: ChangeEventHandler<HTMLInputElement>;
+  binyanFilter: BinyanFilter;
   topics: Topic[];
   activeTopic: string | null;
   selectedTopic: string;
@@ -45,6 +46,7 @@ export const DictionaryControls = ({
   onTranslationChange,
   showNiqqud,
   onNiqqudChange,
+  binyanFilter,
   topics,
   activeTopic,
   selectedTopic,
@@ -70,6 +72,7 @@ export const DictionaryControls = ({
           onHandwritingChange={onHandwritingChange}
         />
         <TopicFilters
+          binyanFilter={binyanFilter}
           topics={topics}
           activeTopic={activeTopic}
           selectedTopic={selectedTopic}

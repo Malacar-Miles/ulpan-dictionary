@@ -128,6 +128,7 @@ test('dictionary appearance and display states', async ({ page }) => {
   await page.getByRole('button', { name: /Все темы|По темам/ }).click();
   await expect(page).toHaveScreenshot('topics.png');
   await page.getByRole('button', { name: 'Глаголы и состояния', exact: true }).click();
+  await page.getByRole('button', { name: 'Все', exact: true }).click();
   await page.getByRole('searchbox').fill('ללמוד');
   await page.getByRole('button', { name: 'Формы слова ללמוד', exact: true }).click();
   await expect(page.getByRole('table').first()).toBeVisible();
@@ -207,4 +208,23 @@ test('sticky controls preserve scrolling and touch search focus', async ({ page,
   await expect(
     page.getByRole('button', { name: 'Глаголы и состояния', exact: true }),
   ).toBeVisible();
+});
+
+test('binyan filter opens inside topics and resets with All', async ({ page }) => {
+  await page.goto('/');
+  const trigger = page.locator('[data-topic-trigger]');
+  await trigger.click();
+  await page.getByRole('button', { name: 'Глаголы и состояния', exact: true }).click();
+  const group = page.getByRole('group', { name: 'Биньян' });
+  await expect(trigger).toHaveAttribute('aria-expanded', 'true');
+  await group.getByRole('button', { name: 'הפעיל' }).click();
+  await expect(trigger).toHaveAttribute('aria-expanded', 'false');
+  await expect(page.locator('article [title="Биньян"]').first()).toHaveText('הפעיל');
+  await trigger.click();
+  await expect(group.getByRole('button', { name: 'הפעיל' })).toHaveAttribute(
+    'aria-pressed',
+    'true',
+  );
+  await group.getByRole('button', { name: 'Все' }).click();
+  await expect(page.locator('article [title="Биньян"]').first()).toHaveText('פעל');
 });

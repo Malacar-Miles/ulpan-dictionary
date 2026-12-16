@@ -95,6 +95,7 @@ test('preview defaults, five-column layout, expanded grouping, font readiness an
   await page.getByRole('checkbox', { name: 'Пропись', exact: true }).check();
   await page.getByRole('button', { name: /Все темы|По темам/ }).click();
   await page.getByRole('button', { name: 'Глаголы и состояния', exact: true }).click();
+  await page.getByRole('button', { name: 'Все', exact: true }).click();
   const section = page.getByRole('button', {
     name: 'Выбрать все: Глаголы и состояния',
     exact: true,
