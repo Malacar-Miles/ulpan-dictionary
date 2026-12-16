@@ -6,12 +6,12 @@ const STORAGE_KEY = 'ulpan-dictionary-language';
 const readLanguage = (): Locale => {
   try {
     const stored = localStorage.getItem(STORAGE_KEY);
-    if (stored === 'ru' || stored === 'es') return stored;
+    if (stored === 'ru' || stored === 'es' || stored === 'en') return stored;
   } catch {
     // Browser language remains available when storage is blocked.
   }
   const preferred = navigator.languages?.[0] || navigator.language;
-  return /^es(?:-|$)/i.test(preferred) ? 'es' : 'ru';
+  return /^es(?:-|$)/i.test(preferred) ? 'es' : /^ru(?:-|$)/i.test(preferred) ? 'ru' : 'en';
 };
 
 export const useLanguagePreference = () => {

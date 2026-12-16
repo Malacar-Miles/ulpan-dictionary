@@ -1,42 +1,48 @@
 import type { Agreement, Grammar } from '../types';
 import type { Locale } from './catalogs';
 
-const labels: Record<string, [string, string]> = {
-  abbreviation: ['Сокращение', 'Abreviatura'],
-  fixed: ['Устойчивое выражение / слово', 'Expresión o palabra fija'],
-  noun: ['Сущ.', 'Sust.'],
-  present: ['Наст. вр.', 'Presente'],
-  past: ['Прош. вр.', 'Pasado'],
-  future: ['Буд. вр.', 'Futuro'],
-  imperative: ['Повелит.', 'Imperativo'],
-  infinitive: ['Инфинитив', 'Infinitivo'],
-  passiveParticiple: ['Страд. причастие', 'Participio pasivo'],
-  construct: ['Сопряжённая форма', 'Estado constructo'],
-  absolute: ['Самостоятельная форма', 'Forma independiente'],
-  question: ['Вопрос', 'Pregunta'],
-  suffix: ['С местоименным суффиксом', 'Con sufijo pronominal'],
-  phrase: ['Выражение', 'Expresión'],
-  agreement: ['', ''],
-  pronoun: ['Местоимение', 'Pronombre'],
-  preposition: ['Предлог', 'Preposición'],
-  conjunction: ['Союз', 'Conjunción'],
-  adverb: ['Наречие', 'Adverbio'],
-  masculine: ['м. р.', 'masc.'],
-  feminine: ['ж. р.', 'fem.'],
-  singular: ['ед. ч.', 'sing.'],
-  plural: ['мн. ч.', 'pl.'],
-  dual: ['дв. ч.', 'dual'],
-  possessor: ['владелец', 'poseedor'],
-  complement: ['дополнение', 'complemento'],
-  addressee: ['адресат', 'destinatario'],
-  object: ['объект', 'objeto'],
-  colloquial: ['разг.', 'coloquial'],
+const labels: Record<string, [string, string, string]> = {
+  abbreviation: ['Сокращение', 'Abreviatura', 'Abbreviation'],
+  fixed: ['Устойчивое выражение / слово', 'Expresión o palabra fija', 'Fixed expression or word'],
+  noun: ['Сущ.', 'Sust.', 'Noun'],
+  present: ['Наст. вр.', 'Presente', 'Present'],
+  past: ['Прош. вр.', 'Pasado', 'Past'],
+  future: ['Буд. вр.', 'Futuro', 'Future'],
+  imperative: ['Повелит.', 'Imperativo', 'Imperative'],
+  infinitive: ['Инфинитив', 'Infinitivo', 'Infinitive'],
+  passiveParticiple: ['Страд. причастие', 'Participio pasivo', 'Passive participle'],
+  construct: ['Сопряжённая форма', 'Estado constructo', 'Construct'],
+  absolute: ['Самостоятельная форма', 'Forma independiente', 'Absolute'],
+  question: ['Вопрос', 'Pregunta', 'Question'],
+  suffix: ['С местоименным суффиксом', 'Con sufijo pronominal', 'With pronominal suffix'],
+  phrase: ['Выражение', 'Expresión', 'Phrase'],
+  agreement: ['', '', ''],
+  pronoun: ['Местоимение', 'Pronombre', 'Pronoun'],
+  preposition: ['Предлог', 'Preposición', 'Preposition'],
+  conjunction: ['Союз', 'Conjunción', 'Conjunction'],
+  adverb: ['Наречие', 'Adverbio', 'Adverb'],
+  masculine: ['м. р.', 'masc.', 'masc.'],
+  feminine: ['ж. р.', 'fem.', 'fem.'],
+  singular: ['ед. ч.', 'sing.', 'sing.'],
+  plural: ['мн. ч.', 'pl.', 'pl.'],
+  dual: ['дв. ч.', 'dual', 'dual'],
+  possessor: ['владелец', 'poseedor', 'possessor'],
+  complement: ['дополнение', 'complemento', 'complement'],
+  addressee: ['адресат', 'destinatario', 'addressee'],
+  object: ['объект', 'objeto', 'object'],
+  colloquial: ['разг.', 'coloquial', 'informal'],
 };
 export const grammarLabel = (grammar: Grammar, locale: Locale, usage?: string) => {
-  const label = (key?: string) => (key ? labels[key][locale === 'ru' ? 0 : 1] : '');
+  const label = (key?: string) =>
+    key ? labels[key][locale === 'ru' ? 0 : locale === 'es' ? 1 : 2] : '';
   const agreement = (a: Agreement) =>
     [
-      a.person && (locale === 'ru' ? a.person + '-е л.' : a.person + '.ª pers.'),
+      a.person &&
+        (locale === 'ru'
+          ? a.person + '-е л.'
+          : locale === 'es'
+            ? a.person + '.ª pers.'
+            : ['', '1st', '2nd', '3rd'][Number(a.person)] + ' person'),
       label(a.gender),
       label(a.number),
     ]

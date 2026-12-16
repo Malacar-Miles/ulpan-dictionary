@@ -136,7 +136,9 @@ export const DictionaryCard = memo(
             <div className="sr-only" role="row">
               {(locale === 'ru'
                 ? ['Иврит', 'Произношение', 'Форма']
-                : ['Hebreo', 'Pronunciación', 'Forma']
+                : locale === 'en'
+                  ? ['Hebrew', 'Pronunciation', 'Form']
+                  : ['Hebreo', 'Pronunciación', 'Forma']
               ).map((text) => (
                 <span key={text} role="columnheader">
                   {text}
@@ -177,7 +179,13 @@ export const DictionaryCard = memo(
                 className={styles['forms-trigger']}
                 aria-expanded={open}
                 aria-controls={id}
-                aria-label={(locale === 'ru' ? 'Формы слова ' : 'Formas de ') + defaultRow.hebrew}
+                aria-label={
+                  (locale === 'ru'
+                    ? 'Формы слова '
+                    : locale === 'en'
+                      ? 'Forms of '
+                      : 'Formas de ') + defaultRow.hebrew
+                }
                 onClick={toggle}
               >
                 <svg

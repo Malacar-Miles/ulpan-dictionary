@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest';
 import type { DictionaryData, DictionaryLocalization } from '../src/types';
 import dictionary from '../src/data/dictionary.core.json';
 import ru from '../src/data/dictionary.ru.json';
+import en from '../src/data/dictionary.en.json';
 import es from '../src/data/dictionary.es.json';
 import {
   ALL_TOPICS,
@@ -10,12 +11,12 @@ import {
   localizeSections,
 } from '../src/helpers/dictionary';
 const data: DictionaryData = dictionary;
-const translations = { ru, es } as Record<'ru' | 'es', DictionaryLocalization>;
+const translations = { ru, es, en } as Record<'ru' | 'es' | 'en', DictionaryLocalization>;
 const entries = data.sections.flatMap((section) => section.entries);
 
 describe('split dictionary integrity', () => {
-  it('searches complete binyan names in both locales without mixing overlapping names', () => {
-    for (const locale of ['ru', 'es'] as const) {
+  it('searches complete binyan names in all locales without mixing overlapping names', () => {
+    for (const locale of ['ru', 'es', 'en'] as const) {
       const sections = localizeSections(data, translations[locale], locale);
       const verbs = sections.flatMap((s) => s.entries).filter((e) => e.binyan);
       for (const name of new Set(verbs.map((e) => e.binyan!))) {
@@ -26,8 +27,8 @@ describe('split dictionary integrity', () => {
       }
     }
   });
-  it('shows an unpointed binyan for every verb and preserves both descriptions', () => {
-    for (const locale of ['ru', 'es'] as const) {
+  it('shows an unpointed binyan for every verb and preserves all descriptions', () => {
+    for (const locale of ['ru', 'es', 'en'] as const) {
       const cards = localizeSections(data, translations[locale], locale).flatMap((s) => s.entries);
       entries.forEach((entry, index) => {
         const card = cards[index];
@@ -43,7 +44,7 @@ describe('split dictionary integrity', () => {
   it('has unique IDs, exact translation coverage, and valid form references', () => {
     const ids = [...data.sections, ...entries].map(({ id }) => id);
     expect(new Set(ids).size).toBe(ids.length);
-    for (const locale of ['ru', 'es'] as const) {
+    for (const locale of ['ru', 'es', 'en'] as const) {
       const text = translations[locale];
       expect(text.schemaVersion).toBe(data.schemaVersion);
       expect(text.locale).toBe(locale);

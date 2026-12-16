@@ -1,5 +1,6 @@
 import coreUrl from '../data/dictionary.core.json?url&no-inline';
 import ruUrl from '../data/dictionary.ru.json?url&no-inline';
+import enUrl from '../data/dictionary.en.json?url&no-inline';
 import esUrl from '../data/dictionary.es.json?url&no-inline';
 import type { Locale } from '../localization/catalogs';
 import type { DictionaryData, DictionaryLocalization, LoadedDictionary } from '../types';
@@ -8,7 +9,7 @@ import { localizeSections } from './dictionary';
 export type DictionarySnapshot =
   { status: 'loading' } | { status: 'error' } | { status: 'ready'; data: LoadedDictionary };
 
-const localeUrls = { ru: ruUrl, es: esUrl };
+const localeUrls = { ru: ruUrl, es: esUrl, en: enUrl };
 
 // Cache promises as well as results so StrictMode/remounts share in-flight requests.
 // Failed requests are evicted; successful assets survive retries and language changes.
@@ -18,6 +19,7 @@ export const createDictionaryRepository = () => {
   const snapshots: Record<Locale, DictionarySnapshot> = {
     ru: { status: 'loading' },
     es: { status: 'loading' },
+    en: { status: 'loading' },
   };
   const pending = new Map<Locale, Promise<void>>();
   const request = <T extends { schemaVersion: number }>(url: string): Promise<T> => {

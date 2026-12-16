@@ -11,6 +11,7 @@ import * as config from '../src/config';
 import { App } from '../src/App';
 import dictionary from '../src/data/dictionary.core.json';
 import ru from '../src/data/dictionary.ru.json';
+import en from '../src/data/dictionary.en.json';
 import es from '../src/data/dictionary.es.json';
 import { createDictionaryRepository, dictionaryRepository } from '../src/helpers/dictionaryLoader';
 import { formatGroupDate, formatUpdatedDate } from '../src/helpers/dictionary';
@@ -24,11 +25,18 @@ beforeEach(async () => {
     'fetch',
     vi.fn(async (url: string) => ({
       ok: true,
-      json: async () => (url.includes('.core.') ? dictionary : url.includes('.ru.') ? ru : es),
+      json: async () =>
+        url.includes('.core.')
+          ? dictionary
+          : url.includes('.ru.')
+            ? ru
+            : url.includes('.en.')
+              ? en
+              : es,
     })),
   );
   // Existing interaction regressions exercise an already loaded dictionary.
-  await Promise.all([repository.load('ru'), repository.load('es')]);
+  await Promise.all([repository.load('ru'), repository.load('es'), repository.load('en')]);
   localStorage.clear();
   vi.stubGlobal('matchMedia', () => ({
     matches: false,
@@ -360,10 +368,22 @@ describe('localization', () => {
     expect(document.documentElement.lang).toBe('ru');
   });
 
-  it('falls back to Russian for other browser languages', () => {
-    vi.spyOn(navigator, 'languages', 'get').mockReturnValue(['en-US', 'es']);
+  it('saves English and honors it on a Russian browser', () => {
+    const { unmount } = render(<App />);
+    fireEvent.click(screen.getByRole('button', { name: 'Язык интерфейса' }));
+    fireEvent.click(screen.getByRole('button', { name: 'English' }));
+    expect(localStorage.getItem('ulpan-dictionary-language')).toBe('en');
+    unmount();
     render(<App />);
-    expect(document.documentElement.lang).toBe('ru');
+    expect(document.title).toBe('Ulpan Dictionary');
+    expect(screen.getAllByText('toh-DAH').length).toBeGreaterThan(0);
+  });
+
+  it('falls back to English for other browser languages', () => {
+    vi.spyOn(navigator, 'languages', 'get').mockReturnValue(['fr-FR', 'es']);
+    render(<App />);
+    expect(document.documentElement.lang).toBe('en');
+    expect(screen.getByText('thank you')).toBeTruthy();
   });
 
   it('searches Spanish text and phonetics with matching highlights', () => {

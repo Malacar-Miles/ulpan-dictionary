@@ -141,7 +141,7 @@ export const formatUpdatedDate = (date: string, locale: Locale = 'ru') =>
   locale === 'ru' ? date.split('-').reverse().join('.') : formatGroupDate(date, locale);
 
 export const formatGroupDate = (date: string, locale: Locale = 'ru') =>
-  new Intl.DateTimeFormat(locale, {
+  new Intl.DateTimeFormat(locale === 'en' ? 'en-US' : locale, {
     day: 'numeric',
     month: locale === 'es' ? 'numeric' : 'long',
     year: 'numeric',

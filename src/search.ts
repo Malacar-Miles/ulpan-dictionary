@@ -23,7 +23,7 @@ export const searchable = (
     const lower = char.toLocaleLowerCase(locale);
     // Preserve ñ (including decomposed n + tilde), but ignore Spanish vowel accents.
     const normalized =
-      locale === 'es'
+      locale !== 'ru'
         ? lower.normalize('NFC') === 'ñ'
           ? 'ñ'
           : lower.normalize('NFD').replace(/\p{M}/gu, '')

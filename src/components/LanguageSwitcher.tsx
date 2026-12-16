@@ -14,6 +14,9 @@ export const LanguageSwitcher = ({ onSelect }: LanguageSwitcherProps) => {
       <button type="button" lang="es" aria-pressed={locale === 'es'} onClick={() => onSelect('es')}>
         Español
       </button>
+      <button type="button" lang="en" aria-pressed={locale === 'en'} onClick={() => onSelect('en')}>
+        English
+      </button>
     </div>
   );
 };

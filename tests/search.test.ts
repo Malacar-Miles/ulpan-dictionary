@@ -3,6 +3,11 @@ import { createSearchRanker, highlightRanges, matches, searchable } from '../src
 import { ALL_TOPICS, filterSections, getEntrySpellings } from '../src/helpers/dictionary';
 
 describe('dictionary search', () => {
+  it('matches English respelling without alternate transliteration aliases', () => {
+    expect(matches(['shah-LOHM'], 'shahlohm', 'en')).toBe(true);
+    expect(matches(['shah-LOHM'], 'shalom', 'en')).toBe(false);
+    expect(matches(['shah-LOHM'], 'х', 'en')).toBe(false);
+  });
   it('normalizes accents, niqqud, punctuation, case, spaces, and transcription variants', () => {
     expect(searchable(' H, ё Э! שָׁלוֹם ').value).toBe('хееשלום');
     expect(matches(['тода́'], 'ТОДА')).toBe(true);

@@ -1,6 +1,16 @@
 import type { Locale } from './catalogs';
 
 export const photoTranslationPrompts: Record<Locale, string> = {
+  en: `Find new Hebrew words and expressions in the attached photo. Treat the list below as familiar and skip other grammatical forms of listed words. Ignore vowel points and punctuation when comparing. Skip illegible words.
+
+Reply in US English with just two Markdown headings and tables, in this order.
+
+1. Proper names — include only new proper names. Use their conventional English spelling if available or transliterate them.
+2. New words — include all other new words and expressions with brief translations in context.
+
+Use the columns Hebrew and Translation in each table. Keep the spelling and grammatical form from the photo. List each form once in order of first appearance. Leave the table body empty if there are no matches.
+
+Familiar words and expressions (one per line)`,
   ru: `Найди на приложенной фотографии новые слова и выражения на иврите. Считай слова и выражения из списка ниже знакомыми пользователю. Если на фотографии встретилась другая грамматическая форма слова из списка, пропусти её. При сравнении не учитывай огласовки и знаки препинания. Неразборчивые слова пропускай.
 
 Ответь на русском языке. Выведи два раздела Markdown в следующем порядке.

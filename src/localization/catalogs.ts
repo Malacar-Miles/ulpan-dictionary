@@ -1,4 +1,4 @@
-export type Locale = 'ru' | 'es';
+export type Locale = 'ru' | 'es' | 'en';
 
 type Messages = {
   printSelected: (count: number) => string;
@@ -57,6 +57,62 @@ type Messages = {
 };
 
 export const catalogs: Record<Locale, Messages> = {
+  en: {
+    printSelected: (count) => `Selected: ${count}`,
+    selectForPrint: (word) => `Select for printing: ${word}`,
+    selectSection: 'Select all',
+    deselectSection: 'Deselect all',
+    printPreview: 'Print preview',
+    clearPrintSelection: 'Clear selection',
+    printAction: 'Print / Save as PDF',
+    printExpand: 'Expand all cards',
+    printClose: 'Close',
+    printHint: 'A4 · 5 columns. Set the print scale to 100%.',
+    printFontsLoading: 'Loading fonts…',
+    printFontsError: 'Couldn’t load the font. Try again or turn off handwriting.',
+    loading: 'Loading dictionary…',
+    loadError: 'Couldn’t load the dictionary. Check your connection and try again.',
+    retry: 'Try again',
+    root: 'Root:',
+    rootUnlisted: 'not listed',
+    pageTitle: 'Ulpan Dictionary',
+    brand: 'ULPAN',
+    dictionary: 'DICTIONARY',
+    backToTop: 'Ulpan Dictionary, back to top',
+    introduction:
+      'These are words our group has covered in class or in homework exercises. I add them by hand after each class, so some may be missing. Please let me know about any mistakes or issues with the site.',
+    searchLabel: 'Search the dictionary',
+    clearSearch: 'Clear search',
+    searchPlaceholder: 'Search in English or Hebrew',
+    searchHint: 'HEBREW · PRONUNCIATION · MEANING',
+    niqqud: 'Niqqud',
+    handwriting: 'Handwriting',
+    handwritingShort: 'Script',
+    translation: 'Translation',
+    translationShort: 'Trans.',
+    revealTranslation: 'Show translation for 5 seconds',
+    language: 'Language',
+    dictionaryViews: 'Dictionary views',
+    byTopicShort: 'By topic',
+    byDateShort: 'By date',
+    byDateAdded: 'By date added',
+    allBinyanim: 'All',
+    binyan: 'Binyan',
+    allTopics: 'All topics',
+    allWords: 'All words',
+    found: 'Found:',
+    withoutNiqqud: 'Without niqqud:',
+    withNiqqud: 'With niqqud:',
+    emptyTitle: 'No results',
+    searchFallbackNotice: 'No matches in this category. Showing matches from all words.',
+    emptyHint: 'Try a different search or topic.',
+    resetSearch: 'Reset search',
+    footer: 'ULPAN DICTIONARY',
+    copyPhotoPrompt: 'Copy prompt to translate words from a photo',
+    photoPromptCopied: 'Copied the chatbot prompt for translating new words from a photo.',
+    photoPromptCopyUnconfirmed: 'Try pasting the prompt. If it doesn’t appear, copy it again.',
+    records: (count, date) => `${count} ${count === 1 ? 'entry' : 'entries'} · Updated ${date}`,
+  },
   ru: {
     printSelected: (count) => `Выбрано: ${count}`,
     selectForPrint: (word) => `Выбрать для печати: ${word}`,
