@@ -48,6 +48,59 @@ Use schema version 3; read [the data architecture](../../../docs/dictionary-data
 
 Preserve section order, unrelated entries, Unicode, and the existing JSON formatting. Do not reformat the entire dictionary. If a batch only repeats existing content and adds no information, leave the file and date unchanged and do not create an empty commit.
 
+## US English pronunciation respelling
+
+Use these rules when preparing English pronunciation data or quoting a pronunciation in English notes. They do not add a locale to the current schema or change Russian or Spanish practice.
+
+### Start from the sounds
+
+- Verify the contemporary Israeli pronunciation and stress of each Hebrew form and variant for the intended sense. Cross-check Russian and Spanish for alignment. Neither is a lossless source for conversion (Spanish `s` can represent either /s/ or /z/).
+- Write only heard sounds. Include a pronounced shva as `eh`, omit a silent one, and omit silent final ה. Write `h` for pronounced ה. For א and ע, preserve separate vowel syllables and any break that affects the syllable division. Do not insert a consonant or apostrophe for a glottal stop.
+- Use one canonical respelling per verified pronunciation. Keep genuine spoken variants aligned with the corresponding core variants. Do not add alternate transliterations such as `shalom` for search, generate aliases, or introduce English-specific search logic.
+
+### Spell the sounds
+
+Use the following units consistently, even in unstressed syllables and before final consonants. The US English cues are approximate. Keep vowels short and steady. The `h` in `ah`, `eh`, or `oh` is part of the vowel spelling.
+
+| Sound | Write | US English cue              |
+| ----- | ----- | --------------------------- |
+| /a/   | `ah`  | father                      |
+| /e/   | `eh`  | bed                         |
+| /i/   | `ee`  | see                         |
+| /o/   | `oh`  | go, without the final glide |
+| /u/   | `oo`  | food                        |
+
+- Use `b d f k l m n p s t v z` as in English. Use `g` as in **go** even before `ee` or `eh`, `y` as in **yes**, and `r` for Israeli resh. Use `k` for both כּ and ק, `v` for both ב without dagesh and consonantal ו, and `s` for both ס and שׂ. Keep ז as `z`.
+- Use `kh` for ח and fricative כ/ך (the sound in Scottish **loch**), `sh` for שׁ (**shoe**), and `ts` for צ/ץ (**cats**). For borrowed sounds use `ch` (**chair**), `j` (**job**), `zh` (**vision**), and `w` (**we**). Keep each sound unit intact. A sequence of separate /t/ and /s/ sounds can split across syllables.
+- For a glide within one syllable use `eye` for /aj/ (eye), `ay` for /ej/ (day), `oy` for /oj/ (boy), `ooy` for /uj/ (oo followed by y), and `ow` for /aw/ (now). Before another vowel, assign a single intervening /j/ to the next syllable as `y`, as in `MAH-yeem`. For two separately pronounced vowels use two syllables, as in `meh-OHD`. Verify uncertain sounds before introducing any new spelling.
+
+### Divide syllables and mark stress
+
+1. Work word by word in spoken order. Keep initial and final consonant clusters intact. Never insert a vowel to make a cluster easier to read.
+2. Between two vowel nuclei, place a single consonant with the following vowel. For a cluster, put the last consonant sound with the following vowel and keep the rest with the preceding vowel (`meesh-pah-KHAH`, `leh-heet-rah-OHT`). A verified intervening glottal break takes precedence. With no consonant between two nuclei, split directly between them (`sheh-eh-LAH`).
+3. Join syllables with one ASCII hyphen and words with one space. Preserve meaningful punctuation, including question marks and a trailing hyphen on an incomplete prefix such as `leh-`. Do not add extra hyphens for morphemes inside a word.
+4. Uppercase the entire stressed syllable of each multisyllabic word, including its consonants. Lowercase all other syllables, standalone monosyllables, and isolated unstressed prefixes. Use no accent marks or sentence-initial capitalization.
+5. Read the result back against the source. Check the vowel count, syllable boundaries, stress, and variant order. Reuse the same spelling in explanations and form rows. Defer unverified stress or pronunciation under the language verification rules above.
+
+### Reference examples
+
+| Meaning                   | Hebrew   | Respelling         |
+| ------------------------- | -------- | ------------------ |
+| Hello                     | שלום     | `shah-LOHM`        |
+| Thank you very much       | תודה רבה | `toh-DAH rah-BAH`  |
+| Good morning              | בוקר טוב | `BOH-kehr tohv`    |
+| Goodbye                   | להתראות  | `leh-heet-rah-OHT` |
+| Family                    | משפחה    | `meesh-pah-KHAH`   |
+| Excellent                 | מצוין    | `meh-tsoo-YAHN`    |
+| Want (masculine singular) | רוצה     | `roh-TSEH`         |
+| Want (feminine singular)  | רוצה     | `roh-TSAH`         |
+| Food                      | אוכל     | `OH-khehl`         |
+| Eats (masculine singular) | אוכל     | `oh-KHEHL`         |
+| Water                     | מים      | `MAH-yeem`         |
+| Question                  | שאלה     | `sheh-eh-LAH`      |
+| Where?                    | איפה?    | `AY-foh?`          |
+| My name                   | שמי      | `shmee`            |
+
 ## Update the UI's “last update” caption
 
 The caption is data-driven. Update it as part of every actual dictionary-content change:
