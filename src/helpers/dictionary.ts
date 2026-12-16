@@ -53,6 +53,7 @@ export const localizeSections = (
         (row) => row.key === [first.lexemeId, first.defaultFormId, 0].join('/'),
       )!;
       return {
+        binyan: entry.items.length === 1 ? data.lexemes[first.lexemeId].binyan : undefined,
         root: entry.items.length === 1 ? data.lexemes[first.lexemeId].root : undefined,
         id: entry.id,
         addedAt: entry.addedAt,

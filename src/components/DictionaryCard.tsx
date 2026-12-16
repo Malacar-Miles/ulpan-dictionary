@@ -35,6 +35,13 @@ export const DictionaryCard = memo(
       showTranslation ? content : <TranslationBlur>{content}</TranslationBlur>;
     const animate = expanded !== undefined;
     const { rows, defaultRow } = entry;
+    const binyan = entry.binyan && (
+      <span className={styles['binyan']} title={locale === 'ru' ? 'Биньян' : 'Binyán'}>
+        <bdi lang="he" dir="rtl">
+          {entry.binyan}
+        </bdi>
+      </span>
+    );
     const expandable = rows.length > 1;
     const open =
       expandable &&
@@ -99,13 +106,17 @@ export const DictionaryCard = memo(
           summary={
             <>
               <div className={styles['card-top']}>{hebrew(defaultRow)}</div>
-              <p className={styles['pronunciation']}>
-                <Highlight text={defaultRow.pronunciation} query={query} />
-              </p>
+              <div className={styles['reading']}>
+                <p className={styles['pronunciation']}>
+                  <Highlight text={defaultRow.pronunciation} query={query} />
+                </p>
+                {binyan}
+              </div>
             </>
           }
         >
           <div className={styles['forms-header']}>
+            {binyan}
             {entry.root !== undefined && (
               <div className={styles['card-roots']}>
                 {messages.root}{' '}

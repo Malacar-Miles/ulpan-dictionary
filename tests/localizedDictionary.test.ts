@@ -14,6 +14,20 @@ const translations = { ru, es } as Record<'ru' | 'es', DictionaryLocalization>;
 const entries = data.sections.flatMap((section) => section.entries);
 
 describe('split dictionary integrity', () => {
+  it('shows an unpointed binyan for every verb and preserves both descriptions', () => {
+    for (const locale of ['ru', 'es'] as const) {
+      const cards = localizeSections(data, translations[locale], locale).flatMap((s) => s.entries);
+      entries.forEach((entry, index) => {
+        const card = cards[index];
+        const lexeme = data.lexemes[entry.items[0].lexemeId];
+        expect(card.meaning).toBe(translations[locale].entries[entry.id].meaning);
+        if (lexeme.partOfSpeech === 'verb') {
+          expect(['פעל', 'נפעל', 'פיעל', 'פועל', 'הפעיל', 'הופעל', 'התפעל']).toContain(card.binyan);
+          expect(card.binyan).toBe(lexeme.binyan);
+        } else expect(card.binyan).toBeUndefined();
+      });
+    }
+  });
   it('has unique IDs, exact translation coverage, and valid form references', () => {
     const ids = [...data.sections, ...entries].map(({ id }) => id);
     expect(new Set(ids).size).toBe(ids.length);

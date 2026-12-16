@@ -20,6 +20,7 @@ export type DictionaryEntry = {
   id: string;
   addedAt: string;
   meaning: string;
+  binyan?: string;
   root?: string | null;
   rows: FormRow[];
   defaultRow: FormRow;

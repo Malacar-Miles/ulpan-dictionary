@@ -35,11 +35,29 @@
   text-align: right;
   overflow-wrap: anywhere;
 }
+.reading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 10px 0 14px;
+}
+.binyan {
+  padding: 0 0.5rem;
+  border-radius: 0.4rem;
+  color: #345e4a;
+  background: #eaf3ec;
+  font:
+    600 14px/1.4 Arial,
+    sans-serif;
+  white-space: nowrap;
+}
 .pronunciation {
   color: #b57c50;
   font-size: 12px;
   font-weight: 700;
-  margin: 10px 0 14px;
+  margin: 0;
   line-height: 1.5;
 }
 .card-rule {
@@ -120,6 +138,7 @@
   padding-left: 2.5rem;
 }
 .forms-header {
+  flex-wrap: wrap;
   min-height: var(--card-heading-height);
   padding-left: 2.5rem;
   display: flex;
@@ -153,9 +172,6 @@
   grid-template-columns: subgrid;
   padding-block: 0.38rem;
   border-bottom: 1px solid #cedbd2;
-}
-.form-row .pronunciation {
-  margin: 0;
 }
 .forms-grid .hebrew {
   font-size: 1.25rem;
