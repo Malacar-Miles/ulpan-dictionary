@@ -137,8 +137,11 @@ export const groupByDateAdded = (
 export const countEntries = (items: DictionarySection[]) =>
   items.reduce((sum, section) => sum + section.entries.length, 0);
 
-export const formatUpdatedDate = (date: string, locale: Locale = 'ru') =>
-  locale === 'ru' ? date.split('-').reverse().join('.') : formatGroupDate(date, locale);
+export const formatUpdatedDate = (date: string, locale: Locale = 'ru') => {
+  if (locale === 'en') return date.replace(/-/g, '/');
+  if (locale === 'ru') return date.split('-').reverse().join('.');
+  return formatGroupDate(date, locale);
+};
 
 export const formatGroupDate = (date: string, locale: Locale = 'ru') =>
   new Intl.DateTimeFormat(locale === 'en' ? 'en-US' : locale, {

@@ -654,3 +654,7 @@ it.each([false, true])(
 it('formats the Russian update caption with a two-digit day and month', () => {
   expect(formatUpdatedDate('2026-03-07')).toBe('07.03.2026');
 });
+
+it('formats the English update caption as YYYY/MM/DD', () => {
+  expect(formatUpdatedDate('2026-03-07', 'en')).toBe('2026/03/07');
+});
