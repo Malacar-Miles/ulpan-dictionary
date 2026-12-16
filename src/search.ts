@@ -53,6 +53,10 @@ export const queryParts = (query: string, locale: Locale = 'ru') => {
     .filter(Boolean);
 };
 
+// A substring would make פעל match נפעל and התפעל as well.
+export const matchesBinyan = (binyan: string, query: string) =>
+  queryParts(query).includes(binyan) || searchable(query).value === binyan;
+
 const isWholeWord = ({ value, ranges }: ReturnType<typeof searchable>, needle: string) => {
   for (let i = value.indexOf(needle); i >= 0; i = value.indexOf(needle, i + 1)) {
     const end = i + needle.length;

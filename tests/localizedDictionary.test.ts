@@ -14,6 +14,18 @@ const translations = { ru, es } as Record<'ru' | 'es', DictionaryLocalization>;
 const entries = data.sections.flatMap((section) => section.entries);
 
 describe('split dictionary integrity', () => {
+  it('searches complete binyan names in both locales without mixing overlapping names', () => {
+    for (const locale of ['ru', 'es'] as const) {
+      const sections = localizeSections(data, translations[locale], locale);
+      const verbs = sections.flatMap((s) => s.entries).filter((e) => e.binyan);
+      for (const name of new Set(verbs.map((e) => e.binyan!))) {
+        const hits = filterSections(sections, name, 'verbs', locale).flatMap((s) => s.entries);
+        expect(hits.map((e) => e.id)).toEqual(
+          verbs.filter((e) => e.binyan === name).map((e) => e.id),
+        );
+      }
+    }
+  });
   it('shows an unpointed binyan for every verb and preserves both descriptions', () => {
     for (const locale of ['ru', 'es'] as const) {
       const cards = localizeSections(data, translations[locale], locale).flatMap((s) => s.entries);

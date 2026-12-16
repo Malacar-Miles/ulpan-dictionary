@@ -5,7 +5,7 @@ import { TranslationBlur } from './TranslationBlur';
 import { useLocale } from '../localization/context';
 import type { DictionaryEntry, FormRow } from '../types';
 import { getEntrySpellings, rowFields } from '../helpers/dictionary';
-import { highlightRanges } from '../search';
+import { highlightRanges, matchesBinyan } from '../search';
 import { Highlight } from './Highlight';
 import { CollapseSwap } from './CollapseSwap';
 
@@ -38,7 +38,10 @@ export const DictionaryCard = memo(
     const binyan = entry.binyan && (
       <span className={styles['binyan']} title={locale === 'ru' ? 'Биньян' : 'Binyán'}>
         <bdi lang="he" dir="rtl">
-          {entry.binyan}
+          <Highlight
+            text={entry.binyan}
+            query={matchesBinyan(entry.binyan, query) ? entry.binyan : ''}
+          />
         </bdi>
       </span>
     );

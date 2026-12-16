@@ -1,5 +1,5 @@
 import { grammarLabel } from '../localization/grammar';
-import { createSearchRanker, highlightRanges } from '../search';
+import { createSearchRanker, highlightRanges, matchesBinyan } from '../search';
 import type {
   DictionaryData,
   DictionaryLocalization,
@@ -88,6 +88,7 @@ export const filterSections = (
     .flatMap((section) =>
       section.entries.map((entry) => {
         const groups: string[][] = [[], [], [], [entry.meaning]];
+        if (entry.binyan && matchesBinyan(entry.binyan, query)) groups[0].push(entry.binyan);
         for (const row of entry.rows)
           rowFields(row).forEach((field, i) => {
             if (field) groups[i].push(field);

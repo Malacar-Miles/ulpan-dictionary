@@ -56,6 +56,16 @@ afterEach(() => {
 });
 
 describe('dictionary interface', () => {
+  it('highlights the binyan before and after expanding the card', () => {
+    render(<App />);
+    fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'פָּעַל ללכת' } });
+    const card = screen.getByRole('article');
+    const badge = () =>
+      card.querySelector('[aria-hidden="false"] .' + dictionaryCardStyles['binyan'] + ' mark');
+    expect(badge()?.textContent).toBe('פעל');
+    fireEvent.click(card);
+    expect(badge()?.textContent).toBe('פעל');
+  });
   it('replaces the default with a table and reveals a searched inflection', () => {
     localStorage.setItem('ulpan-dictionary-language', 'es');
     const { container } = render(<App />);
