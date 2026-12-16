@@ -2284,6 +2284,30 @@
     },
     "word-748": {
       "meaning": "por la tarde, después del mediodía"
+    },
+    "word-749": {
+      "meaning": "vida. En hebreo tiene forma plural. El verbo לחיות significa «vivir»."
+    },
+    "word-750": {
+      "meaning": "seguro, a salvo. אני בטוחה — Estoy segura."
+    },
+    "word-751": {
+      "meaning": "volar, viajar en avión. Para טסה la pronunciación normativa es tasá y en el habla cotidiana es frecuente tása."
+    },
+    "word-752": {
+      "meaning": "excepto, salvo. La letra מ se une a la palabra siguiente. חוץ ממני — excepto yo."
+    },
+    "word-753": {
+      "meaning": "panadería"
+    },
+    "word-754": {
+      "meaning": "farmacia"
+    },
+    "word-755": {
+      "meaning": "beso"
+    },
+    "word-756": {
+      "meaning": "cheque bancario"
     }
   },
   "lexemes": {
@@ -9156,6 +9180,14 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["magidót"]
+        },
+        "future-2ms": {
+          "pronunciations": ["tagíd"],
+          "gloss": "dirás, en una petición — di (a un hombre)"
+        },
+        "future-3fs": {
+          "pronunciations": ["tagíd"],
+          "gloss": "ella dirá"
         }
       }
     },
@@ -11304,6 +11336,95 @@
         },
         "abbreviation": {
           "pronunciations": ["achár hazohoráyim"]
+        }
+      }
+    },
+    "word-749": {
+      "forms": {
+        "noun-masculine-plural": {
+          "pronunciations": ["chayím"]
+        }
+      }
+    },
+    "word-750": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["batúach"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["btuchá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["btuchím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["btuchót"]
+        }
+      }
+    },
+    "word-751": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["latús"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["tas"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["tasá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["tasím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["tasót"]
+        }
+      }
+    },
+    "word-752": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["chuz mi"]
+        }
+      }
+    },
+    "word-753": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["maafiyá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["maafiyót"]
+        }
+      }
+    },
+    "word-754": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["beyt mirkáchat"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["batéy mirkáchat"]
+        }
+      }
+    },
+    "word-755": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["neshiká"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["neshikót"]
+        }
+      }
+    },
+    "word-756": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["tshek"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["tshékim"]
         }
       }
     }

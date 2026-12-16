@@ -2284,6 +2284,30 @@
     },
     "word-748": {
       "meaning": "после полудня, во второй половине дня"
+    },
+    "word-749": {
+      "meaning": "жизнь. В иврите имеет форму множественного числа. Глагол לחיות — жить."
+    },
+    "word-750": {
+      "meaning": "уверенный, безопасный. אני בטוחה — Я уверена."
+    },
+    "word-751": {
+      "meaning": "лететь, летать (на самолёте). В форме טסה нормативное ударение таса́, в разговорной речи часто та́са."
+    },
+    "word-752": {
+      "meaning": "кроме, за исключением. Буква מ пишется слитно со следующим словом. חוץ ממני — кроме меня."
+    },
+    "word-753": {
+      "meaning": "пекарня, булочная"
+    },
+    "word-754": {
+      "meaning": "аптека"
+    },
+    "word-755": {
+      "meaning": "поцелуй"
+    },
+    "word-756": {
+      "meaning": "банковский чек"
     }
   },
   "lexemes": {
@@ -9156,6 +9180,14 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["магидо́т"]
+        },
+        "future-2ms": {
+          "pronunciations": ["таги́д"],
+          "gloss": "ты скажешь, в просьбе — скажи (мужчине)"
+        },
+        "future-3fs": {
+          "pronunciations": ["таги́д"],
+          "gloss": "она скажет"
         }
       }
     },
@@ -11304,6 +11336,95 @@
         },
         "abbreviation": {
           "pronunciations": ["аха́р hацоhора́йим"]
+        }
+      }
+    },
+    "word-749": {
+      "forms": {
+        "noun-masculine-plural": {
+          "pronunciations": ["хайи́м"]
+        }
+      }
+    },
+    "word-750": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["бату́ах"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["бтуха́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["бтухи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["бтухо́т"]
+        }
+      }
+    },
+    "word-751": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лату́с"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["тас"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["таса́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["таси́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["тасо́т"]
+        }
+      }
+    },
+    "word-752": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["хуц ми"]
+        }
+      }
+    },
+    "word-753": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["маафия́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["маафийо́т"]
+        }
+      }
+    },
+    "word-754": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["бейт мирка́хат"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["бате́й мирка́хат"]
+        }
+      }
+    },
+    "word-755": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["нешика́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["нешико́т"]
+        }
+      }
+    },
+    "word-756": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["чек"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["че́ким"]
         }
       }
     }
