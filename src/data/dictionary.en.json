@@ -2308,6 +2308,63 @@
     },
     "word-756": {
       "meaning": "bank check"
+    },
+    "word-757": {
+      "meaning": "neighbor"
+    },
+    "word-758": {
+      "meaning": "to visit (לבקר במוזיאון — to visit a museum), to criticize (לבקר החלטה — to criticize a decision), to review, to inspect"
+    },
+    "word-759": {
+      "meaning": "Greece (feminine in Hebrew)"
+    },
+    "word-760": {
+      "meaning": "to drive a vehicle (לנהוג ברכב), to behave, to act (לנהוג בזהירות — to act carefully), to treat someone, to be in the habit of doing something (נוהג לקרוא — he usually reads)"
+    },
+    "word-761": {
+      "meaning": "custom, habit, standard practice"
+    },
+    "word-762": {
+      "meaning": "star"
+    },
+    "word-763": {
+      "meaning": "strong, sturdy, powerful"
+    },
+    "word-764": {
+      "meaning": "preposition"
+    },
+    "word-765": {
+      "meaning": "to take"
+    },
+    "word-766": {
+      "meaning": "something, anything"
+    },
+    "word-767": {
+      "meaning": "to cook, to boil"
+    },
+    "word-768": {
+      "meaning": "to meet, to encounter"
+    },
+    "word-769": {
+      "meaning": "everyone, all of them. Use כולם for a mixed group."
+    },
+    "word-770": {
+      "meaning": "precisely, exactly, actually, contrary to expectations. The expression לעשות דווקא means to do something out of spite."
+    },
+    "word-771": {
+      "meaning": "when (a more formal conjunction than כש־)"
+    },
+    "word-772": {
+      "meaning": "personal, private, individual"
+    },
+    "word-773": {
+      "meaning": "loud (voice), high, lofty"
+    },
+    "word-774": {
+      "meaning": "out loud, aloud. לקרוא בקול רם — to read aloud."
+    },
+    "word-775": {
+      "meaning": "with difficulty, barely, hardly"
     }
   },
   "lexemes": {
@@ -11425,6 +11482,247 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["CHEH-keem"]
+        }
+      }
+    },
+    "word-757": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["shah-KHEHN"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["shkheh-NAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["shkheh-NEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["shkheh-NOHT"]
+        }
+      }
+    },
+    "word-758": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-vah-KEHR"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meh-vah-KEHR"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meh-vah-KEH-reht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meh-vahk-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meh-vahk-ROHT"]
+        }
+      }
+    },
+    "word-759": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["yah-VAHN"]
+        }
+      }
+    },
+    "word-760": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leen-HOHG"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["noh-HEHG"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["noh-HEH-geht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["noh-hah-GEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["noh-hah-GOHT"]
+        }
+      }
+    },
+    "word-761": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["NOH-hahg"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["neh-hah-GEEM"]
+        }
+      }
+    },
+    "word-762": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["koh-KHAHV"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["koh-khah-VEEM"]
+        }
+      }
+    },
+    "word-763": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["khah-ZAHK"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["khah-zah-KAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["khah-zah-KEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["khah-zah-KOHT"]
+        }
+      }
+    },
+    "word-764": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["mee-LAHT YAH-khahs"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["mee-LOHT YAH-khahs"]
+        }
+      }
+    },
+    "word-765": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lah-KAH-khaht"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["loh-KEH-ahkh"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["loh-KAH-khaht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["lohk-KHEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["lohk-KHOHT"]
+        }
+      }
+    },
+    "word-766": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["MAH-sheh-hoo"]
+        }
+      }
+    },
+    "word-767": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-vah-SHEHL"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meh-vah-SHEHL"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meh-vah-SHEH-leht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meh-vahsh-LEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meh-vahsh-LOHT"]
+        }
+      }
+    },
+    "word-768": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leef-GOHSH"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["poh-GEHSH"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["poh-GEH-sheht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["pohg-SHEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["pohg-SHOHT"]
+        }
+      }
+    },
+    "word-769": {
+      "forms": {
+        "agreement-masculine-plural": {
+          "pronunciations": ["koo-LAHM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["koo-LAHN"]
+        }
+      }
+    },
+    "word-770": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["DAHV-kah"]
+        }
+      }
+    },
+    "word-771": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kah-ah-SHEHR"]
+        }
+      }
+    },
+    "word-772": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["ee-SHEE"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["ee-SHEET"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["ee-shee-YEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["ee-shee-YOHT"]
+        }
+      }
+    },
+    "word-773": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["rahm"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["rah-MAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["rah-MEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["rah-MOHT"]
+        }
+      }
+    },
+    "word-774": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["beh-KOHL rahm"]
+        }
+      }
+    },
+    "word-775": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["beh-KOH-shee"]
         }
       }
     }

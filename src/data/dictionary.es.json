@@ -2308,6 +2308,63 @@
     },
     "word-756": {
       "meaning": "cheque bancario"
+    },
+    "word-757": {
+      "meaning": "vecino, vecina"
+    },
+    "word-758": {
+      "meaning": "visitar (לבקר במוזיאון — visitar un museo), criticar (לבקר החלטה — criticar una decisión), revisar, inspeccionar"
+    },
+    "word-759": {
+      "meaning": "Grecia (femenino en hebreo)"
+    },
+    "word-760": {
+      "meaning": "conducir un vehículo (לנהוג ברכב), comportarse, actuar (לנהוג בזהירות — actuar con cuidado), tratar a alguien, soler hacer algo (נוהג לקרוא — suele leer)"
+    },
+    "word-761": {
+      "meaning": "costumbre, hábito, práctica habitual"
+    },
+    "word-762": {
+      "meaning": "estrella"
+    },
+    "word-763": {
+      "meaning": "fuerte, resistente, potente"
+    },
+    "word-764": {
+      "meaning": "preposición"
+    },
+    "word-765": {
+      "meaning": "tomar, llevarse"
+    },
+    "word-766": {
+      "meaning": "algo"
+    },
+    "word-767": {
+      "meaning": "cocinar, hervir"
+    },
+    "word-768": {
+      "meaning": "encontrarse con alguien"
+    },
+    "word-769": {
+      "meaning": "todos, todas. Para un grupo mixto se usa כולם."
+    },
+    "word-770": {
+      "meaning": "precisamente, justo, en realidad, contra lo esperado. La expresión לעשות דווקא significa hacer algo por fastidiar."
+    },
+    "word-771": {
+      "meaning": "cuando (conjunción más formal que כש־)"
+    },
+    "word-772": {
+      "meaning": "personal, individual"
+    },
+    "word-773": {
+      "meaning": "fuerte (voz), alto, elevado"
+    },
+    "word-774": {
+      "meaning": "en voz alta. לקרוא בקול רם — leer en voz alta."
+    },
+    "word-775": {
+      "meaning": "con dificultad, apenas, casi no"
     }
   },
   "lexemes": {
@@ -11425,6 +11482,247 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["tshékim"]
+        }
+      }
+    },
+    "word-757": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["shachén"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["shchená"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["shchením"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["shchenót"]
+        }
+      }
+    },
+    "word-758": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["levakér"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mevakér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mevakéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mevakrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mevakrót"]
+        }
+      }
+    },
+    "word-759": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["yaván"]
+        }
+      }
+    },
+    "word-760": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["linhóg"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["nohég"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["nohéget"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["nohagím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["nohagót"]
+        }
+      }
+    },
+    "word-761": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["nóhag"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["nehagím"]
+        }
+      }
+    },
+    "word-762": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kocháv"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kochavím"]
+        }
+      }
+    },
+    "word-763": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["chasák"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["chasaká"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["chasakím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["chasakót"]
+        }
+      }
+    },
+    "word-764": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["milát yáchas"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["milót yáchas"]
+        }
+      }
+    },
+    "word-765": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lakáchat"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["lokéach"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["lokáchat"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["lokchím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["lokchót"]
+        }
+      }
+    },
+    "word-766": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["máshehu"]
+        }
+      }
+    },
+    "word-767": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["levashél"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mevashél"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mevashélet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mevashlím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mevashlót"]
+        }
+      }
+    },
+    "word-768": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lifgósh"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["pogésh"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["pogéshet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["pogshím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["pogshót"]
+        }
+      }
+    },
+    "word-769": {
+      "forms": {
+        "agreement-masculine-plural": {
+          "pronunciations": ["kulám"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["kulán"]
+        }
+      }
+    },
+    "word-770": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["dávka"]
+        }
+      }
+    },
+    "word-771": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kaashér"]
+        }
+      }
+    },
+    "word-772": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["ishí"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["ishít"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["ishiyím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["ishiyót"]
+        }
+      }
+    },
+    "word-773": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["ram"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["ramá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["ramím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["ramót"]
+        }
+      }
+    },
+    "word-774": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["bekól ram"]
+        }
+      }
+    },
+    "word-775": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["bekóshi"]
         }
       }
     }

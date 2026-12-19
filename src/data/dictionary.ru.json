@@ -2308,6 +2308,63 @@
     },
     "word-756": {
       "meaning": "банковский чек"
+    },
+    "word-757": {
+      "meaning": "сосед, соседка"
+    },
+    "word-758": {
+      "meaning": "посещать, навещать (לבקר במוזיאון — посетить музей), критиковать (לבקר החלטה — критиковать решение), проверять, инспектировать"
+    },
+    "word-759": {
+      "meaning": "Греция (ж. р.)"
+    },
+    "word-760": {
+      "meaning": "водить машину, управлять (לנהוג ברכב), вести себя, поступать (לנהוג בזהירות — действовать осторожно), обращаться с кем-либо, иметь обыкновение (נוהג לקרוא — обычно читает)"
+    },
+    "word-761": {
+      "meaning": "обычай, привычка, принятая практика"
+    },
+    "word-762": {
+      "meaning": "звезда"
+    },
+    "word-763": {
+      "meaning": "сильный, крепкий, мощный"
+    },
+    "word-764": {
+      "meaning": "предлог (часть речи)"
+    },
+    "word-765": {
+      "meaning": "брать, взять"
+    },
+    "word-766": {
+      "meaning": "что-то, что-нибудь"
+    },
+    "word-767": {
+      "meaning": "готовить еду, варить"
+    },
+    "word-768": {
+      "meaning": "встречать, встретить кого-либо"
+    },
+    "word-769": {
+      "meaning": "все, все они. Для смешанной группы употребляется כולם."
+    },
+    "word-770": {
+      "meaning": "именно, как раз, вообще-то, вопреки ожиданиям. В выражении לעשות דווקא — делать назло."
+    },
+    "word-771": {
+      "meaning": "когда (союз, более формальный вариант כש־)"
+    },
+    "word-772": {
+      "meaning": "личный, индивидуальный"
+    },
+    "word-773": {
+      "meaning": "громкий (о голосе), высокий, возвышенный"
+    },
+    "word-774": {
+      "meaning": "громко, вслух. לקרוא בקול רם — читать вслух."
+    },
+    "word-775": {
+      "meaning": "с трудом, едва, еле, почти не"
     }
   },
   "lexemes": {
@@ -11425,6 +11482,247 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["че́ким"]
+        }
+      }
+    },
+    "word-757": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["шахе́н"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["шхена́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["шхени́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["шхено́т"]
+        }
+      }
+    },
+    "word-758": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леваке́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["меваке́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["меваке́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мевакри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мевакро́т"]
+        }
+      }
+    },
+    "word-759": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ява́н"]
+        }
+      }
+    },
+    "word-760": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["линhо́г"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["ноhе́г"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["ноhе́гет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ноhаги́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ноhаго́т"]
+        }
+      }
+    },
+    "word-761": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["но́hаг"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["неhаги́м"]
+        }
+      }
+    },
+    "word-762": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["коха́в"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["кохави́м"]
+        }
+      }
+    },
+    "word-763": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["хаза́к"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["хазака́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["хазаки́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["хазако́т"]
+        }
+      }
+    },
+    "word-764": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["мила́т я́хас"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["мило́т я́хас"]
+        }
+      }
+    },
+    "word-765": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лака́хат"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["локе́ах"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["лока́хат"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["локхи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["локхо́т"]
+        }
+      }
+    },
+    "word-766": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ма́шеhу"]
+        }
+      }
+    },
+    "word-767": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леваше́ль"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["меваше́ль"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["меваше́лет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мевашли́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мевашло́т"]
+        }
+      }
+    },
+    "word-768": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лифго́ш"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["поге́ш"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["поге́шет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["погши́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["погшо́т"]
+        }
+      }
+    },
+    "word-769": {
+      "forms": {
+        "agreement-masculine-plural": {
+          "pronunciations": ["кула́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["кула́н"]
+        }
+      }
+    },
+    "word-770": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["да́вка"]
+        }
+      }
+    },
+    "word-771": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["кааше́р"]
+        }
+      }
+    },
+    "word-772": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["иши́"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["иши́т"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["ишийи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["ишийо́т"]
+        }
+      }
+    },
+    "word-773": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["рам"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["рама́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["рами́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["рамо́т"]
+        }
+      }
+    },
+    "word-774": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["беко́ль рам"]
+        }
+      }
+    },
+    "word-775": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["беко́ши"]
         }
       }
     }
