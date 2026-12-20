@@ -1497,7 +1497,7 @@
       "meaning": "to pay"
     },
     "word-485": {
-      "meaning": "to cost. כמה זה עולה? means “how much does it cost?”"
+      "meaning": "to go up, to rise; to cost. כמה זה עולה? means “how much does it cost?”"
     },
     "word-486": {
       "meaning": "hallway"
@@ -2365,6 +2365,60 @@
     },
     "word-775": {
       "meaning": "with difficulty, barely, hardly"
+    },
+    "word-776": {
+      "meaning": "exercise"
+    },
+    "word-777": {
+      "meaning": "fast, fasting"
+    },
+    "word-778": {
+      "meaning": "differently, otherwise"
+    },
+    "word-779": {
+      "meaning": "floor, story"
+    },
+    "word-780": {
+      "meaning": "to turn on, to light"
+    },
+    "word-781": {
+      "meaning": "to turn off, to extinguish"
+    },
+    "word-782": {
+      "meaning": "line of text, row"
+    },
+    "word-783": {
+      "meaning": "last"
+    },
+    "word-784": {
+      "meaning": "carrot"
+    },
+    "word-785": {
+      "meaning": "pepper"
+    },
+    "word-786": {
+      "meaning": "sandwich"
+    },
+    "word-787": {
+      "meaning": "cheese"
+    },
+    "word-788": {
+      "meaning": "soft"
+    },
+    "word-789": {
+      "meaning": "egg"
+    },
+    "word-790": {
+      "meaning": "omelet"
+    },
+    "word-791": {
+      "meaning": "yellow"
+    },
+    "word-792": {
+      "meaning": "diet"
+    },
+    "word-793": {
+      "meaning": "therefore, so"
     }
   },
   "lexemes": {
@@ -11723,6 +11777,216 @@
       "forms": {
         "fixed": {
           "pronunciations": ["beh-KOH-shee"]
+        }
+      }
+    },
+    "word-776": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["tahr-GEEL"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["tahr-gee-LEEM"]
+        }
+      }
+    },
+    "word-777": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["tsohm"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["tsoh-MOHT"]
+        }
+      }
+    },
+    "word-778": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ah-KHEH-reht"]
+        }
+      }
+    },
+    "word-779": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["koh-MAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["koh-MOHT"]
+        }
+      }
+    },
+    "word-780": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-hahd-LEEK"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mahd-LEEK"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mahd-lee-KAH"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mahd-lee-KEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mahd-lee-KOHT"]
+        }
+      }
+    },
+    "word-781": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-khah-BOHT"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meh-khah-BEH"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meh-khah-BAH"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meh-khah-BEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meh-khah-BOHT"]
+        }
+      }
+    },
+    "word-782": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["shoo-RAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["shoo-ROHT"]
+        }
+      }
+    },
+    "word-783": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["ah-khah-ROHN"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["ah-khah-roh-NAH", "ahkh-roh-NAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["ah-khah-roh-NEEM", "ahkh-roh-NEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["ah-khah-roh-NOHT", "ahkh-roh-NOHT"]
+        }
+      }
+    },
+    "word-784": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["GEH-zehr"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["gzah-REEM"]
+        }
+      }
+    },
+    "word-785": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["peel-PEHL"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["peel-peh-LEEM"]
+        }
+      }
+    },
+    "word-786": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kah-REEKH"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kree-KHEEM"]
+        }
+      }
+    },
+    "word-787": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["gvee-NAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["gvee-NOHT"]
+        }
+      }
+    },
+    "word-788": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["rahkh"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["rah-KAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["rah-KEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["rah-KOHT"]
+        }
+      }
+    },
+    "word-789": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["bay-TSAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["bay-TSEEM"]
+        }
+      }
+    },
+    "word-790": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["khah-vee-TAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["khah-vee-TOHT"]
+        }
+      }
+    },
+    "word-791": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["tsah-HOHV"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["tseh-hoo-BAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["tseh-hoo-BEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["tseh-hoo-BOHT"]
+        }
+      }
+    },
+    "word-792": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["dee-EH-tah"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["dee-EH-toht"]
+        }
+      }
+    },
+    "word-793": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["lah-KHEHN"]
         }
       }
     }

@@ -1497,7 +1497,7 @@
       "meaning": "платить, оплачивать. לשלם על — платить за что-либо."
     },
     "word-485": {
-      "meaning": "стоить (о цене). כמה זה עולה? — сколько это стоит?"
+      "meaning": "подниматься; стоить (о цене). כמה זה עולה? — сколько это стоит?"
     },
     "word-486": {
       "meaning": "коридор"
@@ -2365,6 +2365,60 @@
     },
     "word-775": {
       "meaning": "с трудом, едва, еле, почти не"
+    },
+    "word-776": {
+      "meaning": "упражнение"
+    },
+    "word-777": {
+      "meaning": "пост, голодание"
+    },
+    "word-778": {
+      "meaning": "иначе, по-другому"
+    },
+    "word-779": {
+      "meaning": "этаж"
+    },
+    "word-780": {
+      "meaning": "включать, зажигать"
+    },
+    "word-781": {
+      "meaning": "выключать, тушить"
+    },
+    "word-782": {
+      "meaning": "строка, ряд"
+    },
+    "word-783": {
+      "meaning": "последний"
+    },
+    "word-784": {
+      "meaning": "морковь"
+    },
+    "word-785": {
+      "meaning": "перец"
+    },
+    "word-786": {
+      "meaning": "бутерброд, сэндвич"
+    },
+    "word-787": {
+      "meaning": "сыр"
+    },
+    "word-788": {
+      "meaning": "мягкий"
+    },
+    "word-789": {
+      "meaning": "яйцо"
+    },
+    "word-790": {
+      "meaning": "омлет"
+    },
+    "word-791": {
+      "meaning": "жёлтый"
+    },
+    "word-792": {
+      "meaning": "диета"
+    },
+    "word-793": {
+      "meaning": "поэтому, потому"
     }
   },
   "lexemes": {
@@ -11723,6 +11777,216 @@
       "forms": {
         "fixed": {
           "pronunciations": ["беко́ши"]
+        }
+      }
+    },
+    "word-776": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["тарги́л"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["таргили́м"]
+        }
+      }
+    },
+    "word-777": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["цом"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["цомо́т"]
+        }
+      }
+    },
+    "word-778": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ахе́рет"]
+        }
+      }
+    },
+    "word-779": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["кома́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["комо́т"]
+        }
+      }
+    },
+    "word-780": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhадли́к"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мадли́к"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мадлика́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мадлики́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мадлико́т"]
+        }
+      }
+    },
+    "word-781": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лехабо́т"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мехабе́"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мехаба́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мехаби́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мехабо́т"]
+        }
+      }
+    },
+    "word-782": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["шура́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["шуро́т"]
+        }
+      }
+    },
+    "word-783": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["ахаро́н"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["ахарона́", "ахрона́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["ахарони́м", "ахрони́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["ахароно́т", "ахроно́т"]
+        }
+      }
+    },
+    "word-784": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ге́зер"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["гзари́м"]
+        }
+      }
+    },
+    "word-785": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["пилпе́л"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["пилпели́м"]
+        }
+      }
+    },
+    "word-786": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["кари́х"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["крихи́м"]
+        }
+      }
+    },
+    "word-787": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["гвина́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["гвино́т"]
+        }
+      }
+    },
+    "word-788": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["рах"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["рака́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["раки́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["рако́т"]
+        }
+      }
+    },
+    "word-789": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["бейца́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["бейци́м"]
+        }
+      }
+    },
+    "word-790": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хавита́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хавито́т"]
+        }
+      }
+    },
+    "word-791": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["цаhо́в"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["цеhуба́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["цеhуби́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["цеhубо́т"]
+        }
+      }
+    },
+    "word-792": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["дие́та"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["дие́тот"]
+        }
+      }
+    },
+    "word-793": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["лахе́н"]
         }
       }
     }

@@ -1497,7 +1497,7 @@
       "meaning": "pagar. לשלם על — pagar por algo."
     },
     "word-485": {
-      "meaning": "costar (precio). כמה זה עולה? — ¿cuánto cuesta?"
+      "meaning": "subir; costar (precio). כמה זה עולה? — ¿cuánto cuesta?"
     },
     "word-486": {
       "meaning": "pasillo"
@@ -2365,6 +2365,60 @@
     },
     "word-775": {
       "meaning": "con dificultad, apenas, casi no"
+    },
+    "word-776": {
+      "meaning": "ejercicio"
+    },
+    "word-777": {
+      "meaning": "ayuno"
+    },
+    "word-778": {
+      "meaning": "de otra manera, de otro modo"
+    },
+    "word-779": {
+      "meaning": "piso, planta"
+    },
+    "word-780": {
+      "meaning": "encender"
+    },
+    "word-781": {
+      "meaning": "apagar"
+    },
+    "word-782": {
+      "meaning": "línea de texto, fila"
+    },
+    "word-783": {
+      "meaning": "último"
+    },
+    "word-784": {
+      "meaning": "zanahoria"
+    },
+    "word-785": {
+      "meaning": "pimiento, pimienta"
+    },
+    "word-786": {
+      "meaning": "sándwich"
+    },
+    "word-787": {
+      "meaning": "queso"
+    },
+    "word-788": {
+      "meaning": "blando, suave"
+    },
+    "word-789": {
+      "meaning": "huevo"
+    },
+    "word-790": {
+      "meaning": "tortilla de huevo"
+    },
+    "word-791": {
+      "meaning": "amarillo"
+    },
+    "word-792": {
+      "meaning": "dieta"
+    },
+    "word-793": {
+      "meaning": "por eso, por lo tanto"
     }
   },
   "lexemes": {
@@ -11723,6 +11777,216 @@
       "forms": {
         "fixed": {
           "pronunciations": ["bekóshi"]
+        }
+      }
+    },
+    "word-776": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["targíl"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["targilím"]
+        }
+      }
+    },
+    "word-777": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["zom"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["zomót"]
+        }
+      }
+    },
+    "word-778": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["achéret"]
+        }
+      }
+    },
+    "word-779": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["komá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["komót"]
+        }
+      }
+    },
+    "word-780": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehadlík"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["madlík"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["madliká"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["madlikím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["madlikót"]
+        }
+      }
+    },
+    "word-781": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lechabót"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mechabé"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mechabá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mechabím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mechabót"]
+        }
+      }
+    },
+    "word-782": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["shurá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["shurót"]
+        }
+      }
+    },
+    "word-783": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["acharón"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["acharoná", "achroná"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["acharoním", "achroním"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["acharonót", "achronót"]
+        }
+      }
+    },
+    "word-784": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["géser"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["gsarím"]
+        }
+      }
+    },
+    "word-785": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["pilpél"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["pilpelím"]
+        }
+      }
+    },
+    "word-786": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["karích"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["krichím"]
+        }
+      }
+    },
+    "word-787": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["gviná"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["gvinót"]
+        }
+      }
+    },
+    "word-788": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["rach"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["raká"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["rakím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["rakót"]
+        }
+      }
+    },
+    "word-789": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["beyzá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["beyzím"]
+        }
+      }
+    },
+    "word-790": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chavitá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chavitót"]
+        }
+      }
+    },
+    "word-791": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["zahóv"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["zehubá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["zehubím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["zehubót"]
+        }
+      }
+    },
+    "word-792": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["diéta"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["diétot"]
+        }
+      }
+    },
+    "word-793": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["lachén"]
         }
       }
     }
