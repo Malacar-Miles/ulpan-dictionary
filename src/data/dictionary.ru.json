@@ -2449,6 +2449,42 @@
     },
     "word-803": {
       "meaning": "10-й — десятый"
+    },
+    "word-804": {
+      "meaning": "свет"
+    },
+    "word-805": {
+      "meaning": "свеча"
+    },
+    "word-806": {
+      "meaning": "костёр"
+    },
+    "word-807": {
+      "meaning": "духовка, печь; обогреватель"
+    },
+    "word-808": {
+      "meaning": "газ"
+    },
+    "word-809": {
+      "meaning": "чайник"
+    },
+    "word-810": {
+      "meaning": "бойлер, водонагреватель, бак"
+    },
+    "word-811": {
+      "meaning": "огонь"
+    },
+    "word-812": {
+      "meaning": "петь; שרה: нормативное ударение шара́, в разговорной речи обычно ша́ра"
+    },
+    "word-813": {
+      "meaning": "покупка"
+    },
+    "word-814": {
+      "meaning": "обнимать, обнять"
+    },
+    "word-815": {
+      "meaning": "отрывок текста, фрагмент"
     }
   },
   "lexemes": {
@@ -12137,6 +12173,150 @@
         "agreement-feminine-singular": {
           "pronunciations": ["асири́т"],
           "gloss": "десятая"
+        }
+      }
+    },
+    "word-804": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ор"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["оро́т"]
+        }
+      }
+    },
+    "word-805": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["нэр"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["неро́т"],
+          "gloss": "свечи"
+        }
+      }
+    },
+    "word-806": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["медура́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["медуро́т"]
+        }
+      }
+    },
+    "word-807": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["тану́р"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["танури́м"]
+        }
+      }
+    },
+    "word-808": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["газ"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["гази́м"]
+        }
+      }
+    },
+    "word-809": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["кумку́м"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["кумкуми́м"]
+        }
+      }
+    },
+    "word-810": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["дуд"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["двади́м"]
+        }
+      }
+    },
+    "word-811": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["эш"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["иши́м"]
+        },
+        "noun-feminine-singular-definite": {
+          "pronunciations": ["hаэ́ш"],
+          "gloss": "огонь с определённым артиклем"
+        }
+      }
+    },
+    "word-812": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лаши́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["шар"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["шара́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["шари́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["шаро́т"]
+        }
+      }
+    },
+    "word-813": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["кния́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["книйо́т"],
+          "gloss": "покупки"
+        }
+      }
+    },
+    "word-814": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лехабе́к"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мехабе́к"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мехабе́кет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мехабки́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мехабко́т"]
+        }
+      }
+    },
+    "word-815": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ке́та"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ктаи́м"]
         }
       }
     }

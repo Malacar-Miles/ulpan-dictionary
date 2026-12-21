@@ -2449,6 +2449,42 @@
     },
     "word-803": {
       "meaning": "10.º — décimo"
+    },
+    "word-804": {
+      "meaning": "luz"
+    },
+    "word-805": {
+      "meaning": "vela"
+    },
+    "word-806": {
+      "meaning": "hoguera, fogata"
+    },
+    "word-807": {
+      "meaning": "horno, estufa, calefactor"
+    },
+    "word-808": {
+      "meaning": "gas"
+    },
+    "word-809": {
+      "meaning": "hervidor de agua"
+    },
+    "word-810": {
+      "meaning": "calentador de agua, depósito"
+    },
+    "word-811": {
+      "meaning": "fuego"
+    },
+    "word-812": {
+      "meaning": "cantar. Para שרה, la pronunciación normativa es shará y la coloquial suele ser shára."
+    },
+    "word-813": {
+      "meaning": "compra"
+    },
+    "word-814": {
+      "meaning": "abrazar"
+    },
+    "word-815": {
+      "meaning": "fragmento de un texto, pasaje"
     }
   },
   "lexemes": {
@@ -12137,6 +12173,150 @@
         "agreement-feminine-singular": {
           "pronunciations": ["asirít"],
           "gloss": "décima"
+        }
+      }
+    },
+    "word-804": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["or"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["orót"]
+        }
+      }
+    },
+    "word-805": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ner"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["nerót"],
+          "gloss": "velas"
+        }
+      }
+    },
+    "word-806": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["medurá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["medurót"]
+        }
+      }
+    },
+    "word-807": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["tanúr"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["tanurím"]
+        }
+      }
+    },
+    "word-808": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["gas"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["gasím"]
+        }
+      }
+    },
+    "word-809": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kumkúm"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kumkumím"]
+        }
+      }
+    },
+    "word-810": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["dud"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["dvadím"]
+        }
+      }
+    },
+    "word-811": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["esh"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["ishím"]
+        },
+        "noun-feminine-singular-definite": {
+          "pronunciations": ["haésh"],
+          "gloss": "el fuego"
+        }
+      }
+    },
+    "word-812": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lashír"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["shar"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["shará"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sharím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sharót"]
+        }
+      }
+    },
+    "word-813": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["kniyá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["kniyót"],
+          "gloss": "compras"
+        }
+      }
+    },
+    "word-814": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lechabék"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mechabék"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mechabéket"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mechabkím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mechabkót"]
+        }
+      }
+    },
+    "word-815": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kéta"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ktaím"]
         }
       }
     }

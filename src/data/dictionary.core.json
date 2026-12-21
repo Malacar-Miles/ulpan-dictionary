@@ -3276,6 +3276,86 @@
               "defaultFormId": "noun-feminine-singular"
             }
           ]
+        },
+        {
+          "id": "word-804",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-804",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-805",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-805",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-806",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-806",
+              "defaultFormId": "noun-feminine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-807",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-807",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-808",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-808",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-809",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-809",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-810",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-810",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-811",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-811",
+              "defaultFormId": "noun-feminine-singular"
+            }
+          ]
         }
       ],
       "id": "places"
@@ -4751,6 +4831,26 @@
               "defaultFormId": "noun-feminine-singular"
             }
           ]
+        },
+        {
+          "id": "word-813",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-813",
+              "defaultFormId": "noun-feminine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-815",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-815",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "study"
@@ -5923,6 +6023,26 @@
           "items": [
             {
               "lexemeId": "word-781",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-812",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-812",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-814",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-814",
               "defaultFormId": "infinitive"
             }
           ]
@@ -42692,6 +42812,522 @@
             {
               "hebrew": "עשירית",
               "hebrewWithNiqqud": "עֲשִׂירִית"
+            }
+          ]
+        }
+      ]
+    },
+    "word-804": {
+      "lemma": "אור",
+      "partOfSpeech": "noun",
+      "root": "א־ו־ר",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "אור",
+              "hebrewWithNiqqud": "אוֹר"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "אורות",
+              "hebrewWithNiqqud": "אוֹרוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-805": {
+      "lemma": "נר",
+      "partOfSpeech": "noun",
+      "root": "נ־ו־ר",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "נר",
+              "hebrewWithNiqqud": "נֵר"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "נרות",
+              "hebrewWithNiqqud": "נֵרוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-806": {
+      "lemma": "מדורה",
+      "partOfSpeech": "noun",
+      "root": "ד־ו־ר",
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מדורה",
+              "hebrewWithNiqqud": "מְדוּרָה"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מדורות",
+              "hebrewWithNiqqud": "מְדוּרוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-807": {
+      "lemma": "תנור",
+      "partOfSpeech": "noun",
+      "root": "נ־ו־ר",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "תנור",
+              "hebrewWithNiqqud": "תַּנּוּר"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "תנורים",
+              "hebrewWithNiqqud": "תַּנּוּרִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-808": {
+      "lemma": "גז",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "גז",
+              "hebrewWithNiqqud": "גָּז"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "גזים",
+              "hebrewWithNiqqud": "גָּזִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-809": {
+      "lemma": "קומקום",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "קומקום",
+              "hebrewWithNiqqud": "קוּמְקוּם"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "קומקומים",
+              "hebrewWithNiqqud": "קוּמְקוּמִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-810": {
+      "lemma": "דוד",
+      "partOfSpeech": "noun",
+      "root": "ד־ו־ד",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "דוד",
+              "hebrewWithNiqqud": "דּוּד"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "דוודים",
+              "hebrewWithNiqqud": "דְּוָדִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-811": {
+      "lemma": "אש",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "אש",
+              "hebrewWithNiqqud": "אֵשׁ"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "אישים",
+              "hebrewWithNiqqud": "אִשִּׁים"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-singular-definite",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "האש",
+              "hebrewWithNiqqud": "הָאֵשׁ"
+            }
+          ]
+        }
+      ]
+    },
+    "word-812": {
+      "lemma": "לשיר",
+      "partOfSpeech": "verb",
+      "root": "שׁ־י־ר",
+      "binyan": "פעל",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "לשיר",
+              "hebrewWithNiqqud": "לָשִׁיר"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שר",
+              "hebrewWithNiqqud": "שָׁר"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שרה",
+              "hebrewWithNiqqud": "שָׁרָה"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שרים",
+              "hebrewWithNiqqud": "שָׁרִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שרות",
+              "hebrewWithNiqqud": "שָׁרוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-813": {
+      "lemma": "קנייה",
+      "partOfSpeech": "noun",
+      "root": "ק־נ־ה",
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "קנייה",
+              "hebrewWithNiqqud": "קְנִיָּה"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "קניות",
+              "hebrewWithNiqqud": "קְנִיּוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-814": {
+      "lemma": "לחבק",
+      "partOfSpeech": "verb",
+      "root": "ח־ב־ק",
+      "binyan": "פיעל",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "לחבק",
+              "hebrewWithNiqqud": "לְחַבֵּק"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מחבק",
+              "hebrewWithNiqqud": "מְחַבֵּק"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מחבקת",
+              "hebrewWithNiqqud": "מְחַבֶּקֶת"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מחבקים",
+              "hebrewWithNiqqud": "מְחַבְּקִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מחבקות",
+              "hebrewWithNiqqud": "מְחַבְּקוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-815": {
+      "lemma": "קטע",
+      "partOfSpeech": "noun",
+      "root": "ק־ט־ע",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "קטע",
+              "hebrewWithNiqqud": "קֶטַע"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "קטעים",
+              "hebrewWithNiqqud": "קְטָעִים"
             }
           ]
         }

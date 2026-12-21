@@ -2449,6 +2449,42 @@
     },
     "word-803": {
       "meaning": "10th — tenth"
+    },
+    "word-804": {
+      "meaning": "light"
+    },
+    "word-805": {
+      "meaning": "candle"
+    },
+    "word-806": {
+      "meaning": "bonfire, campfire"
+    },
+    "word-807": {
+      "meaning": "oven, stove, space heater"
+    },
+    "word-808": {
+      "meaning": "gas"
+    },
+    "word-809": {
+      "meaning": "kettle"
+    },
+    "word-810": {
+      "meaning": "water heater, tank"
+    },
+    "word-811": {
+      "meaning": "fire"
+    },
+    "word-812": {
+      "meaning": "to sing. The standard pronunciation of שרה is shah-RAH. In everyday speech it’s usually SHAH-rah."
+    },
+    "word-813": {
+      "meaning": "purchase"
+    },
+    "word-814": {
+      "meaning": "to hug"
+    },
+    "word-815": {
+      "meaning": "excerpt, passage"
     }
   },
   "lexemes": {
@@ -12137,6 +12173,150 @@
         "agreement-feminine-singular": {
           "pronunciations": ["ah-see-REET"],
           "gloss": "tenth"
+        }
+      }
+    },
+    "word-804": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ohr"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["oh-ROHT"]
+        }
+      }
+    },
+    "word-805": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["nehr"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["neh-ROHT"],
+          "gloss": "candles"
+        }
+      }
+    },
+    "word-806": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["meh-doo-RAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["meh-doo-ROHT"]
+        }
+      }
+    },
+    "word-807": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["tah-NOOR"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["tah-noo-REEM"]
+        }
+      }
+    },
+    "word-808": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["gahz"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["gah-ZEEM"]
+        }
+      }
+    },
+    "word-809": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["koom-KOOM"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["koom-koo-MEEM"]
+        }
+      }
+    },
+    "word-810": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["dood"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["dvah-DEEM"]
+        }
+      }
+    },
+    "word-811": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["ehsh"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["ee-SHEEM"]
+        },
+        "noun-feminine-singular-definite": {
+          "pronunciations": ["hah-EHSH"],
+          "gloss": "the fire"
+        }
+      }
+    },
+    "word-812": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lah-SHEER"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["shahr"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["shah-RAH"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["shah-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["shah-ROHT"]
+        }
+      }
+    },
+    "word-813": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["knee-YAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["knee-YOHT"],
+          "gloss": "shopping, purchases"
+        }
+      }
+    },
+    "word-814": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-khah-BEHK"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meh-khah-BEHK"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meh-khah-BEH-keht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meh-khahb-KEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meh-khahb-KOHT"]
+        }
+      }
+    },
+    "word-815": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["KEH-tah"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ktah-EEM"]
         }
       }
     }
