@@ -43094,20 +43094,6 @@
               "hebrewWithNiqqud": "אִשִּׁים"
             }
           ]
-        },
-        {
-          "id": "noun-feminine-singular-definite",
-          "grammar": {
-            "kind": "noun",
-            "gender": "feminine",
-            "number": "singular"
-          },
-          "variants": [
-            {
-              "hebrew": "האש",
-              "hebrewWithNiqqud": "הָאֵשׁ"
-            }
-          ]
         }
       ]
     },
