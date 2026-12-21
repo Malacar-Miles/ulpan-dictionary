@@ -7704,10 +7704,6 @@
             {
               "lexemeId": "word-262",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-794",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7718,10 +7714,6 @@
             {
               "lexemeId": "word-263",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-795",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7732,10 +7724,6 @@
             {
               "lexemeId": "word-264",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-796",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7746,10 +7734,6 @@
             {
               "lexemeId": "word-265",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-797",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7760,10 +7744,6 @@
             {
               "lexemeId": "word-266",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-798",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7774,10 +7754,6 @@
             {
               "lexemeId": "word-267",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-799",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7788,10 +7764,6 @@
             {
               "lexemeId": "word-268",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-800",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7802,10 +7774,6 @@
             {
               "lexemeId": "word-269",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-801",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7816,10 +7784,6 @@
             {
               "lexemeId": "word-270",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-802",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -7830,10 +7794,6 @@
             {
               "lexemeId": "word-271",
               "defaultFormId": "absolute-masculine"
-            },
-            {
-              "lexemeId": "word-803",
-              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         },
@@ -8014,6 +7974,106 @@
             {
               "lexemeId": "word-280",
               "defaultFormId": "absolute-feminine"
+            }
+          ]
+        },
+        {
+          "id": "word-794",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-794",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-795",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-795",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-796",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-796",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-797",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-797",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-798",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-798",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-799",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-799",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-800",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-800",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-801",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-801",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-802",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-802",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-803",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-803",
+              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         }
