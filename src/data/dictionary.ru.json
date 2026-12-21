@@ -2419,36 +2419,6 @@
     },
     "word-793": {
       "meaning": "поэтому, потому"
-    },
-    "word-794": {
-      "meaning": "1-й — первый"
-    },
-    "word-795": {
-      "meaning": "2-й — второй"
-    },
-    "word-796": {
-      "meaning": "3-й — третий"
-    },
-    "word-797": {
-      "meaning": "4-й — четвёртый"
-    },
-    "word-798": {
-      "meaning": "5-й — пятый"
-    },
-    "word-799": {
-      "meaning": "6-й — шестой"
-    },
-    "word-800": {
-      "meaning": "7-й — седьмой"
-    },
-    "word-801": {
-      "meaning": "8-й — восьмой"
-    },
-    "word-802": {
-      "meaning": "9-й — девятый"
-    },
-    "word-803": {
-      "meaning": "10-й — десятый"
     }
   },
   "lexemes": {
@@ -12024,11 +11994,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["ришо́н"],
-          "gloss": "первый"
+          "gloss": "1-й — первый"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["ришона́"],
-          "gloss": "первая"
+          "gloss": "1-я — первая"
         }
       }
     },
@@ -12036,11 +12006,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["шени́"],
-          "gloss": "второй"
+          "gloss": "2-й — второй"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["шния́"],
-          "gloss": "вторая"
+          "gloss": "2-я — вторая"
         }
       }
     },
@@ -12048,11 +12018,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["шлиши́"],
-          "gloss": "третий"
+          "gloss": "3-й — третий"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["шлиши́т"],
-          "gloss": "третья"
+          "gloss": "3-я — третья"
         }
       }
     },
@@ -12060,11 +12030,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["ревии́"],
-          "gloss": "четвёртый"
+          "gloss": "4-й — четвёртый"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["ревии́т"],
-          "gloss": "четвёртая"
+          "gloss": "4-я — четвёртая"
         }
       }
     },
@@ -12072,11 +12042,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["хамиши́"],
-          "gloss": "пятый"
+          "gloss": "5-й — пятый"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["хамиши́т"],
-          "gloss": "пятая"
+          "gloss": "5-я — пятая"
         }
       }
     },
@@ -12084,11 +12054,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["шиши́"],
-          "gloss": "шестой"
+          "gloss": "6-й — шестой"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["шиши́т"],
-          "gloss": "шестая"
+          "gloss": "6-я — шестая"
         }
       }
     },
@@ -12096,11 +12066,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["швии́"],
-          "gloss": "седьмой"
+          "gloss": "7-й — седьмой"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["швии́т"],
-          "gloss": "седьмая"
+          "gloss": "7-я — седьмая"
         }
       }
     },
@@ -12108,11 +12078,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["шмини́"],
-          "gloss": "восьмой"
+          "gloss": "8-й — восьмой"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["шмини́т"],
-          "gloss": "восьмая"
+          "gloss": "8-я — восьмая"
         }
       }
     },
@@ -12120,11 +12090,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["тшии́"],
-          "gloss": "девятый"
+          "gloss": "9-й — девятый"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["тшии́т"],
-          "gloss": "девятая"
+          "gloss": "9-я — девятая"
         }
       }
     },
@@ -12132,11 +12102,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["асири́"],
-          "gloss": "десятый"
+          "gloss": "10-й — десятый"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["асири́т"],
-          "gloss": "десятая"
+          "gloss": "10-я — десятая"
         }
       }
     }

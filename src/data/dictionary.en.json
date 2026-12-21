@@ -2419,36 +2419,6 @@
     },
     "word-793": {
       "meaning": "therefore, so"
-    },
-    "word-794": {
-      "meaning": "1st — first"
-    },
-    "word-795": {
-      "meaning": "2nd — second"
-    },
-    "word-796": {
-      "meaning": "3rd — third"
-    },
-    "word-797": {
-      "meaning": "4th — fourth"
-    },
-    "word-798": {
-      "meaning": "5th — fifth"
-    },
-    "word-799": {
-      "meaning": "6th — sixth"
-    },
-    "word-800": {
-      "meaning": "7th — seventh"
-    },
-    "word-801": {
-      "meaning": "8th — eighth"
-    },
-    "word-802": {
-      "meaning": "9th — ninth"
-    },
-    "word-803": {
-      "meaning": "10th — tenth"
     }
   },
   "lexemes": {
@@ -12024,11 +11994,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["ree-SHOHN"],
-          "gloss": "first"
+          "gloss": "1st — first"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["ree-shoh-NAH"],
-          "gloss": "first"
+          "gloss": "1st — first"
         }
       }
     },
@@ -12036,11 +12006,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["sheh-NEE"],
-          "gloss": "second"
+          "gloss": "2nd — second"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shnee-YAH"],
-          "gloss": "second"
+          "gloss": "2nd — second"
         }
       }
     },
@@ -12048,11 +12018,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shlee-SHEE"],
-          "gloss": "third"
+          "gloss": "3rd — third"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shlee-SHEET"],
-          "gloss": "third"
+          "gloss": "3rd — third"
         }
       }
     },
@@ -12060,11 +12030,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["reh-vee-EE"],
-          "gloss": "fourth"
+          "gloss": "4th — fourth"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["reh-vee-EET"],
-          "gloss": "fourth"
+          "gloss": "4th — fourth"
         }
       }
     },
@@ -12072,11 +12042,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["khah-mee-SHEE"],
-          "gloss": "fifth"
+          "gloss": "5th — fifth"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["khah-mee-SHEET"],
-          "gloss": "fifth"
+          "gloss": "5th — fifth"
         }
       }
     },
@@ -12084,11 +12054,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shee-SHEE"],
-          "gloss": "sixth"
+          "gloss": "6th — sixth"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shee-SHEET"],
-          "gloss": "sixth"
+          "gloss": "6th — sixth"
         }
       }
     },
@@ -12096,11 +12066,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shvee-EE"],
-          "gloss": "seventh"
+          "gloss": "7th — seventh"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shvee-EET"],
-          "gloss": "seventh"
+          "gloss": "7th — seventh"
         }
       }
     },
@@ -12108,11 +12078,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shmee-NEE"],
-          "gloss": "eighth"
+          "gloss": "8th — eighth"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shmee-NEET"],
-          "gloss": "eighth"
+          "gloss": "8th — eighth"
         }
       }
     },
@@ -12120,11 +12090,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["tshee-EE"],
-          "gloss": "ninth"
+          "gloss": "9th — ninth"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["tshee-EET"],
-          "gloss": "ninth"
+          "gloss": "9th — ninth"
         }
       }
     },
@@ -12132,11 +12102,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["ah-see-REE"],
-          "gloss": "tenth"
+          "gloss": "10th — tenth"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["ah-see-REET"],
-          "gloss": "tenth"
+          "gloss": "10th — tenth"
         }
       }
     }

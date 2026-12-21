@@ -2419,36 +2419,6 @@
     },
     "word-793": {
       "meaning": "por eso, por lo tanto"
-    },
-    "word-794": {
-      "meaning": "1.º — primero"
-    },
-    "word-795": {
-      "meaning": "2.º — segundo"
-    },
-    "word-796": {
-      "meaning": "3.º — tercero"
-    },
-    "word-797": {
-      "meaning": "4.º — cuarto"
-    },
-    "word-798": {
-      "meaning": "5.º — quinto"
-    },
-    "word-799": {
-      "meaning": "6.º — sexto"
-    },
-    "word-800": {
-      "meaning": "7.º — séptimo"
-    },
-    "word-801": {
-      "meaning": "8.º — octavo"
-    },
-    "word-802": {
-      "meaning": "9.º — noveno"
-    },
-    "word-803": {
-      "meaning": "10.º — décimo"
     }
   },
   "lexemes": {
@@ -12024,11 +11994,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["rishón"],
-          "gloss": "primero"
+          "gloss": "1.º — primero"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["rishoná"],
-          "gloss": "primera"
+          "gloss": "1.ª — primera"
         }
       }
     },
@@ -12036,11 +12006,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shení"],
-          "gloss": "segundo"
+          "gloss": "2.º — segundo"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shniyá"],
-          "gloss": "segunda"
+          "gloss": "2.ª — segunda"
         }
       }
     },
@@ -12048,11 +12018,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shlishí"],
-          "gloss": "tercero"
+          "gloss": "3.º — tercero"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shlishít"],
-          "gloss": "tercera"
+          "gloss": "3.ª — tercera"
         }
       }
     },
@@ -12060,11 +12030,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["revií"],
-          "gloss": "cuarto"
+          "gloss": "4.º — cuarto"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["reviít"],
-          "gloss": "cuarta"
+          "gloss": "4.ª — cuarta"
         }
       }
     },
@@ -12072,11 +12042,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["chamishí"],
-          "gloss": "quinto"
+          "gloss": "5.º — quinto"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["chamishít"],
-          "gloss": "quinta"
+          "gloss": "5.ª — quinta"
         }
       }
     },
@@ -12084,11 +12054,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shishí"],
-          "gloss": "sexto"
+          "gloss": "6.º — sexto"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shishít"],
-          "gloss": "sexta"
+          "gloss": "6.ª — sexta"
         }
       }
     },
@@ -12096,11 +12066,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shvií"],
-          "gloss": "séptimo"
+          "gloss": "7.º — séptimo"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shviít"],
-          "gloss": "séptima"
+          "gloss": "7.ª — séptima"
         }
       }
     },
@@ -12108,11 +12078,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["shminí"],
-          "gloss": "octavo"
+          "gloss": "8.º — octavo"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["shminít"],
-          "gloss": "octava"
+          "gloss": "8.ª — octava"
         }
       }
     },
@@ -12120,11 +12090,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["tshií"],
-          "gloss": "noveno"
+          "gloss": "9.º — noveno"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["tshiít"],
-          "gloss": "novena"
+          "gloss": "9.ª — novena"
         }
       }
     },
@@ -12132,11 +12102,11 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["asirí"],
-          "gloss": "décimo"
+          "gloss": "10.º — décimo"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["asirít"],
-          "gloss": "décima"
+          "gloss": "10.ª — décima"
         }
       }
     }
