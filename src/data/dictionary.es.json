@@ -37,7 +37,7 @@
     },
     "numbers": {
       "title": "Números",
-      "note": "Numerales cardinales. Para 1–19, las formas aparecen en orden masculino / femenino. El género depende del sustantivo en hebreo; para contar sin nombrar objetos suele usarse el femenino. El 0, las decenas de 20–90 y el 100 no tienen formas distintas por género. Para 2 y 100 también se incluyen las formas de estado constructo."
+      "note": "Numerales cardinales. Para 1–19, las formas aparecen en orden masculino / femenino. El género depende del sustantivo en hebreo; para contar sin nombrar objetos suele usarse el femenino. El 0, las decenas de 20–90 y el 100 no tienen formas distintas por género. Para 2 y 100 también se incluyen las formas de estado constructo. Los ordinales del 1 al 10 van después del sustantivo y concuerdan con él en género."
     }
   },
   "entries": {
@@ -2419,6 +2419,36 @@
     },
     "word-793": {
       "meaning": "por eso, por lo tanto"
+    },
+    "word-794": {
+      "meaning": "1.º — primero"
+    },
+    "word-795": {
+      "meaning": "2.º — segundo"
+    },
+    "word-796": {
+      "meaning": "3.º — tercero"
+    },
+    "word-797": {
+      "meaning": "4.º — cuarto"
+    },
+    "word-798": {
+      "meaning": "5.º — quinto"
+    },
+    "word-799": {
+      "meaning": "6.º — sexto"
+    },
+    "word-800": {
+      "meaning": "7.º — séptimo"
+    },
+    "word-801": {
+      "meaning": "8.º — octavo"
+    },
+    "word-802": {
+      "meaning": "9.º — noveno"
+    },
+    "word-803": {
+      "meaning": "10.º — décimo"
     }
   },
   "lexemes": {
@@ -11987,6 +12017,126 @@
       "forms": {
         "fixed": {
           "pronunciations": ["lachén"]
+        }
+      }
+    },
+    "word-794": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["rishón"],
+          "gloss": "primero"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["rishoná"],
+          "gloss": "primera"
+        }
+      }
+    },
+    "word-795": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["shení"],
+          "gloss": "segundo"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["shniyá"],
+          "gloss": "segunda"
+        }
+      }
+    },
+    "word-796": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["shlishí"],
+          "gloss": "tercero"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["shlishít"],
+          "gloss": "tercera"
+        }
+      }
+    },
+    "word-797": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["revií"],
+          "gloss": "cuarto"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["reviít"],
+          "gloss": "cuarta"
+        }
+      }
+    },
+    "word-798": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["chamishí"],
+          "gloss": "quinto"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["chamishít"],
+          "gloss": "quinta"
+        }
+      }
+    },
+    "word-799": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["shishí"],
+          "gloss": "sexto"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["shishít"],
+          "gloss": "sexta"
+        }
+      }
+    },
+    "word-800": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["shvií"],
+          "gloss": "séptimo"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["shviít"],
+          "gloss": "séptima"
+        }
+      }
+    },
+    "word-801": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["shminí"],
+          "gloss": "octavo"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["shminít"],
+          "gloss": "octava"
+        }
+      }
+    },
+    "word-802": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["tshií"],
+          "gloss": "noveno"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["tshiít"],
+          "gloss": "novena"
+        }
+      }
+    },
+    "word-803": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["asirí"],
+          "gloss": "décimo"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["asirít"],
+          "gloss": "décima"
         }
       }
     }

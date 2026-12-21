@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "sections": [
     {
       "entries": [
@@ -7974,6 +7974,106 @@
             {
               "lexemeId": "word-280",
               "defaultFormId": "absolute-feminine"
+            }
+          ]
+        },
+        {
+          "id": "word-794",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-794",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-795",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-795",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-796",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-796",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-797",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-797",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-798",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-798",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-799",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-799",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-800",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-800",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-801",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-801",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-802",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-802",
+              "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-803",
+          "addedAt": "2026-12-21",
+          "items": [
+            {
+              "lexemeId": "word-803",
+              "defaultFormId": "agreement-masculine-singular"
             }
           ]
         }
@@ -42242,6 +42342,356 @@
             {
               "hebrew": "לכן",
               "hebrewWithNiqqud": "לָכֵן"
+            }
+          ]
+        }
+      ]
+    },
+    "word-794": {
+      "lemma": "ראשון",
+      "partOfSpeech": "numeral",
+      "root": "ר־א־ש",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ראשון",
+              "hebrewWithNiqqud": "רִאשׁוֹן"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ראשונה",
+              "hebrewWithNiqqud": "רִאשׁוֹנָה"
+            }
+          ]
+        }
+      ]
+    },
+    "word-795": {
+      "lemma": "שני",
+      "partOfSpeech": "numeral",
+      "root": null,
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שני",
+              "hebrewWithNiqqud": "שֵׁנִי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שנייה",
+              "hebrewWithNiqqud": "שְׁנִיָּה"
+            }
+          ]
+        }
+      ]
+    },
+    "word-796": {
+      "lemma": "שלישי",
+      "partOfSpeech": "numeral",
+      "root": "ש־ל־ש",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שלישי",
+              "hebrewWithNiqqud": "שְׁלִישִׁי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שלישית",
+              "hebrewWithNiqqud": "שְׁלִישִׁית"
+            }
+          ]
+        }
+      ]
+    },
+    "word-797": {
+      "lemma": "רביעי",
+      "partOfSpeech": "numeral",
+      "root": "ר־ב־ע",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "רביעי",
+              "hebrewWithNiqqud": "רְבִיעִי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "רביעית",
+              "hebrewWithNiqqud": "רְבִיעִית"
+            }
+          ]
+        }
+      ]
+    },
+    "word-798": {
+      "lemma": "חמישי",
+      "partOfSpeech": "numeral",
+      "root": "ח־מ־ש",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "חמישי",
+              "hebrewWithNiqqud": "חֲמִישִׁי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "חמישית",
+              "hebrewWithNiqqud": "חֲמִישִׁית"
+            }
+          ]
+        }
+      ]
+    },
+    "word-799": {
+      "lemma": "שישי",
+      "partOfSpeech": "numeral",
+      "root": null,
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שישי",
+              "hebrewWithNiqqud": "שִׁשִּׁי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שישית",
+              "hebrewWithNiqqud": "שִׁשִּׁית"
+            }
+          ]
+        }
+      ]
+    },
+    "word-800": {
+      "lemma": "שביעי",
+      "partOfSpeech": "numeral",
+      "root": "ש־ב־ע",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שביעי",
+              "hebrewWithNiqqud": "שְׁבִיעִי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שביעית",
+              "hebrewWithNiqqud": "שְׁבִיעִית"
+            }
+          ]
+        }
+      ]
+    },
+    "word-801": {
+      "lemma": "שמיני",
+      "partOfSpeech": "numeral",
+      "root": "ש־מ־ן",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שמיני",
+              "hebrewWithNiqqud": "שְׁמִינִי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שמינית",
+              "hebrewWithNiqqud": "שְׁמִינִית"
+            }
+          ]
+        }
+      ]
+    },
+    "word-802": {
+      "lemma": "תשיעי",
+      "partOfSpeech": "numeral",
+      "root": "ת־ש־ע",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "תשיעי",
+              "hebrewWithNiqqud": "תְּשִׁיעִי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "תשיעית",
+              "hebrewWithNiqqud": "תְּשִׁיעִית"
+            }
+          ]
+        }
+      ]
+    },
+    "word-803": {
+      "lemma": "עשירי",
+      "partOfSpeech": "numeral",
+      "root": "ע־ש־ר",
+      "forms": [
+        {
+          "id": "agreement-masculine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עשירי",
+              "hebrewWithNiqqud": "עֲשִׂירִי"
+            }
+          ]
+        },
+        {
+          "id": "agreement-feminine-singular",
+          "grammar": {
+            "kind": "agreement",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עשירית",
+              "hebrewWithNiqqud": "עֲשִׂירִית"
             }
           ]
         }

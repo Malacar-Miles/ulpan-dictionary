@@ -37,7 +37,7 @@
     },
     "numbers": {
       "title": "Числа",
-      "note": "Количественные числительные. Для 1–19 порядок форм: мужской / женский род. Род выбирается по существительному на иврите; при отвлечённом счёте обычно используется женская форма. У 0, десятков 20–90 и 100 отдельной пары родовых форм нет. Для 2 и 100 указаны также сопряжённые формы."
+      "note": "Количественные числительные. Для 1–19 порядок форм: мужской / женский род. Род выбирается по существительному на иврите; при отвлечённом счёте обычно используется женская форма. У 0, десятков 20–90 и 100 отдельной пары родовых форм нет. Для 2 и 100 указаны также сопряжённые формы. Порядковые числительные от 1 до 10 стоят после существительного и согласуются с ним в роде."
     }
   },
   "entries": {
@@ -2419,6 +2419,36 @@
     },
     "word-793": {
       "meaning": "поэтому, потому"
+    },
+    "word-794": {
+      "meaning": "1-й — первый"
+    },
+    "word-795": {
+      "meaning": "2-й — второй"
+    },
+    "word-796": {
+      "meaning": "3-й — третий"
+    },
+    "word-797": {
+      "meaning": "4-й — четвёртый"
+    },
+    "word-798": {
+      "meaning": "5-й — пятый"
+    },
+    "word-799": {
+      "meaning": "6-й — шестой"
+    },
+    "word-800": {
+      "meaning": "7-й — седьмой"
+    },
+    "word-801": {
+      "meaning": "8-й — восьмой"
+    },
+    "word-802": {
+      "meaning": "9-й — девятый"
+    },
+    "word-803": {
+      "meaning": "10-й — десятый"
     }
   },
   "lexemes": {
@@ -11987,6 +12017,126 @@
       "forms": {
         "fixed": {
           "pronunciations": ["лахе́н"]
+        }
+      }
+    },
+    "word-794": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["ришо́н"],
+          "gloss": "первый"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["ришона́"],
+          "gloss": "первая"
+        }
+      }
+    },
+    "word-795": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["шени́"],
+          "gloss": "второй"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["шния́"],
+          "gloss": "вторая"
+        }
+      }
+    },
+    "word-796": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["шлиши́"],
+          "gloss": "третий"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["шлиши́т"],
+          "gloss": "третья"
+        }
+      }
+    },
+    "word-797": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["ревии́"],
+          "gloss": "четвёртый"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["ревии́т"],
+          "gloss": "четвёртая"
+        }
+      }
+    },
+    "word-798": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["хамиши́"],
+          "gloss": "пятый"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["хамиши́т"],
+          "gloss": "пятая"
+        }
+      }
+    },
+    "word-799": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["шиши́"],
+          "gloss": "шестой"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["шиши́т"],
+          "gloss": "шестая"
+        }
+      }
+    },
+    "word-800": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["швии́"],
+          "gloss": "седьмой"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["швии́т"],
+          "gloss": "седьмая"
+        }
+      }
+    },
+    "word-801": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["шмини́"],
+          "gloss": "восьмой"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["шмини́т"],
+          "gloss": "восьмая"
+        }
+      }
+    },
+    "word-802": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["тшии́"],
+          "gloss": "девятый"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["тшии́т"],
+          "gloss": "девятая"
+        }
+      }
+    },
+    "word-803": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["асири́"],
+          "gloss": "десятый"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["асири́т"],
+          "gloss": "десятая"
         }
       }
     }
