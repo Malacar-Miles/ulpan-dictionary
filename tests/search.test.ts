@@ -3,6 +3,14 @@ import { createSearchRanker, highlightRanges, matches, searchable } from '../src
 import { ALL_TOPICS, filterSections, getEntrySpellings } from '../src/helpers/dictionary';
 
 describe('dictionary search', () => {
+  it('ignores Russian hard signs without splitting words or highlights', () => {
+    const word = 'лифъами́м';
+    expect(highlightRanges(word, 'лифамим')).toEqual([{ start: 0, end: word.length }]);
+    expect(matches(['лифамим'], 'ЛИФЪАМИМ')).toBe(true);
+    expect(matches([word], 'лифамим', 'en')).toBe(false);
+    const rank = createSearchRanker('амим', 'ru')!;
+    expect(rank([[word]])).toBeGreaterThan(rank([['лиф амим']]));
+  });
   it('matches English respelling without alternate transliteration aliases', () => {
     expect(matches(['shah-LOHM'], 'shahlohm', 'en')).toBe(true);
     expect(matches(['shah-LOHM'], 'shalom', 'en')).toBe(false);
@@ -102,7 +110,8 @@ describe('ranked dictionary results', () => {
       note: '',
       entries: [
         card('pointed', recent, 'ב', 'שֵׁם'),
-        card('new', recent, 'שם טוב'),
+        card('new', recent, 'שם'),
+        card('phrase', recent, 'שם טוב'),
         card('substring', recent, 'משם'),
       ],
     },
@@ -114,6 +123,7 @@ describe('ranked dictionary results', () => {
       'old',
       'new',
       'pointed',
+      'phrase',
       'meaning',
       'substring',
     ]);
@@ -121,11 +131,20 @@ describe('ranked dictionary results', () => {
       'new',
       'old',
       'pointed',
+      'phrase',
       'meaning',
       'substring',
     ]);
     expect(filterSections(sections, 'שם', 'a')[0].title).toBe('A');
     expect(filterSections(sections, '?!', ALL_TOPICS)).toEqual(sections);
+  });
+  it.each([
+    ['ru', 'коль', 'коль', 'коль йом'],
+    ['es', 'si', 'sí', 'sí claro'],
+    ['en', 'every day', 'Every day', 'every day here'],
+  ] as const)('prefers a complete field in %s', (locale, query, exact, phrase) => {
+    const rank = createSearchRanker(query, locale)!;
+    expect(rank([[], [exact]])).toBeLessThan(rank([[phrase], []]));
   });
   it('prioritizes complete words, including later occurrences, then transcription', () => {
     const rank = createSearchRanker('si', 'es')!;

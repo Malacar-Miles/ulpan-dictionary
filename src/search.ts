@@ -13,8 +13,8 @@ export const searchable = (
   for (const char of text.match(/\P{M}\p{M}*|\p{M}+/gu) ?? []) {
     const start = offset;
     offset += char.length;
-    // Combining marks belong to the preceding letter and share its highlight.
-    if (/^\p{M}+$/u.test(char)) {
+    // Combining marks and ignored Russian hard signs belong to the preceding letter and share its highlight.
+    if (/^\p{M}+$/u.test(char) || (locale === 'ru' && /^[ъЪ]/u.test(char))) {
       if (ranges.length && ranges[ranges.length - 1].end === start)
         ranges[ranges.length - 1].end = offset;
       continue;
@@ -72,8 +72,7 @@ const isWholeWord = ({ value, ranges }: ReturnType<typeof searchable>, needle: s
   return false;
 };
 
-// Fields are grouped from highest to lowest priority. A whole word in any
-// group beats a substring in every group.
+// Rank full fields before whole words, then substrings. Field priority breaks ties.
 export const createSearchRanker = (query: string, locale: Locale) => {
   const whole = searchable(query, locale).value;
   if (!whole) return null;
@@ -82,6 +81,8 @@ export const createSearchRanker = (query: string, locale: Locale) => {
     const fields = groups.flatMap((group, priority) =>
       group.flatMap((text) => searchForms(text, locale).map((form) => ({ form, priority }))),
     );
+    const exact = fields.find(({ form }) => form.value === whole);
+    if (exact) return exact.priority - groups.length;
     const rank = (needle: string) => {
       let best = Infinity;
       for (const { form, priority } of fields) {
