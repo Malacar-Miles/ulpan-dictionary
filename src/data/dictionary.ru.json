@@ -2485,6 +2485,30 @@
     },
     "word-815": {
       "meaning": "отрывок текста, фрагмент"
+    },
+    "word-816": {
+      "meaning": "сердиться, злиться на кого-либо (על)"
+    },
+    "word-817": {
+      "meaning": "сначала, прежде, раньше"
+    },
+    "word-818": {
+      "meaning": "потом, затем"
+    },
+    "word-819": {
+      "meaning": "так, таким образом"
+    },
+    "word-820": {
+      "meaning": "наводить порядок, упорядочивать"
+    },
+    "word-821": {
+      "meaning": "мыть, ополаскивать"
+    },
+    "word-822": {
+      "meaning": "экономить, копить деньги (לחסוך כסף)"
+    },
+    "word-823": {
+      "meaning": "зарплата, заработная плата"
     }
   },
   "lexemes": {
@@ -12313,6 +12337,113 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["ктаи́м"]
+        }
+      }
+    },
+    "word-816": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лихъо́с"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["коэ́с"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["коэ́сет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["коаси́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["коасо́т"]
+        }
+      }
+    },
+    "word-817": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ко́дем"]
+        }
+      }
+    },
+    "word-818": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["аха́р ках"]
+        }
+      }
+    },
+    "word-819": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ках"]
+        }
+      }
+    },
+    "word-820": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лесаде́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["месаде́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["месаде́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["месадри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["месадро́т"]
+        }
+      }
+    },
+    "word-821": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лишто́ф"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["шоте́ф"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["шоте́фет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["шотфи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["шотфо́т"]
+        }
+      }
+    },
+    "word-822": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лахасо́х"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["хосе́х"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["хосе́хет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["хосхи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["хосхо́т"]
+        }
+      }
+    },
+    "word-823": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["маско́рет"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["маскоро́т"]
         }
       }
     }

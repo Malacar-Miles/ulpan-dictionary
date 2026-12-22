@@ -2485,6 +2485,30 @@
     },
     "word-815": {
       "meaning": "fragmento de un texto, pasaje"
+    },
+    "word-816": {
+      "meaning": "enfadarse con alguien (על)"
+    },
+    "word-817": {
+      "meaning": "primero, antes"
+    },
+    "word-818": {
+      "meaning": "después, luego"
+    },
+    "word-819": {
+      "meaning": "así, de esta manera"
+    },
+    "word-820": {
+      "meaning": "poner en orden, ordenar"
+    },
+    "word-821": {
+      "meaning": "lavar, enjuagar"
+    },
+    "word-822": {
+      "meaning": "ahorrar dinero (לחסוך כסף)"
+    },
+    "word-823": {
+      "meaning": "sueldo, salario"
     }
   },
   "lexemes": {
@@ -12313,6 +12337,113 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["ktaím"]
+        }
+      }
+    },
+    "word-816": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lichós"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["koés"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["koéset"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["koasím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["koasót"]
+        }
+      }
+    },
+    "word-817": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kódem"]
+        }
+      }
+    },
+    "word-818": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["achár kach"]
+        }
+      }
+    },
+    "word-819": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kach"]
+        }
+      }
+    },
+    "word-820": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lesadér"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mesadér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mesadéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mesadrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mesadrót"]
+        }
+      }
+    },
+    "word-821": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lishtóf"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["shotéf"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["shotéfet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["shotfím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["shotfót"]
+        }
+      }
+    },
+    "word-822": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lachasóch"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["choséch"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["choséchet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["choschím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["choschót"]
+        }
+      }
+    },
+    "word-823": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["maskóret"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["maskorót"]
         }
       }
     }

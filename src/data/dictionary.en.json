@@ -2485,6 +2485,30 @@
     },
     "word-815": {
       "meaning": "excerpt, passage"
+    },
+    "word-816": {
+      "meaning": "to be angry with someone (על)"
+    },
+    "word-817": {
+      "meaning": "first, earlier, beforehand"
+    },
+    "word-818": {
+      "meaning": "then, afterward"
+    },
+    "word-819": {
+      "meaning": "like this, in this way"
+    },
+    "word-820": {
+      "meaning": "to tidy up, to organize"
+    },
+    "word-821": {
+      "meaning": "to wash, to rinse"
+    },
+    "word-822": {
+      "meaning": "to save money (לחסוך כסף)"
+    },
+    "word-823": {
+      "meaning": "salary"
     }
   },
   "lexemes": {
@@ -12313,6 +12337,113 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["ktah-EEM"]
+        }
+      }
+    },
+    "word-816": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leekh-OHS"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["koh-EHS"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["koh-EH-seht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["koh-ah-SEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["koh-ah-SOHT"]
+        }
+      }
+    },
+    "word-817": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["KOH-dehm"]
+        }
+      }
+    },
+    "word-818": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ah-KHAHR kahkh"]
+        }
+      }
+    },
+    "word-819": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kahkh"]
+        }
+      }
+    },
+    "word-820": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-sah-DEHR"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meh-sah-DEHR"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meh-sah-DEH-reht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meh-sahd-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meh-sahd-ROHT"]
+        }
+      }
+    },
+    "word-821": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leesh-TOHF"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["shoh-TEHF"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["shoh-TEH-feht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["shoht-FEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["shoht-FOHT"]
+        }
+      }
+    },
+    "word-822": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lah-khah-SOHKH"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["khoh-SEHKH"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["khoh-SEH-kheht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["khohs-KHEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["khohs-KHOHT"]
+        }
+      }
+    },
+    "word-823": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["mahs-KOH-reht"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["mahs-koh-ROHT"]
         }
       }
     }
