@@ -2509,6 +2509,9 @@
     },
     "word-823": {
       "meaning": "sueldo, salario"
+    },
+    "word-824": {
+      "meaning": "vajilla. לשטוף כלים — lavar los platos."
     }
   },
   "lexemes": {
@@ -12444,6 +12447,17 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["maskorót"]
+        }
+      }
+    },
+    "word-824": {
+      "forms": {
+        "noun-masculine-singular": {
+          "gloss": "pieza de vajilla",
+          "pronunciations": ["kli"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kelím"]
         }
       }
     }

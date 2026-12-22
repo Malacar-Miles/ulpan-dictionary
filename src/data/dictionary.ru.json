@@ -2509,6 +2509,9 @@
     },
     "word-823": {
       "meaning": "зарплата, заработная плата"
+    },
+    "word-824": {
+      "meaning": "посуда. לשטוף כלים — мыть посуду."
     }
   },
   "lexemes": {
@@ -12444,6 +12447,17 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["маскоро́т"]
+        }
+      }
+    },
+    "word-824": {
+      "forms": {
+        "noun-masculine-singular": {
+          "gloss": "предмет посуды",
+          "pronunciations": ["кли"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["кели́м"]
         }
       }
     }

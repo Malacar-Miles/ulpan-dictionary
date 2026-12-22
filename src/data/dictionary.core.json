@@ -3356,6 +3356,16 @@
               "defaultFormId": "noun-feminine-singular"
             }
           ]
+        },
+        {
+          "id": "word-824",
+          "addedAt": "2026-12-22",
+          "items": [
+            {
+              "lexemeId": "word-824",
+              "defaultFormId": "noun-masculine-plural"
+            }
+          ]
         }
       ],
       "id": "places"
@@ -43793,6 +43803,41 @@
       ],
       "partOfSpeech": "noun",
       "root": "ש־כ־ר"
+    },
+    "word-824": {
+      "lemma": "כלי",
+      "partOfSpeech": "noun",
+      "root": "כ־ל־ה",
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "כלי",
+              "hebrewWithNiqqud": "כְּלִי"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "כלים",
+              "hebrewWithNiqqud": "כֵּלִים"
+            }
+          ]
+        }
+      ]
     }
   }
 }

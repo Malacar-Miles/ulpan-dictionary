@@ -2509,6 +2509,9 @@
     },
     "word-823": {
       "meaning": "salary"
+    },
+    "word-824": {
+      "meaning": "dishes. לשטוף כלים — to wash the dishes."
     }
   },
   "lexemes": {
@@ -12444,6 +12447,17 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["mahs-koh-ROHT"]
+        }
+      }
+    },
+    "word-824": {
+      "forms": {
+        "noun-masculine-singular": {
+          "gloss": "a dish",
+          "pronunciations": ["klee"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["keh-LEEM"]
         }
       }
     }
