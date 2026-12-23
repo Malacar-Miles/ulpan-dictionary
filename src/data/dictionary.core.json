@@ -7371,6 +7371,26 @@
               "defaultFormId": "fixed"
             }
           ]
+        },
+        {
+          "id": "word-833",
+          "addedAt": "2026-12-23",
+          "items": [
+            {
+              "lexemeId": "word-833",
+              "defaultFormId": "fixed"
+            }
+          ]
+        },
+        {
+          "id": "word-834",
+          "addedAt": "2026-12-23",
+          "items": [
+            {
+              "lexemeId": "word-834",
+              "defaultFormId": "fixed"
+            }
+          ]
         }
       ],
       "id": "adjectives"
@@ -44240,6 +44260,42 @@
             {
               "hebrew": "לובשות",
               "hebrewWithNiqqud": "לוֹבְשׁוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-833": {
+      "lemma": "חודש שעבר",
+      "partOfSpeech": "expression",
+      "forms": [
+        {
+          "id": "fixed",
+          "grammar": {
+            "kind": "fixed"
+          },
+          "variants": [
+            {
+              "hebrew": "חודש שעבר",
+              "hebrewWithNiqqud": "חֹדֶשׁ שֶׁעָבַר"
+            }
+          ]
+        }
+      ]
+    },
+    "word-834": {
+      "lemma": "שנה שעברה",
+      "partOfSpeech": "expression",
+      "forms": [
+        {
+          "id": "fixed",
+          "grammar": {
+            "kind": "fixed"
+          },
+          "variants": [
+            {
+              "hebrew": "שנה שעברה",
+              "hebrewWithNiqqud": "שָׁנָה שֶׁעָבְרָה"
             }
           ]
         }

@@ -2536,6 +2536,12 @@
     },
     "word-832": {
       "meaning": "ponerse, llevar puesto (ropa)"
+    },
+    "word-833": {
+      "meaning": "el mes pasado"
+    },
+    "word-834": {
+      "meaning": "el año pasado"
     }
   },
   "lexemes": {
@@ -12577,6 +12583,20 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["lovshót"]
+        }
+      }
+    },
+    "word-833": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["chódesh sheavár"]
+        }
+      }
+    },
+    "word-834": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["shaná sheavrá"]
         }
       }
     }

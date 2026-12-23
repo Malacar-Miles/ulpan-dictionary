@@ -2536,6 +2536,12 @@
     },
     "word-832": {
       "meaning": "to put on, to wear (clothing)"
+    },
+    "word-833": {
+      "meaning": "last month"
+    },
+    "word-834": {
+      "meaning": "last year"
     }
   },
   "lexemes": {
@@ -12577,6 +12583,20 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["lohv-SHOHT"]
+        }
+      }
+    },
+    "word-833": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["KHOH-dehsh sheh-ah-VAHR"]
+        }
+      }
+    },
+    "word-834": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["shah-NAH sheh-ahv-RAH"]
         }
       }
     }

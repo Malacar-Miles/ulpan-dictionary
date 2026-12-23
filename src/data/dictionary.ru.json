@@ -2536,6 +2536,12 @@
     },
     "word-832": {
       "meaning": "надевать, носить (одежду)"
+    },
+    "word-833": {
+      "meaning": "в прошлом месяце"
+    },
+    "word-834": {
+      "meaning": "в прошлом году"
     }
   },
   "lexemes": {
@@ -12577,6 +12583,20 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ловшо́т"]
+        }
+      }
+    },
+    "word-833": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["хо́деш шеава́р"]
+        }
+      }
+    },
+    "word-834": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["шана́ шеавра́"]
         }
       }
     }
