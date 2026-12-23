@@ -2512,6 +2512,30 @@
     },
     "word-824": {
       "meaning": "dishes. לשטוף כלים — to wash the dishes."
+    },
+    "word-825": {
+      "meaning": "to photograph, to film, to photocopy"
+    },
+    "word-826": {
+      "meaning": "no one, nobody. אף אחד לא בא — nobody came."
+    },
+    "word-827": {
+      "meaning": "everyone, each one, anyone"
+    },
+    "word-828": {
+      "meaning": "the day before yesterday"
+    },
+    "word-829": {
+      "meaning": "root (of a word or plant)"
+    },
+    "word-830": {
+      "meaning": "last week"
+    },
+    "word-831": {
+      "meaning": "the present. In grammar, זמן הווה means “present tense.”"
+    },
+    "word-832": {
+      "meaning": "to put on, to wear (clothing)"
     }
   },
   "lexemes": {
@@ -11076,6 +11100,10 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["peh-ah-MEEM"]
+        },
+        "noun-feminine-dual": {
+          "gloss": "twice, two times",
+          "pronunciations": ["pah-ah-MAH-yeem"]
         }
       }
     },
@@ -12458,6 +12486,97 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["keh-LEEM"]
+        }
+      }
+    },
+    "word-825": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-tsah-LEHM"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meh-tsah-LEHM"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meh-tsah-LEH-meht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meh-tsahl-MEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meh-tsahl-MOHT"]
+        }
+      }
+    },
+    "word-826": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["ahf eh-KHAHD"]
+        },
+        "agreement-feminine-singular": {
+          "gloss": "not one (female)",
+          "pronunciations": ["ahf ah-KHAHT"]
+        }
+      }
+    },
+    "word-827": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["kohl eh-KHAHD"]
+        },
+        "agreement-feminine-singular": {
+          "gloss": "each one (female)",
+          "pronunciations": ["kohl ah-KHAHT"]
+        }
+      }
+    },
+    "word-828": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["sheel-SHOHM"]
+        }
+      }
+    },
+    "word-829": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["SHOH-rehsh"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["shoh-rah-SHEEM"]
+        }
+      }
+    },
+    "word-830": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["shah-VOO-ah sheh-ah-VAHR"]
+        }
+      }
+    },
+    "word-831": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["hoh-VEH"]
+        }
+      }
+    },
+    "word-832": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leel-BOHSH"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["loh-VEHSH"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["loh-VEH-sheht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["lohv-SHEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["lohv-SHOHT"]
         }
       }
     }

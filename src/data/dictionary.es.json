@@ -2512,6 +2512,30 @@
     },
     "word-824": {
       "meaning": "vajilla. לשטוף כלים — lavar los platos."
+    },
+    "word-825": {
+      "meaning": "fotografiar, grabar en video, fotocopiar"
+    },
+    "word-826": {
+      "meaning": "nadie, ninguno. אף אחד לא בא — no vino nadie."
+    },
+    "word-827": {
+      "meaning": "cada uno, cualquiera"
+    },
+    "word-828": {
+      "meaning": "anteayer"
+    },
+    "word-829": {
+      "meaning": "raíz (de una palabra o de una planta)"
+    },
+    "word-830": {
+      "meaning": "la semana pasada"
+    },
+    "word-831": {
+      "meaning": "el presente. En gramática, זמן הווה significa «tiempo presente»."
+    },
+    "word-832": {
+      "meaning": "ponerse, llevar puesto (ropa)"
     }
   },
   "lexemes": {
@@ -11076,6 +11100,10 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["peamím"]
+        },
+        "noun-feminine-dual": {
+          "gloss": "dos veces",
+          "pronunciations": ["paamáyim"]
         }
       }
     },
@@ -12458,6 +12486,97 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["kelím"]
+        }
+      }
+    },
+    "word-825": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lezalém"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mezalém"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mezalémet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mezalmím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mezalmót"]
+        }
+      }
+    },
+    "word-826": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["af echád"]
+        },
+        "agreement-feminine-singular": {
+          "gloss": "ninguna",
+          "pronunciations": ["af achát"]
+        }
+      }
+    },
+    "word-827": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["kol echád"]
+        },
+        "agreement-feminine-singular": {
+          "gloss": "cada una, cualquiera",
+          "pronunciations": ["kol achát"]
+        }
+      }
+    },
+    "word-828": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["shilshóm"]
+        }
+      }
+    },
+    "word-829": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["shóresh"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["shorashím"]
+        }
+      }
+    },
+    "word-830": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["shavúa sheavár"]
+        }
+      }
+    },
+    "word-831": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["hové"]
+        }
+      }
+    },
+    "word-832": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lilbósh"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["lovésh"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["lovéshet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["lovshím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["lovshót"]
         }
       }
     }

@@ -2512,6 +2512,30 @@
     },
     "word-824": {
       "meaning": "посуда. לשטוף כלים — мыть посуду."
+    },
+    "word-825": {
+      "meaning": "фотографировать, снимать на видео, делать ксерокопию"
+    },
+    "word-826": {
+      "meaning": "никто, ни один. אף אחד לא בא — никто не пришёл."
+    },
+    "word-827": {
+      "meaning": "каждый, любой"
+    },
+    "word-828": {
+      "meaning": "позавчера"
+    },
+    "word-829": {
+      "meaning": "корень (слова, растения)"
+    },
+    "word-830": {
+      "meaning": "на прошлой неделе"
+    },
+    "word-831": {
+      "meaning": "настоящее. В грамматике זמן הווה — настоящее время."
+    },
+    "word-832": {
+      "meaning": "надевать, носить (одежду)"
     }
   },
   "lexemes": {
@@ -11076,6 +11100,10 @@
         },
         "noun-feminine-plural": {
           "pronunciations": ["пеами́м"]
+        },
+        "noun-feminine-dual": {
+          "gloss": "дважды, два раза",
+          "pronunciations": ["паама́йим"]
         }
       }
     },
@@ -12458,6 +12486,97 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["кели́м"]
+        }
+      }
+    },
+    "word-825": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лецале́м"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мецале́м"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мецале́мет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мецальми́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мецальмо́т"]
+        }
+      }
+    },
+    "word-826": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["аф эха́д"]
+        },
+        "agreement-feminine-singular": {
+          "gloss": "ни одна",
+          "pronunciations": ["аф аха́т"]
+        }
+      }
+    },
+    "word-827": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["коль эха́д"]
+        },
+        "agreement-feminine-singular": {
+          "gloss": "каждая, любая",
+          "pronunciations": ["коль аха́т"]
+        }
+      }
+    },
+    "word-828": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["шильшо́м"]
+        }
+      }
+    },
+    "word-829": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["шо́реш"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["шораши́м"]
+        }
+      }
+    },
+    "word-830": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["шаву́а шеава́р"]
+        }
+      }
+    },
+    "word-831": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["hове́"]
+        }
+      }
+    },
+    "word-832": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лильбо́ш"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["лове́ш"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["лове́шет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ловши́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ловшо́т"]
         }
       }
     }
