@@ -9,9 +9,12 @@ const entries = localizeSections(core, ru as DictionaryLocalization, 'ru').flatM
   (section) => section.entries,
 );
 
-it('keeps every selected card once, in dictionary order, with at most five per row', () => {
+it('keeps every selected card once, with verbs first, with at most five per row', () => {
   const rows = buildPrintRows(entries, false);
-  expect(rows.flat()).toEqual(entries);
+  expect(rows.flat()).toEqual([
+    ...entries.filter((e) => e.binyan),
+    ...entries.filter((e) => !e.binyan),
+  ]);
   expect(rows.slice(0, -1).every((row) => row.length === 5)).toBe(true);
   expect(buildPrintRows([], false)).toEqual([]);
 });
@@ -80,4 +83,24 @@ it('never starts a wide card in column five, regardless of selection size', () =
       expect(column).toBeLessThanOrEqual(6);
     });
   }
+});
+
+it('pairs verbs first, then fills the spare half without borrowing a fifth slot', () => {
+  const verbs = entries.filter((e) => e.binyan).slice(0, 3);
+  const [a, b, c] = ['a', 'b', 'c'].map((id) => entryWithForms(id, 1));
+  const wide = entryWithForms('wide', 8);
+  expect(buildPrintRows([a, b, ...verbs, c], true)).toEqual([
+    verbs.slice(0, 2),
+    [verbs[2], a, b],
+    [c],
+  ]);
+  expect(buildPrintRows([wide, ...verbs], true)).toEqual([verbs.slice(0, 2), [verbs[2], wide]]);
+  const tall = entryWithForms('tall', 5);
+  expect(
+    buildPrintRows([tall, ...verbs, entryWithForms('double', 6)], true).map((row) =>
+      row.map((e) => e.id),
+    ),
+  ).toEqual([[verbs[0].id, verbs[1].id], [verbs[2].id, 'double'], ['tall']]);
+  expect(buildPrintRows([a, ...verbs], true)).toEqual([verbs.slice(0, 2), [verbs[2], a]]);
+  expect(buildPrintRows(verbs, true)).toEqual([verbs.slice(0, 2), [verbs[2]]]);
 });

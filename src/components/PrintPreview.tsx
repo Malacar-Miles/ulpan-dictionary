@@ -1,3 +1,4 @@
+import { PrintVerbCard } from './PrintVerbCard';
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { DictionaryEntry, FormRow } from '../types';
@@ -135,8 +136,16 @@ export const PrintPreview = ({
       <div className="print-preview-scroll">
         <div className={'print-sheet' + (handwriting ? ' print-handwritten' : '')}>
           {rows.map((row) => (
-            <div className="print-card-row" key={row[0].id}>
+            <div
+              className="print-card-row"
+              data-paired={expanded && !!row[0].binyan}
+              key={row[0].id}
+            >
               {row.map((entry) => {
+                if (expanded && entry.binyan)
+                  return (
+                    <PrintVerbCard key={entry.id} entry={entry} pointed={niqqud} hebrew={hebrew} />
+                  );
                 const detailed = expanded && entry.rows.length > 1;
                 return (
                   <article

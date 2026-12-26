@@ -1,3 +1,4 @@
+import { catalogs } from '../../src/localization/catalogs';
 import { expect, test } from '@playwright/test';
 import type { DictionaryData, DictionaryLocalization } from '../../src/types';
 
@@ -123,27 +124,24 @@ test('preview defaults, five-column layout, expanded grouping, font readiness an
     await page.pdf({ path: testInfo.outputPath('compact.pdf'), preferCSSPageSize: true });
   await expand.check();
   await expect(dialog.locator('[data-expanded="true"]').first()).toBeVisible();
-  const wide = dialog.locator('[data-columns="2"]').first();
-  await expect(wide).toHaveCSS('grid-column-start', 'span 2');
-  await expect(wide.locator('.print-card-form-column')).toHaveCount(2);
-  const geometry = await wide.evaluate((card) => {
-    const columns = [...card.querySelectorAll('.print-card-form-column')];
-    const description = card.querySelector('.print-card-meaning')!.getBoundingClientRect();
-    return {
-      counts: columns.map((column) => column.children.length),
-      descriptionWidth: description.width,
-      formsWidth: card.querySelector('.print-card-forms')!.getBoundingClientRect().width,
-    };
-  });
-  expect(Math.abs(geometry.counts[0] - geometry.counts[1])).toBeLessThanOrEqual(1);
-  expect(geometry.descriptionWidth).toBeCloseTo(geometry.formsWidth, 1);
+  const firstRow = dialog.locator('.print-card-row').first();
+  await expect(firstRow.locator('.print-verb')).toHaveCount(2);
+  const verb = firstRow.locator('.print-verb').first();
+  await expect(verb).toHaveCSS('grid-column-start', 'span 2');
+  await expect(verb.locator('[data-print-tense="present"] .print-verb-form')).toHaveCount(4);
+  await expect(verb.locator('[data-print-tense="past"] .print-verb-form')).toHaveCount(9);
+  expect(
+    await firstRow.evaluate((row) =>
+      Math.abs(row.clientWidth / 2 - row.children[0].getBoundingClientRect().width),
+    ),
+  ).toBeLessThan(5);
   expect(
     await dialog.locator('.print-card-row').evaluateAll((rows) =>
       rows.every((row) => {
         let column = 1;
         return [...row.children].every((card) => {
           const span = Number(card.getAttribute('data-columns'));
-          const fits = column + span <= 6;
+          const fits = column + span <= (row.getAttribute('data-paired') === 'true' ? 5 : 6);
           column += span;
           return fits;
         });
@@ -190,7 +188,7 @@ test('compact-only selections hide the expansion setting', async ({ page }) => {
   ).toHaveCount(0);
 });
 
-test('the complete expanded dictionary fits within printable row dimensions in both languages', async ({
+test('the complete expanded dictionary fits within printable row dimensions in all three languages', async ({
   page,
 }, testInfo) => {
   test.skip(
@@ -205,24 +203,28 @@ test('the complete expanded dictionary fits within printable row dimensions in b
     await page.request.get('/src/data/dictionary.ru.json')
   ).json()) as DictionaryLocalization;
   for (const section of core.sections) {
-    await page
-      .getByRole('button', { name: /Все темы|По темам/ })
-      .or(page.locator('[data-topic-trigger]'))
-      .click();
+    await page.locator('[data-topic-trigger]').click();
     await page.getByRole('button', { name: ru.sections[section.id].title, exact: true }).click();
+    if (section.id === 'verbs')
+      await page.getByRole('button', { name: 'Все', exact: true }).click();
     await page
       .getByRole('button', { name: `Выбрать все: ${ru.sections[section.id].title}`, exact: true })
       .click();
   }
   const count = core.sections.reduce((total, section) => total + section.entries.length, 0);
-  for (const locale of ['ru', 'es'] as const) {
+  for (const locale of ['ru', 'es', 'en'] as const) {
+    const labels = catalogs[locale];
     if (locale === 'es') {
       await page.getByRole('button', { name: 'Язык интерфейса' }).click();
       await page.getByRole('button', { name: 'Español', exact: true }).click();
     }
+    if (locale === 'en') {
+      await page.getByRole('button', { name: catalogs.es.language }).click();
+      await page.getByRole('button', { name: 'English', exact: true }).click();
+    }
     await page
       .getByRole('button', {
-        name: locale === 'ru' ? 'Предпросмотр печати' : 'Vista previa de impresión',
+        name: labels.printPreview,
         exact: true,
       })
       .click();
@@ -230,12 +232,35 @@ test('the complete expanded dictionary fits within printable row dimensions in b
     await expect(dialog.locator('[data-print-card]')).toHaveCount(count);
     await dialog
       .getByRole('checkbox', {
-        name: locale === 'ru' ? 'Развернуть все карточки' : 'Expandir todas las tarjetas',
+        name: labels.printExpand,
       })
       .check();
+    const expectedForms = Object.values(core.lexemes)
+      .filter((l) => l.partOfSpeech === 'verb')
+      .flatMap((l) => l.forms)
+      .reduce((n, f) => n + f.variants.length, 0);
+    await expect(dialog.locator('.print-verb-form')).toHaveCount(expectedForms);
+    const lastPair = dialog.locator('[data-paired="true"]').last();
+    const odd = (await dialog.locator('.print-verb').count()) % 2 === 1;
+    await expect(lastPair.locator('.print-verb')).toHaveCount(odd ? 1 : 2);
+    const wide = dialog.locator('[data-columns="2"]:not(.print-verb)').first();
+    if (odd) await expect(lastPair.locator('[data-columns="2"]')).toHaveCount(2);
+    await expect(wide.locator('.print-card-form-column')).toHaveCount(2);
+    const sizes = await wide.evaluate((card) => ({
+      width: card.getBoundingClientRect().width,
+      verbWidth: card.previousElementSibling?.getBoundingClientRect().width,
+      counts: [...card.querySelectorAll('.print-card-form-column')].map(
+        (column) => column.children.length,
+      ),
+      descriptionWidth: card.querySelector('.print-card-meaning')!.getBoundingClientRect().width,
+      formsWidth: card.querySelector('.print-card-forms')!.getBoundingClientRect().width,
+    }));
+    if (odd) expect(sizes.width).toBeCloseTo(sizes.verbWidth!, 1);
+    expect(Math.abs(sizes.counts[0] - sizes.counts[1])).toBeLessThanOrEqual(1);
+    expect(sizes.descriptionWidth).toBeCloseTo(sizes.formsWidth, 1);
     for (const handwriting of [false, true]) {
       await dialog
-        .getByRole('checkbox', { name: locale === 'ru' ? 'Пропись' : 'Manuscrita', exact: true })
+        .getByRole('checkbox', { name: labels.handwriting, exact: true })
         .setChecked(handwriting);
       await expect(dialog.getByRole('button', { name: /PDF/ })).toBeEnabled();
       const heights = await dialog
@@ -261,8 +286,6 @@ test('the complete expanded dictionary fits within printable row dimensions in b
       preferCSSPageSize: true,
       pageRanges: '1',
     });
-    await dialog
-      .getByRole('button', { name: locale === 'ru' ? 'Закрыть' : 'Cerrar', exact: true })
-      .click();
+    await dialog.getByRole('button', { name: labels.printClose, exact: true }).click();
   }
 });

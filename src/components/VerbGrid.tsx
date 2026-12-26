@@ -1,31 +1,14 @@
+import { numbers, verbCells, verbLabels } from '../helpers/verbForms';
 import { useId, type ReactNode } from 'react';
 import { rowFields } from '../helpers/dictionary';
 import { useLocale } from '../localization/context';
 import { grammarLabel } from '../localization/grammar';
 import { createSearchRanker, highlightRanges } from '../search';
-import type { DictionaryEntry, FormRow, Grammar, Tense } from '../types';
+import type { DictionaryEntry, FormRow, Tense } from '../types';
 import { Highlight } from './Highlight';
 import styles from './VerbGrid.module.css';
 
-const labels = {
-  en: ['Tense', 'Singular', 'Plural'],
-  es: ['Tiempo', 'Singular', 'Plural'],
-  ru: ['Время', 'Ед. число', 'Мн. число'],
-};
 const tenses = ['present', 'past'] as const;
-const numbers = ['singular', 'plural'] as const;
-
-const subject = ({ number, gender, person }: Grammar) => {
-  const plural = number === 'plural';
-  const first = plural ? 'אֲנַחְנוּ' : 'אֲנִי';
-  const second = plural ? ['אַתֶּם', 'אַתֶּן'] : ['אַתָּה', 'אַתְּ'];
-  const third = plural ? ['הֵם', 'הֵן'] : ['הוּא', 'הִיא'];
-  const i = gender === 'feminine' ? 1 : 0;
-  if (person === 1) return first;
-  if (person === 2) return second[i];
-  if (person === 3) return gender ? third[i] : third.join(' / ');
-  return [first, second[i], third[i]].join(' / ');
-};
 
 type Props = {
   entry: DictionaryEntry;
@@ -40,7 +23,7 @@ type Props = {
 export const VerbGrid = ({ entry, query, pointed, hebrew, translate, tense, choose }: Props) => {
   const id = useId();
   const { locale } = useLocale();
-  const [label, singular, plural] = labels[locale];
+  const [label, singular, plural] = verbLabels[locale];
   const rows = entry.rows;
   const groups = {
     present: rows.filter((r) => r.grammar.kind === 'present'),
@@ -130,15 +113,7 @@ export const VerbGrid = ({ entry, query, pointed, hebrew, translate, tense, choo
             data-tense={t}
           >
             {numbers.map((number) => {
-              const column = groups[t].filter((row) => row.grammar.number === number);
-              // Variants with the same agreement share a cell.
-              const cells = new Map<string, FormRow[]>();
-              for (const row of column) {
-                const key = subject(row.grammar);
-                const cell = cells.get(key) ?? [];
-                cell.push(row);
-                cells.set(key, cell);
-              }
+              const cells = verbCells(groups[t], number);
               return (
                 <div className={styles.column} key={number}>
                   {Array.from(cells, ([pronoun, forms]) => (

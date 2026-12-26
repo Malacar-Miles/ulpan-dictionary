@@ -226,3 +226,116 @@
     background: white;
   }
 }
+
+/* Two equal halves. A spare half can hold one wide or two ordinary cards. */
+.print-card-row[data-paired='true'] {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+}
+.print-card-row[data-paired='true'] > .print-verb {
+  align-self: stretch;
+}
+.print-verb {
+  --subject-width: 13mm;
+  padding: 0 2mm 1mm;
+  border-color: #555;
+  color: #111;
+  line-height: 1.1;
+}
+.print-verb-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2mm;
+  min-height: 12.5mm;
+  padding-block: 0.8mm;
+}
+.print-verb-head strong {
+  display: block;
+  font-size: 10pt;
+  line-height: 1.15;
+}
+.print-verb-head .print-card-root {
+  margin-top: 0.6mm;
+  font-size: 9pt;
+  text-align: left;
+  color: #222;
+}
+.print-verb-form {
+  font-size: 8pt;
+  line-height: 1.08;
+  text-align: center;
+}
+.print-verb .print-verb-form .print-card-hebrew {
+  text-align: inherit;
+  line-height: 1.15;
+  font-weight: 700;
+  margin-bottom: 0.25mm;
+}
+.print-verb .print-verb-head .print-card-hebrew {
+  font-size: 16pt;
+}
+.print-verb-head .print-verb-form {
+  flex-shrink: 0;
+  max-width: 48%;
+  text-align: right;
+}
+.print-verb-title {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: center;
+  border-top: 0.35mm solid #111;
+  border-bottom: 0.2mm solid #666;
+  min-height: 5.4mm;
+  font-size: 7.8pt;
+}
+.print-verb-title strong {
+  grid-area: 1/1;
+  text-transform: uppercase;
+  padding-left: 0.6mm;
+  letter-spacing: 0.04em;
+}
+.print-verb-title span {
+  text-align: center;
+  padding-left: var(--subject-width);
+}
+.print-verb-title span:first-of-type {
+  grid-area: 1/1;
+}
+.print-verb-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.print-verb-column {
+  display: flex;
+  flex-direction: column;
+}
+.print-verb-column + .print-verb-column:not(:empty) {
+  border-left: 0.2mm solid #888;
+}
+.print-verb-cell {
+  flex: 1 0 auto;
+  display: grid;
+  grid-template-columns: var(--subject-width) minmax(0, 1fr);
+  align-items: center;
+  min-height: 8.8mm;
+}
+.print-verb-cell + .print-verb-cell {
+  border-top: 0.15mm solid #aaa;
+}
+.print-verb-cell[data-shared='true'] {
+  min-height: 17.6mm;
+}
+.print-verb-cell > :first-child {
+  padding-left: 0.7mm;
+  justify-self: start;
+}
+.print-verb-cell bdi {
+  font-size: 10pt;
+  line-height: 1.3;
+}
+.print-handwritten .print-verb .print-card-hebrew {
+  font-weight: 400;
+  line-height: 1.5;
+  padding-inline: 0.22em;
+}
