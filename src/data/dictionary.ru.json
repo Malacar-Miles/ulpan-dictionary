@@ -21,7 +21,7 @@
     },
     "verbs": {
       "title": "Глаголы и состояния",
-      "note": "Формы настоящего времени даны в порядке: мужской ед. / женский ед. / мужской мн. / женский мн. Недостающие формы добавлены для полноты спряжения. Для смешанной группы используется мужская форма множественного числа. Формы прошедшего времени отмечены отдельно. יש и אין не спрягаются по этой схеме."
+      "note": "Выберите время, чтобы увидеть формы с местоимениями на иврите. Для смешанной группы используется мужская форма множественного числа. Недостающие формы добавлены для полноты спряжения. יש и אין не спрягаются по этой схеме."
     },
     "adjectives": {
       "title": "Прилагательные и наречия",
@@ -5183,6 +5183,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ломдо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["лама́дети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["лама́дета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["лама́дет"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["лама́д"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ламда́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["лама́дну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["лемадете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["лемадете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ламду́"]
         }
       }
     },
@@ -5202,6 +5229,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["овдо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ава́дети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ава́дета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ава́дет"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ава́д"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["авда́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ава́дну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["авадете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["авадете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["авду́"]
         }
       }
     },
@@ -5221,6 +5275,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["hольхо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hала́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hала́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hала́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hала́х"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hалха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hала́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hалахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hалахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hалху́"]
         }
       }
     },
@@ -5240,6 +5321,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["носъо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["наса́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["наса́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["наса́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["наса́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["наса́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["наса́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["несаате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["несаате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["насу́"]
         }
       }
     },
@@ -5259,6 +5367,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["йодъо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["яда́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["яда́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["яда́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["яда́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["яда́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["яда́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["йедаате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["йедаате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["яду́"]
         }
       }
     },
@@ -5278,6 +5413,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["котво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ката́вти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ката́вта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ката́вт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ката́в"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["катва́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ката́вну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ктавте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ктавте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["катву́"]
         }
       }
     },
@@ -5297,6 +5459,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["коро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["кара́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["кара́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["кара́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["кара́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["кара́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["кара́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["крате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["крате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["кару́"]
         }
       }
     },
@@ -5316,6 +5505,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["оhаво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["аhа́вти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["аhа́вта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["аhа́вт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["аhа́в"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["аhава́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["аhа́вну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["аhавте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["аhавте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["аhаву́"]
         }
       }
     },
@@ -5335,6 +5551,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["медабро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["диба́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["диба́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["диба́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["дибе́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["дибра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["диба́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["дибарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["дибарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["дибру́"]
         }
       }
     },
@@ -5354,6 +5597,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["омро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ама́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ама́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ама́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ама́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["амра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ама́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["амарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["амарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["амру́"]
         }
       }
     },
@@ -5373,6 +5643,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["гаро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["га́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["га́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["гарт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["гар"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["га́ра"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["га́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["гарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["гарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["га́ру"]
         }
       }
     },
@@ -5392,6 +5689,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["маргишо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hирга́шти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hирга́шта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hирга́шт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hирги́ш"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hирги́ша"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hирга́шну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hиргаште́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hиргаште́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hирги́шу"]
         }
       }
     },
@@ -5411,6 +5735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["нимцао́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["нимце́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["нимце́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["нимце́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["нимца́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["нимцеа́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["нимце́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["нимцете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["нимцете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["нимцеу́"]
         }
       }
     },
@@ -5430,6 +5781,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["хасеро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хаса́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хаса́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хаса́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хаса́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хасра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хаса́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хасарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хасарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хасру́"]
         }
       }
     },
@@ -5449,6 +5827,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["шоало́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шаа́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шаа́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шаа́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шаа́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шаала́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шаа́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шеалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шеалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шаалу́"]
         }
       }
     },
@@ -5468,6 +5873,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["оно́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ани́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ани́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ани́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ана́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["анта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ани́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["аните́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["аните́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ану́"]
         }
       }
     },
@@ -5487,6 +5919,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мевино́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hева́нти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hева́нта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hева́нт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hеви́н"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hеви́на"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hева́нну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hаванте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hаванте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hеви́ну"]
         }
       }
     },
@@ -5510,6 +5969,30 @@
         "past-first-person-singular": {
           "pronunciations": ["иха́рти"],
           "gloss": "я опоздал / опоздала"
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["иха́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["иха́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ихе́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ихара́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["иха́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ихарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ихарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ихару́"]
         }
       }
     },
@@ -5529,6 +6012,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["омдо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ама́дети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ама́дета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ама́дет"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ама́д"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["амда́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ама́дну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["амадете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["амадете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["амду́"]
         }
       }
     },
@@ -5548,6 +6058,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["йошво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["яша́вти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["яша́вта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["яша́вт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["яша́в"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["яшва́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["яша́вну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["йешавте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["йешавте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["яшву́"]
         }
       }
     },
@@ -5567,6 +6104,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["меримо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hера́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hера́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hера́мт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hери́м"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hери́ма"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hера́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hарамте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hарамте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hери́му"]
         }
       }
     },
@@ -5586,6 +6150,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["метайло́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["тия́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["тия́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["тия́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["тийе́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["тийла́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["тия́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["тиялте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["тиялте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["тийлу́"]
         }
       }
     },
@@ -5614,6 +6205,24 @@
         },
         "past-3-plural": {
           "pronunciations": ["нольду́"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["нола́дети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["нола́дета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["нола́дет"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["нола́дну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ноладете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ноладете́н"]
         }
       }
     },
@@ -5660,6 +6269,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["бао́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ба́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ба́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["бат"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ба"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ба́а"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ба́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["бате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["бате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ба́у"]
         }
       }
     },
@@ -5679,6 +6315,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["нихнасо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["нихна́сти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["нихна́ста"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["нихна́ст"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["нихна́с"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["нихнеса́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["нихна́сну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["нихнасте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["нихнасте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["нихнесу́"]
         }
       }
     },
@@ -5698,6 +6361,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["йоцо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["яца́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["яца́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["яца́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["яца́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["яца́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["яца́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["йецате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["йецате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["яцу́"]
         }
       }
     },
@@ -5717,6 +6407,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["роо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["раи́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["раи́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["раи́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["раа́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["раата́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["раи́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["реите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["реите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["рау́"]
         }
       }
     },
@@ -5736,6 +6453,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["рацо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ра́цти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ра́цта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["рацт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["рац"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ра́ца"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ра́цну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["рацте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["рацте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ра́цу"]
         }
       }
     },
@@ -5755,6 +6499,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["роцо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["раци́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["раци́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["раци́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["раца́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["рацта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["раци́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["реците́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["реците́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["рацу́"]
         }
       }
     },
@@ -5774,6 +6545,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["коно́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["кани́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["кани́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["кани́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["кана́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["канта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["кани́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["кните́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["кните́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["кану́"]
         }
       }
     },
@@ -5793,6 +6591,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["охло́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["аха́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["аха́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["аха́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["аха́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ахла́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["аха́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ахалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ахалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ахлу́"]
         }
       }
     },
@@ -5812,6 +6637,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["шото́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шати́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шати́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шати́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шата́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шатета́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шати́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["штите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["штите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шату́"]
         }
       }
     },
@@ -5831,6 +6683,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["месахако́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["сиха́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["сиха́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["сиха́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["сихе́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["сихака́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["сиха́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["сихакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["сихакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["сихаку́"]
         }
       }
     },
@@ -5850,6 +6729,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["бодко́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["бада́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["бада́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["бада́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["бада́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["бадка́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["бада́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["бдакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["бдакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["бадку́"]
         }
       }
     },
@@ -5869,6 +6775,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["нохехо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["наха́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["наха́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["наха́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["наха́х"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["нахха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["наха́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["нехахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["нехахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["нахху́"]
         }
       }
     },
@@ -5888,6 +6821,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["машлимо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hишла́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hишла́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hишла́мт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hишли́м"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hишли́ма"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hишла́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hишламте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hишламте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hишли́му"]
         }
       }
     },
@@ -5907,6 +6867,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["метапло́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["типа́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["типа́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["типа́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["типе́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["типла́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["типа́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["типалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["типалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["типлу́"]
         }
       }
     },
@@ -5926,6 +6913,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["нишъаро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ниша́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ниша́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ниша́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ниша́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["нишара́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ниша́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["нишарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["нишарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["нишару́"]
         }
       }
     },
@@ -5945,6 +6959,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["шомъо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шама́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шама́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шама́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шама́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шама́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шама́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шмаате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шмаате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шаму́"]
         }
       }
     },
@@ -5964,6 +7005,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мехако́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хики́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хики́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хики́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хика́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хикта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хики́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хиките́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хиките́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хику́"]
         }
       }
     },
@@ -5983,6 +7051,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["макиро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hика́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hика́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hика́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hики́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hики́ра"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hика́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hикарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hикарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hики́ру"]
         }
       }
     },
@@ -6002,6 +7097,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["бохо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["бахи́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["бахи́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["бахи́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["баха́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["бахта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["бахи́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["бхите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["бхите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["баху́"]
         }
       }
     },
@@ -6021,6 +7143,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["домо́т ле-"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["дами́ти ле-"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["дами́та ле-"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["дами́т ле-"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["дама́ ле-"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["дамта́ ле-"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["дами́ну ле-"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["дмите́м ле-"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["дмите́н ле-"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["даму́ ле-"]
         }
       }
     },
@@ -6045,6 +7194,33 @@
         "future-1-singular": {
           "pronunciations": ["аги́а"],
           "gloss": "я прибуду, я доберусь"
+        },
+        "past-1-singular": {
+          "pronunciations": ["hига́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hига́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hига́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hиги́а"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hиги́а"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hига́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hигаате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hигаате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hиги́у"]
         }
       }
     },
@@ -7352,6 +8528,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["масбиро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hисба́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hисба́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hисба́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hисби́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hисби́ра"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hисба́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hисбарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hисбарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hисби́ру"]
         }
       }
     },
@@ -7378,6 +8581,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["месапро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["сипа́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["сипа́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["сипа́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["сипе́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["сипра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["сипа́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["сипарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["сипарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["сипру́"]
         }
       }
     },
@@ -7397,6 +8627,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["метааро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["теа́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["теа́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["теа́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["теэ́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["теара́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["теа́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["теарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["теарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["теару́"]
         }
       }
     },
@@ -7432,6 +8689,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мевало́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["били́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["били́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["били́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["била́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["билта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["били́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["билите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["билите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["билу́"]
         }
       }
     },
@@ -7451,6 +8735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мицтааро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hицтаа́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hицтаа́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hицтаа́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hицтаэ́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hицтаара́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hицтаа́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hицтаарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hицтаарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hицтаару́"]
         }
       }
     },
@@ -7510,6 +8821,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["нахо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["на́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["на́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["нахт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["нах"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["на́ха"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["на́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["нахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["нахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["на́ху"]
         }
       }
     },
@@ -7600,6 +8938,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["матхило́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hитха́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hитха́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hитха́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hитхи́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hитхи́ла"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hитха́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hитхалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hитхалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hитхи́лу"]
         }
       }
     },
@@ -7642,6 +9007,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["митпано́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hитпане́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hитпане́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hитпане́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hитпана́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hитпанта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hитпане́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hитпанете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hитпанете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hитпану́"]
         }
       }
     },
@@ -7701,6 +9093,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["коаво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["каа́вти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["каа́вта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["каа́вт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["каа́в"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["каава́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["каа́вну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["кеавте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["кеавте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["кааву́"]
         }
       }
     },
@@ -8077,6 +9496,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["йехоло́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["яхо́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["яхо́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["яхо́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["яхо́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["яхла́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["яхо́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["йехолте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["йехолте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["яхлу́"]
         }
       }
     },
@@ -8106,6 +9552,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["хозро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хаза́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хаза́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хаза́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хаза́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хазра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хаза́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хазарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хазарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хазру́"]
         }
       }
     },
@@ -8125,6 +9598,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мекаво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["киви́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["киви́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["киви́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["кива́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["кивта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["киви́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["кивите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["кивите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["киву́"]
         }
       }
     },
@@ -8144,6 +9644,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["шаво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ша́вти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ша́вта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шавт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шав"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ша́ва"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ша́вну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шавте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шавте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ша́ву"]
         }
       }
     },
@@ -8163,6 +9690,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["миштано́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hиштане́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hиштане́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hиштане́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hиштана́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hиштанта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hиштане́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hиштанете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hиштанете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hиштану́"]
         }
       }
     },
@@ -8326,6 +9880,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мевакшо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["бика́шти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["бика́шта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["бика́шт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["бике́ш"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["бикша́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["бика́шну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["бикаште́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["бикаште́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["бикшу́"]
         }
       }
     },
@@ -8381,6 +9962,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мешальмо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шила́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шила́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шила́мт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шиле́м"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шилма́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шила́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шиламте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шиламте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шилму́"]
         }
       }
     },
@@ -8400,6 +10008,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["оло́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["али́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["али́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["али́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ала́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["алта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["али́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["алите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["алите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["алу́"]
         }
       }
     },
@@ -8446,6 +10081,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["озро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["аза́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["аза́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["аза́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["аза́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["азра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["аза́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["азарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["азарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["азру́"]
         }
       }
     },
@@ -8472,6 +10134,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["моцъо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["маца́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["маца́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["маца́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["маца́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["маца́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["маца́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["мецате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["мецате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["мацу́"]
         }
       }
     },
@@ -8583,6 +10272,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мохако́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["маха́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["маха́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["маха́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["маха́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["махака́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["маха́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["мехакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["мехакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["махаку́"]
         }
       }
     },
@@ -8663,6 +10379,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["хошво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хаша́вти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хаша́вта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хаша́вт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хаша́в"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хашва́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хаша́вну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хашавте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хашавте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хашву́"]
         }
       }
     },
@@ -8682,6 +10425,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["цодко́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["цада́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["цада́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["цада́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["цада́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["цадка́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["цада́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["цдакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["цдакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["цадку́"]
         }
       }
     },
@@ -8827,6 +10597,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["осо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["аси́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["аси́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["аси́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["аса́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["аста́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["аси́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["асите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["асите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["асу́"]
         }
       }
     },
@@ -8862,6 +10659,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["хайо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хайи́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хайи́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хайи́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хай"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хайта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хайи́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хейите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хейите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хаю́"]
         }
       }
     },
@@ -8911,6 +10735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["шольхо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шала́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шала́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шала́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шала́х"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шалха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шала́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шлахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шлахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шалху́"]
         }
       }
     },
@@ -8987,6 +10838,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["митпалело́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hитпала́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hитпала́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hитпала́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hитпале́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hитпалела́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hитпала́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hитпалалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hитпалалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hитпалелу́"]
         }
       }
     },
@@ -9320,6 +11198,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["цохако́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["цаха́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["цаха́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["цаха́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["цаха́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["цахака́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["цаха́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["цхакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["цхакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["цахаку́"]
         }
       }
     },
@@ -9369,6 +11274,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["маскимо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hиска́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hиска́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hиска́мт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hиски́м"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hиски́ма"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hиска́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hискамте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hискамте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hиски́му"]
         }
       }
     },
@@ -9422,6 +11354,33 @@
         "future-3fs": {
           "pronunciations": ["таги́д"],
           "gloss": "она скажет"
+        },
+        "past-1-singular": {
+          "pronunciations": ["hига́дети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hига́дета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hига́дет"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hиги́д"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hиги́да"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hига́дну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hигадете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hигадете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hиги́ду"]
         }
       }
     },
@@ -9587,6 +11546,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["метаргело́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["тирга́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["тирга́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["тирга́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["тирге́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["тиргела́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["тирга́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["тиргалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["тиргалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["тиргелу́"]
         }
       }
     },
@@ -9836,6 +11822,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["маадифо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hеэда́фти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hеэда́фта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hеэда́фт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hеэди́ф"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hеэди́фа"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hеэда́фну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hеэдафте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hеэдафте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hеэди́фу"]
         }
       }
     },
@@ -9939,6 +11952,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мамшихо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hимша́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hимша́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hимша́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hимши́х"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hимши́ха"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hимша́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hимшахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hимшахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hимши́ху"]
         }
       }
     },
@@ -10057,6 +12097,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мехино́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hеха́нти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hеха́нта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hеха́нт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hехи́н"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hехи́на"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hеха́нну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hаханте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hаханте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hехи́ну"]
         }
       }
     },
@@ -10076,6 +12143,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["камо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ка́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ка́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["камт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["кам"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ка́ма"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ка́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["камте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["камте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ка́му"]
         }
       }
     },
@@ -10105,6 +12199,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["митлабшо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hитлаба́шти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hитлаба́шта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hитлаба́шт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hитлабе́ш"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hитлабша́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hитлаба́шну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hитлабаште́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hитлабаште́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hитлабшу́"]
         }
       }
     },
@@ -10124,6 +12245,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["митрахацо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hитраха́цти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hитраха́цта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hитраха́цт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hитрахе́ц"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hитрахаца́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hитраха́цну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hитрахацте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hитрахацте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hитрахацу́"]
         }
       }
     },
@@ -10159,6 +12307,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["йешено́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["яша́нти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["яша́нта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["яша́нт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["яша́н"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["яшна́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["яша́нну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["йешанте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["йешанте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["яшну́"]
         }
       }
     },
@@ -10188,6 +12363,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мемалъо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["миле́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["миле́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["миле́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["миле́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["мила́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["миле́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["милете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["милете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["милу́"]
         }
       }
     },
@@ -10220,6 +12422,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["меламдо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["лима́дети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["лима́дета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["лима́дет"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["лиме́д"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["лимда́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["лима́дну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["лимадете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["лимадете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["лимду́"]
         }
       }
     },
@@ -10239,6 +12468,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мецахцехо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["цихца́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["цихца́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["цихца́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["цихце́ах"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["цихцеха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["цихца́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["цихцахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["цихцахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["цихцеху́"]
         }
       }
     },
@@ -10258,6 +12514,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["миткальхо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hиткала́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hиткала́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hиткала́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hиткале́ах"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hиткалха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hиткала́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hиткалахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hиткалахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hиткалху́"]
         }
       }
     },
@@ -10287,6 +12570,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["йордо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["яра́дети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["яра́дета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["яра́дет"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["яра́д"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ярда́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["яра́дну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["йерадете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["йерадете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ярду́"]
         }
       }
     },
@@ -10383,6 +12693,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мекабло́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["киба́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["киба́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["киба́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["кибе́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["кибла́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["киба́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["кибалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["кибалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["киблу́"]
         }
       }
     },
@@ -10409,6 +12746,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["сохо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шахи́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шахи́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шахи́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шаха́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шахата́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шахи́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шхите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шхите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шаху́"]
         }
       }
     },
@@ -10448,6 +12812,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["согро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["сага́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["сага́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["сага́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["сага́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["сагра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["сага́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["сгарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["сгарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["сагру́"]
         }
       }
     },
@@ -10467,6 +12858,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["потхо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["пата́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["пата́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["пата́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["пата́х"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["патха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["пата́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["птахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["птахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["патху́"]
         }
       }
     },
@@ -10569,6 +12987,30 @@
         "past-3-plural": {
           "pronunciations": ["hехли́ту"],
           "gloss": "они решили"
+        },
+        "past-1-singular": {
+          "pronunciations": ["hехла́тети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hехла́тета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hехла́тет"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hехли́т"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hехли́та"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hехла́тну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hехлатете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hехлатете́н"]
         }
       }
     },
@@ -10624,6 +13066,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["менацхо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ница́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ница́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ница́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["нице́ах"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ницха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ница́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ницахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ницахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ницху́"]
         }
       }
     },
@@ -10643,6 +13112,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["менако́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ники́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ники́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ники́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ника́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["никта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ники́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["никите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["никите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["нику́"]
         }
       }
     },
@@ -10662,6 +13158,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["долько́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["дала́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["дала́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["дала́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["дала́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["далка́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["дала́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["длакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["длакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["далку́"]
         }
       }
     },
@@ -10728,6 +13251,33 @@
       "forms": {
         "infinitive": {
           "pronunciations": ["лиhйо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hайи́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hайи́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hайи́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hая́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hайта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hайи́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hейите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hейите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hаю́"]
         }
       }
     },
@@ -10754,6 +13304,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["доаго́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["даа́гти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["даа́гта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["даа́гт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["даа́г"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["даага́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["даа́гну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["деагте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["деагте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["даагу́"]
         }
       }
     },
@@ -10773,6 +13350,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["миткашро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hиткаша́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hиткаша́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hиткаша́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hиткаше́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hиткашра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hиткаша́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hиткашарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hиткашарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hиткашру́"]
         }
       }
     },
@@ -10828,6 +13432,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["митгаагъо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hитгаага́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hитгаага́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hитгаага́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hитгааге́а"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hитгаага́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hитгаага́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hитгаагаате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hитгаагаате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hитгаагу́"]
         }
       }
     },
@@ -10867,6 +13498,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мехапсо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хипа́сти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хипа́ста"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хипа́ст"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хипе́с"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хипса́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хипа́сну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хипасте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хипасте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хипсу́"]
         }
       }
     },
@@ -11016,6 +13674,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["гомро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["гама́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["гама́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["гама́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["гама́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["гамра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["гама́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["гмарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["гмарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["гамру́"]
         }
       }
     },
@@ -11176,6 +13861,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мецальцело́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["цилца́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["цилца́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["цилца́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["цилце́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["цилцела́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["цилца́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["цилцалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["цилцалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["цилцелу́"]
         }
       }
     },
@@ -11212,6 +13924,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["месамсо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["сима́сти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["сима́ста"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["сима́ст"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["симе́с"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["симса́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["сима́сну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["симасте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["симасте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["симсу́"]
         }
       }
     },
@@ -11231,6 +13970,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ковъо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["кава́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["кава́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["кава́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["кава́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["кава́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["кава́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["кваате́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["кваате́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["каву́"]
         }
       }
     },
@@ -11326,6 +14092,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["цоако́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["цаа́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["цаа́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["цаа́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["цаа́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["цаака́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["цаа́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["цеакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["цеакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["цааку́"]
         }
       }
     },
@@ -11368,6 +14161,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мазмино́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hизма́нти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hизма́нта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hизма́нт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hизми́н"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hизми́на"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hизма́нну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hизманте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hизманте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hизми́ну"]
         }
       }
     },
@@ -11616,6 +14436,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["тасо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["та́сти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["та́ста"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["таст"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["тас"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["та́са"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["та́сну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["тасте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["тасте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["та́су"]
         }
       }
     },
@@ -11698,6 +14545,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мевакро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["бика́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["бика́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["бика́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["бике́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["бикра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["бика́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["бикарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["бикарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["бикру́"]
         }
       }
     },
@@ -11724,6 +14598,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ноhаго́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["наhа́гти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["наhа́гта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["наhа́гт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["наhа́г"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["наhага́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["наhа́гну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["неhагте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["неhагте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["наhагу́"]
         }
       }
     },
@@ -11789,6 +14690,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["локхо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["лака́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["лака́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["лака́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["лака́х"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["лакха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["лака́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["лекахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["лекахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["лакху́"]
         }
       }
     },
@@ -11815,6 +14743,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мевашло́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["биша́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["биша́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["биша́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["бише́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["бишла́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["биша́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["бишалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["бишалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["бишлу́"]
         }
       }
     },
@@ -11834,6 +14789,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["погшо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["пага́шти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["пага́шта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["пага́шт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["пага́ш"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["пагша́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["пага́шну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["пгаште́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["пгаште́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["пагшу́"]
         }
       }
     },
@@ -11960,6 +14942,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мадлико́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hидла́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hидла́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hидла́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hидли́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hидли́ка"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hидла́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hидлакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hидлакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hидли́ку"]
         }
       }
     },
@@ -11979,6 +14988,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мехабо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["киби́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["киби́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["киби́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["киба́"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["кибта́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["киби́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["кибите́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["кибите́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["кибу́"]
         }
       }
     },
@@ -12334,6 +15370,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["шаро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ша́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ша́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шарт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шар"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ша́ра"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ша́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ша́ру"]
         }
       }
     },
@@ -12364,6 +15427,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мехабко́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хиба́кти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хиба́кта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хиба́кт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хибе́к"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хибка́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хиба́кну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хибакте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хибакте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хибку́"]
         }
       }
     },
@@ -12393,6 +15483,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["коасо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["каа́сти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["каа́ста"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["каа́ст"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["каа́с"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["кааса́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["каа́сну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["кеасте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["кеасте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["каасу́"]
         }
       }
     },
@@ -12433,6 +15550,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["месадро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["сида́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["сида́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["сида́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["сиде́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["сидра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["сида́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["сидарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["сидарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["сидру́"]
         }
       }
     },
@@ -12452,6 +15596,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["шотфо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шата́фти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шата́фта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шата́фт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шата́ф"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шатфа́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шата́фну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["штафте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["штафте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шатфу́"]
         }
       }
     },
@@ -12471,6 +15642,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["хосхо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хаса́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хаса́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хаса́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хаса́х"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хасха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хаса́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хасахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хасахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хасху́"]
         }
       }
     },
@@ -12511,6 +15709,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["мецальмо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["цила́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["цила́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["цила́мт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["циле́м"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["цилма́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["цила́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["циламте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["циламте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["цилму́"]
         }
       }
     },
@@ -12583,6 +15808,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ловшо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["лава́шти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["лава́шта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["лава́шт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["лава́ш"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["лавша́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["лава́шну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["леваште́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["леваште́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["лавшу́"]
         }
       }
     },

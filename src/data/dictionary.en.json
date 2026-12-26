@@ -21,7 +21,7 @@
     },
     "verbs": {
       "title": "Verbs and states",
-      "note": "Present tense forms appear in masculine singular, feminine singular, masculine plural, and feminine plural order. Use the masculine plural for mixed groups. Past forms are listed separately. יש and אין do not follow this pattern."
+      "note": "Select a tense to see forms by Hebrew pronoun. The masculine plural includes mixed groups. Supplementary forms complete the conjugations. יש and אין do not follow this pattern."
     },
     "adjectives": {
       "title": "Adjectives and adverbs",
@@ -5183,6 +5183,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["lohm-DOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["lah-MAH-deh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["lah-MAH-deh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["lah-MAH-deht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["lah-MAHD"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["lahm-DAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["lah-MAHD-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["leh-mah-deh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["leh-mah-deh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["lahm-DOO"]
         }
       }
     },
@@ -5202,6 +5229,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ohv-DOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-VAH-deh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-VAH-deh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-VAH-deht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-VAHD"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahv-DAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-VAHD-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-vah-deh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-vah-deh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ahv-DOO"]
         }
       }
     },
@@ -5221,6 +5275,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["hohl-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hah-LAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hah-LAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hah-LAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hah-LAHKH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hahl-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hah-LAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hah-lahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hah-lahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hahl-KHOO"]
         }
       }
     },
@@ -5240,6 +5321,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nohs-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nah-SAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nah-SAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nah-SAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nah-SAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nahs-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nah-SAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["neh-sah-ah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["neh-sah-ah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nahs-OO"]
         }
       }
     },
@@ -5259,6 +5367,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yohd-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yah-DAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yah-DAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yah-DAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yah-DAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yahd-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yah-DAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeh-dah-ah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeh-dah-ah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yahd-OO"]
         }
       }
     },
@@ -5278,6 +5413,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["koht-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kah-TAHV-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kah-TAHV-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kah-TAHVT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kah-TAHV"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kaht-VAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kah-TAHV-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ktahv-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ktahv-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kaht-VOO"]
         }
       }
     },
@@ -5297,6 +5459,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["koh-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kah-RAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kah-RAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kah-RAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kah-RAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kahr-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kah-RAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["krah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["krah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kahr-OO"]
         }
       }
     },
@@ -5316,6 +5505,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["oh-hah-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-HAHV-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-HAHV-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-HAHVT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-HAHV"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ah-hah-VAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-HAHV-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-hahv-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-hahv-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ah-hah-VOO"]
         }
       }
     },
@@ -5335,6 +5551,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-dahb-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["dee-BAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["dee-BAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["dee-BAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["dee-BEHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["deeb-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["dee-BAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["dee-bahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["dee-bahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["deeb-ROO"]
         }
       }
     },
@@ -5354,6 +5597,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ohm-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-MAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-MAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-MAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-MAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahm-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-MAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-mahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-mahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ahm-ROO"]
         }
       }
     },
@@ -5373,6 +5643,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["gah-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["GAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["GAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["gahrt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["gahr"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["GAH-rah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["GAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["gahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["gahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["GAH-roo"]
         }
       }
     },
@@ -5392,6 +5689,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mahr-gee-SHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heer-GAHSH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heer-GAHSH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heer-GAHSHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heer-GEESH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heer-GEE-shah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heer-GAHSH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heer-gahsh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heer-gahsh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heer-GEE-shoo"]
         }
       }
     },
@@ -5411,6 +5735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["neem-tsah-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["neem-TSEH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["neem-TSEH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["neem-TSEHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["neem-TSAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["neem-tseh-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["neem-TSEH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["neem-tseh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["neem-tseh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["neem-tseh-OO"]
         }
       }
     },
@@ -5430,6 +5781,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["khah-seh-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khah-SAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khah-SAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khah-SAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["khah-SAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["khahs-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khah-SAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["khah-sahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["khah-sahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["khahs-ROO"]
         }
       }
     },
@@ -5449,6 +5827,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shoh-ah-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shah-AHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shah-AHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shah-AHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shah-AHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shah-ah-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shah-AHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sheh-ahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sheh-ahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shah-ah-LOO"]
         }
       }
     },
@@ -5468,6 +5873,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["oh-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-NEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-NEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-NEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-NAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahn-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-NEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-nee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-nee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ah-NOO"]
         }
       }
     },
@@ -5487,6 +5919,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-vee-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heh-VAHN-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heh-VAHN-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heh-VAHNT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heh-VEEN"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heh-VEE-nah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heh-VAHN-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hah-vahn-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hah-vahn-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heh-VEE-noo"]
         }
       }
     },
@@ -5510,6 +5969,30 @@
         "past-first-person-singular": {
           "pronunciations": ["ee-KHAHR-tee"],
           "gloss": "I was late"
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ee-KHAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ee-KHAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ee-KHEHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ee-khah-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ee-KHAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ee-khahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ee-khahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ee-khah-ROO"]
         }
       }
     },
@@ -5529,6 +6012,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ohm-DOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-MAH-deh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-MAH-deh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-MAH-deht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-MAHD"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahm-DAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-MAHD-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-mah-deh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-mah-deh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ahm-DOO"]
         }
       }
     },
@@ -5548,6 +6058,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yohsh-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yah-SHAHV-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yah-SHAHV-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yah-SHAHVT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yah-SHAHV"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yahsh-VAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yah-SHAHV-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeh-shahv-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeh-shahv-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yahsh-VOO"]
         }
       }
     },
@@ -5567,6 +6104,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-ree-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heh-RAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heh-RAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heh-RAHMT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heh-REEM"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heh-REE-mah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heh-RAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hah-rahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hah-rahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heh-REE-moo"]
         }
       }
     },
@@ -5586,6 +6150,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-teye-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tee-YAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tee-YAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tee-YAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tee-YEHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["teey-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tee-YAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tee-yahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tee-yahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["teey-LOO"]
         }
       }
     },
@@ -5614,6 +6205,24 @@
         },
         "past-3-plural": {
           "pronunciations": ["nohl-DOO"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["noh-LAH-deh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["noh-LAH-deh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["noh-LAH-deht"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["noh-LAHD-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["noh-lah-deh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["noh-lah-deh-TEHN"]
         }
       }
     },
@@ -5660,6 +6269,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["bah-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["BAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["BAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["baht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bah"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["BAH-ah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["BAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["BAH-oo"]
         }
       }
     },
@@ -5679,6 +6315,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["neekh-nah-SOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["neekh-NAHS-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["neekh-NAHS-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["neekh-NAHST"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["neekh-NAHS"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["neekh-neh-SAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["neekh-NAHS-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["neekh-nahs-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["neekh-nahs-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["neekh-neh-SOO"]
         }
       }
     },
@@ -5698,6 +6361,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yoh-TSOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yah-TSAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yah-TSAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yah-TSAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yah-TSAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yahts-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yah-TSAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeh-tsah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeh-tsah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yahts-OO"]
         }
       }
     },
@@ -5717,6 +6407,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["roh-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["rah-EE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["rah-EE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["rah-EET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["rah-AH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["rah-ah-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["rah-EE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["reh-ee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["reh-ee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["rah-OO"]
         }
       }
     },
@@ -5736,6 +6453,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["rah-TSOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["RAHTS-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["RAHTS-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["rahtst"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["rahts"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["RAH-tsah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["RAHTS-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["rahts-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["rahts-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["RAH-tsoo"]
         }
       }
     },
@@ -5755,6 +6499,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["roh-TSOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["rah-TSEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["rah-TSEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["rah-TSEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["rah-TSAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["rahts-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["rah-TSEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["reh-tsee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["reh-tsee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["rah-TSOO"]
         }
       }
     },
@@ -5774,6 +6545,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["koh-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kah-NEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kah-NEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kah-NEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kah-NAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kahn-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kah-NEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["knee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["knee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kah-NOO"]
         }
       }
     },
@@ -5793,6 +6591,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ohkh-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-KHAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-KHAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-KHAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-KHAHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahkh-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-KHAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-khahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-khahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ahkh-LOO"]
         }
       }
     },
@@ -5812,6 +6637,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shoh-TOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shah-TEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shah-TEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shah-TEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shah-TAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shah-teh-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shah-TEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shtee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shtee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shah-TOO"]
         }
       }
     },
@@ -5831,6 +6683,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-sah-khah-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["see-KHAHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["see-KHAHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["see-KHAHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["see-KHEHK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["see-khah-KAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["see-KHAHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["see-khahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["see-khahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["see-khah-KOO"]
         }
       }
     },
@@ -5850,6 +6729,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["bohd-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bah-DAHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bah-DAHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bah-DAHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bah-DAHK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["bahd-KAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bah-DAHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bdahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bdahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["bahd-KOO"]
         }
       }
     },
@@ -5869,6 +6775,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["noh-kheh-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nah-KHAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nah-KHAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nah-KHAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nah-KHAHKH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nahkh-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nah-KHAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["neh-khahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["neh-khahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nahkh-KHOO"]
         }
       }
     },
@@ -5888,6 +6821,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mahsh-lee-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heesh-LAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heesh-LAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heesh-LAHMT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heesh-LEEM"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heesh-LEE-mah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heesh-LAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heesh-lahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heesh-lahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heesh-LEE-moo"]
         }
       }
     },
@@ -5907,6 +6867,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-tahp-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tee-PAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tee-PAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tee-PAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tee-PEHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["teep-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tee-PAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tee-pahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tee-pahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["teep-LOO"]
         }
       }
     },
@@ -5926,6 +6913,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["neesh-ah-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["neesh-AHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["neesh-AHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["neesh-AHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["neesh-AHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["neesh-ah-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["neesh-AHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["neesh-ahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["neesh-ahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["neesh-ah-ROO"]
         }
       }
     },
@@ -5945,6 +6959,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shohm-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shah-MAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shah-MAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shah-MAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shah-MAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shahm-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shah-MAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shmah-ah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shmah-ah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shahm-OO"]
         }
       }
     },
@@ -5964,6 +7005,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-khah-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khee-KEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khee-KEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khee-KEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["khee-KAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kheek-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khee-KEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["khee-kee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["khee-kee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["khee-KOO"]
         }
       }
     },
@@ -5983,6 +7051,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mah-kee-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hee-KAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hee-KAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hee-KAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hee-KEER"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hee-KEE-rah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hee-KAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hee-kahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hee-kahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hee-KEE-roo"]
         }
       }
     },
@@ -6002,6 +7097,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["boh-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bah-KHEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bah-KHEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bah-KHEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bah-KHAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["bahkh-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bah-KHEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bkhee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bkhee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["bah-KHOO"]
         }
       }
     },
@@ -6021,6 +7143,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["doh-MOHT leh-"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["dah-MEE-tee leh-"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["dah-MEE-tah leh-"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["dah-MEET leh-"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["dah-MAH leh-"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["dahm-TAH leh-"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["dah-MEE-noo leh-"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["dmee-TEHM leh-"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["dmee-TEHN leh-"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["dah-MOO leh-"]
         }
       }
     },
@@ -6045,6 +7194,33 @@
         "future-1-singular": {
           "pronunciations": ["ah-GEE-ah"],
           "gloss": "I’ll arrive, I’ll get there"
+        },
+        "past-1-singular": {
+          "pronunciations": ["hee-GAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hee-GAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hee-GAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hee-GEE-ah"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hee-GEE-ah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hee-GAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hee-gah-ah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hee-gah-ah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hee-GEE-oo"]
         }
       }
     },
@@ -7352,6 +8528,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mahs-bee-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hees-BAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hees-BAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hees-BAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hees-BEER"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hees-BEE-rah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hees-BAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hees-bahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hees-bahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hees-BEE-roo"]
         }
       }
     },
@@ -7378,6 +8581,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-sahp-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["see-PAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["see-PAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["see-PAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["see-PEHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["seep-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["see-PAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["see-pahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["see-pahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["seep-ROO"]
         }
       }
     },
@@ -7397,6 +8627,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-tah-ah-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["teh-AHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["teh-AHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["teh-AHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["teh-EHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["teh-ah-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["teh-AHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["teh-ahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["teh-ahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["teh-ah-ROO"]
         }
       }
     },
@@ -7432,6 +8689,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-vah-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bee-LEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bee-LEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bee-LEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bee-LAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["beel-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bee-LEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bee-lee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bee-lee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["bee-LOO"]
         }
       }
     },
@@ -7451,6 +8735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meets-tah-ah-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heets-tah-AHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heets-tah-AHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heets-tah-AHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heets-tah-EHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heets-tah-ah-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heets-tah-AHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heets-tah-ahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heets-tah-ahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heets-tah-ah-ROO"]
         }
       }
     },
@@ -7510,6 +8821,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nah-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["NAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["NAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nahkht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nahkh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["NAH-khah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["NAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["NAH-khoo"]
         }
       }
     },
@@ -7600,6 +8938,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["maht-khee-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-KHAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-KHAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-KHAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-KHEEL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-KHEE-lah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-KHAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-khahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-khahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-KHEE-loo"]
         }
       }
     },
@@ -7642,6 +9007,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meet-pah-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-pah-NEH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-pah-NEH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-pah-NEHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-pah-NAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-pahn-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-pah-NEH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-pah-neh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-pah-neh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-pah-NOO"]
         }
       }
     },
@@ -7701,6 +9093,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["koh-ah-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kah-AHV-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kah-AHV-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kah-AHVT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kah-AHV"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kah-ah-VAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kah-AHV-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["keh-ahv-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["keh-ahv-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kah-ah-VOO"]
         }
       }
     },
@@ -8077,6 +9496,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yeh-khoh-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yah-KHOHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yah-KHOHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yah-KHOHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yah-KHOHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yahkh-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yah-KHOHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeh-khohl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeh-khohl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yahkh-LOO"]
         }
       }
     },
@@ -8106,6 +9552,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["khohz-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khah-ZAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khah-ZAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khah-ZAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["khah-ZAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["khahz-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khah-ZAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["khah-zahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["khah-zahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["khahz-ROO"]
         }
       }
     },
@@ -8125,6 +9598,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-kah-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kee-VEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kee-VEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kee-VEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kee-VAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["keev-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kee-VEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kee-vee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kee-vee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kee-VOO"]
         }
       }
     },
@@ -8144,6 +9644,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shah-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["SHAHV-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["SHAHV-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shahvt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shahv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["SHAH-vah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["SHAHV-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shahv-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shahv-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["SHAH-voo"]
         }
       }
     },
@@ -8163,6 +9690,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meesh-tah-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heesh-tah-NEH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heesh-tah-NEH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heesh-tah-NEHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heesh-tah-NAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heesh-tahn-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heesh-tah-NEH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heesh-tah-neh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heesh-tah-neh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heesh-tah-NOO"]
         }
       }
     },
@@ -8326,6 +9880,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-vahk-SHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bee-KAHSH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bee-KAHSH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bee-KAHSHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bee-KEHSH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["beek-SHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bee-KAHSH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bee-kahsh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bee-kahsh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["beek-SHOO"]
         }
       }
     },
@@ -8381,6 +9962,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-shahl-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shee-LAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shee-LAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shee-LAHMT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shee-LEHM"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sheel-MAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shee-LAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shee-lahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shee-lahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sheel-MOO"]
         }
       }
     },
@@ -8400,6 +10008,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["oh-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-LEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-LEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-LEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-LAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahl-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-LEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-lee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-lee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ah-LOO"]
         }
       }
     },
@@ -8446,6 +10081,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ohz-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-ZAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-ZAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-ZAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-ZAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahz-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-ZAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-zahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-zahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ahz-ROO"]
         }
       }
     },
@@ -8472,6 +10134,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mohts-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["mah-TSAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["mah-TSAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["mah-TSAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["mah-TSAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["mahts-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["mah-TSAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["meh-tsah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["meh-tsah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["mahts-OO"]
         }
       }
     },
@@ -8583,6 +10272,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["moh-khah-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["mah-KHAHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["mah-KHAHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["mah-KHAHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["mah-KHAHK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["mah-khah-KAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["mah-KHAHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["meh-khahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["meh-khahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["mah-khah-KOO"]
         }
       }
     },
@@ -8663,6 +10379,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["khohsh-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khah-SHAHV-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khah-SHAHV-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khah-SHAHVT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["khah-SHAHV"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["khahsh-VAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khah-SHAHV-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["khah-shahv-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["khah-shahv-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["khahsh-VOO"]
         }
       }
     },
@@ -8682,6 +10425,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["tsohd-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tsah-DAHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tsah-DAHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tsah-DAHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tsah-DAHK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tsahd-KAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tsah-DAHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tsdahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tsdahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tsahd-KOO"]
         }
       }
     },
@@ -8827,6 +10597,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["oh-SOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-SEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-SEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-SEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-SAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahs-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-SEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-see-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-see-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ah-SOO"]
         }
       }
     },
@@ -8862,6 +10659,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["khah-YOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khah-YEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khah-YEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khah-YEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kheye"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kheye-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khah-YEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kheh-yee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kheh-yee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["khah-YOO"]
         }
       }
     },
@@ -8911,6 +10735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shohl-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shah-LAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shah-LAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shah-LAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shah-LAHKH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shahl-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shah-LAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shlahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shlahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shahl-KHOO"]
         }
       }
     },
@@ -8987,6 +10838,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meet-pah-leh-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-pah-LAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-pah-LAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-pah-LAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-pah-LEHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-pah-leh-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-pah-LAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-pah-lahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-pah-lahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-pah-leh-LOO"]
         }
       }
     },
@@ -9320,6 +11198,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["tsoh-khah-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tsah-KHAHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tsah-KHAHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tsah-KHAHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tsah-KHAHK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tsah-khah-KAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tsah-KHAHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tskhahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tskhahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tsah-khah-KOO"]
         }
       }
     },
@@ -9369,6 +11274,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mahs-kee-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hees-KAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hees-KAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hees-KAHMT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hees-KEEM"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hees-KEE-mah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hees-KAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hees-kahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hees-kahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hees-KEE-moo"]
         }
       }
     },
@@ -9422,6 +11354,33 @@
         "future-3fs": {
           "pronunciations": ["tah-GEED"],
           "gloss": "she’ll say"
+        },
+        "past-1-singular": {
+          "pronunciations": ["hee-GAH-deh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hee-GAH-deh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hee-GAH-deht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hee-GEED"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hee-GEE-dah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hee-GAHD-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hee-gah-deh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hee-gah-deh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hee-GEE-doo"]
         }
       }
     },
@@ -9587,6 +11546,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-tahr-geh-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["teer-GAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["teer-GAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["teer-GAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["teer-GEHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["teer-geh-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["teer-GAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["teer-gahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["teer-gahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["teer-geh-LOO"]
         }
       }
     },
@@ -9836,6 +11822,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mah-ah-dee-FOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heh-eh-DAHF-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heh-eh-DAHF-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heh-eh-DAHFT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heh-eh-DEEF"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heh-eh-DEE-fah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heh-eh-DAHF-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heh-eh-dahf-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heh-eh-dahf-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heh-eh-DEE-foo"]
         }
       }
     },
@@ -9939,6 +11952,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mahm-shee-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heem-SHAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heem-SHAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heem-SHAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heem-SHEEKH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heem-SHEE-khah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heem-SHAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heem-shahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heem-shahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heem-SHEE-khoo"]
         }
       }
     },
@@ -10057,6 +12097,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-khee-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heh-KHAHN-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heh-KHAHN-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heh-KHAHNT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heh-KHEEN"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heh-KHEE-nah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heh-KHAHN-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hah-khahn-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hah-khahn-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heh-KHEE-noo"]
         }
       }
     },
@@ -10076,6 +12143,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["kah-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["KAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["KAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kahmt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kahm"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["KAH-mah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["KAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["KAH-moo"]
         }
       }
     },
@@ -10105,6 +12199,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meet-lahb-SHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-lah-BAHSH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-lah-BAHSH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-lah-BAHSHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-lah-BEHSH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-lahb-SHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-lah-BAHSH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-lah-bahsh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-lah-bahsh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-lahb-SHOO"]
         }
       }
     },
@@ -10124,6 +12245,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meet-rah-khah-TSOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-rah-KHAHTS-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-rah-KHAHTS-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-rah-KHAHTST"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-rah-KHEHTS"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-rah-khah-TSAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-rah-KHAHTS-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-rah-khahts-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-rah-khahts-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-rah-khah-TSOO"]
         }
       }
     },
@@ -10159,6 +12307,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yeh-sheh-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yah-SHAHN-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yah-SHAHN-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yah-SHAHNT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yah-SHAHN"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yahsh-NAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yah-SHAHN-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeh-shahn-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeh-shahn-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yahsh-NOO"]
         }
       }
     },
@@ -10188,6 +12363,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-mahl-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["mee-LEH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["mee-LEH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["mee-LEHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["mee-LEH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["meel-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["mee-LEH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["mee-leh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["mee-leh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["meel-OO"]
         }
       }
     },
@@ -10220,6 +12422,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-lahm-DOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["lee-MAH-deh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["lee-MAH-deh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["lee-MAH-deht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["lee-MEHD"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["leem-DAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["lee-MAHD-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["lee-mah-deh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["lee-mah-deh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["leem-DOO"]
         }
       }
     },
@@ -10239,6 +12468,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-tsahkh-tseh-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tseekh-TSAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tseekh-TSAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tseekh-TSAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tseekh-TSEH-ahkh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tseekh-tseh-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tseekh-TSAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tseekh-tsahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tseekh-tsahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tseekh-tseh-KHOO"]
         }
       }
     },
@@ -10258,6 +12514,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meet-kahl-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-kah-LAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-kah-LAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-kah-LAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-kah-LEH-ahkh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-kahl-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-kah-LAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-kah-lahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-kah-lahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-kahl-KHOO"]
         }
       }
     },
@@ -10287,6 +12570,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yohr-DOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yah-RAH-deh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yah-RAH-deh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yah-RAH-deht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yah-RAHD"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yahr-DAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yah-RAHD-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeh-rah-deh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeh-rah-deh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yahr-DOO"]
         }
       }
     },
@@ -10383,6 +12693,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-kahb-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kee-BAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kee-BAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kee-BAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kee-BEHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["keeb-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kee-BAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kee-bahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kee-bahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["keeb-LOO"]
         }
       }
     },
@@ -10409,6 +12746,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["soh-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shah-KHEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shah-KHEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shah-KHEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shah-KHAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shah-khah-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shah-KHEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shkhee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shkhee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shah-KHOO"]
         }
       }
     },
@@ -10448,6 +12812,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["sohg-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sah-GAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sah-GAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sah-GAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sah-GAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sahg-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sah-GAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sgahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sgahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sahg-ROO"]
         }
       }
     },
@@ -10467,6 +12858,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["poht-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["pah-TAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["pah-TAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["pah-TAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["pah-TAHKH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["paht-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["pah-TAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ptahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ptahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["paht-KHOO"]
         }
       }
     },
@@ -10569,6 +12987,30 @@
         "past-3-plural": {
           "pronunciations": ["hehkh-LEE-too"],
           "gloss": "they decided"
+        },
+        "past-1-singular": {
+          "pronunciations": ["hehkh-LAH-teh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hehkh-LAH-teh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hehkh-LAH-teht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hehkh-LEET"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hehkh-LEE-tah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hehkh-LAHT-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hehkh-lah-teh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hehkh-lah-teh-TEHN"]
         }
       }
     },
@@ -10624,6 +13066,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-nahts-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nee-TSAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nee-TSAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nee-TSAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nee-TSEH-ahkh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["neets-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nee-TSAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nee-tsahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nee-tsahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["neets-KHOO"]
         }
       }
     },
@@ -10643,6 +13112,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-nah-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nee-KEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nee-KEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nee-KEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nee-KAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["neek-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nee-KEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nee-kee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nee-kee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nee-KOO"]
         }
       }
     },
@@ -10662,6 +13158,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["dohl-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["dah-LAHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["dah-LAHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["dah-LAHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["dah-LAHK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["dahl-KAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["dah-LAHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["dlahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["dlahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["dahl-KOO"]
         }
       }
     },
@@ -10728,6 +13251,33 @@
       "forms": {
         "infinitive": {
           "pronunciations": ["leeh-YOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hah-YEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hah-YEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hah-YEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hah-YAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heye-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hah-YEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heh-yee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heh-yee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hah-YOO"]
         }
       }
     },
@@ -10754,6 +13304,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["doh-ah-GOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["dah-AHG-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["dah-AHG-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["dah-AHGT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["dah-AHG"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["dah-ah-GAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["dah-AHG-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["deh-ahg-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["deh-ahg-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["dah-ah-GOO"]
         }
       }
     },
@@ -10773,6 +13350,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meet-kahsh-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-kah-SHAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-kah-SHAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-kah-SHAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-kah-SHEHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-kahsh-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-kah-SHAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-kah-shahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-kah-shahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-kahsh-ROO"]
         }
       }
     },
@@ -10828,6 +13432,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meet-gah-ahg-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-gah-ah-GAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-gah-ah-GAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-gah-ah-GAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-gah-ah-GEH-ah"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-gah-ahg-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-gah-ah-GAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-gah-ah-gah-ah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-gah-ah-gah-ah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-gah-ahg-OO"]
         }
       }
     },
@@ -10867,6 +13498,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-khahp-SOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khee-PAHS-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khee-PAHS-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khee-PAHST"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["khee-PEHS"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kheep-SAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khee-PAHS-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["khee-pahs-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["khee-pahs-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kheep-SOO"]
         }
       }
     },
@@ -11016,6 +13674,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["gohm-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["gah-MAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["gah-MAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["gah-MAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["gah-MAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["gahm-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["gah-MAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["gmahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["gmahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["gahm-ROO"]
         }
       }
     },
@@ -11176,6 +13861,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-tsahl-tseh-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tseel-TSAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tseel-TSAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tseel-TSAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tseel-TSEHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tseel-tseh-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tseel-TSAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tseel-tsahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tseel-tsahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tseel-tseh-LOO"]
         }
       }
     },
@@ -11212,6 +13924,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-sahm-SOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["see-MAHS-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["see-MAHS-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["see-MAHST"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["see-MEHS"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["seem-SAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["see-MAHS-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["see-mahs-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["see-mahs-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["seem-SOO"]
         }
       }
     },
@@ -11231,6 +13970,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["kohv-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kah-VAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kah-VAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kah-VAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kah-VAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kahv-AH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kah-VAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kvah-ah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kvah-ah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kahv-OO"]
         }
       }
     },
@@ -11326,6 +14092,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["tsoh-ah-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tsah-AHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tsah-AHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tsah-AHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tsah-AHK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tsah-ah-KAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tsah-AHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tseh-ahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tseh-ahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tsah-ah-KOO"]
         }
       }
     },
@@ -11368,6 +14161,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mahz-mee-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heez-MAHN-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heez-MAHN-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heez-MAHNT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heez-MEEN"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heez-MEE-nah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heez-MAHN-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heez-mahn-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heez-mahn-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heez-MEE-noo"]
         }
       }
     },
@@ -11616,6 +14436,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["tah-SOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["TAHS-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["TAHS-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tahst"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tahs"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["TAH-sah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["TAHS-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tahs-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tahs-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["TAH-soo"]
         }
       }
     },
@@ -11698,6 +14545,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-vahk-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bee-KAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bee-KAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bee-KAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bee-KEHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["beek-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bee-KAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bee-kahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bee-kahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["beek-ROO"]
         }
       }
     },
@@ -11724,6 +14598,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["noh-hah-GOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nah-HAHG-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nah-HAHG-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nah-HAHGT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nah-HAHG"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nah-hah-GAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nah-HAHG-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["neh-hahg-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["neh-hahg-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nah-hah-GOO"]
         }
       }
     },
@@ -11789,6 +14690,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["lohk-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["lah-KAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["lah-KAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["lah-KAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["lah-KAHKH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["lahk-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["lah-KAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["leh-kahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["leh-kahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["lahk-KHOO"]
         }
       }
     },
@@ -11815,6 +14743,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-vahsh-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bee-SHAHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bee-SHAHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bee-SHAHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bee-SHEHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["beesh-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bee-SHAHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bee-shahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bee-shahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["beesh-LOO"]
         }
       }
     },
@@ -11834,6 +14789,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["pohg-SHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["pah-GAHSH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["pah-GAHSH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["pah-GAHSHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["pah-GAHSH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["pahg-SHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["pah-GAHSH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["pgahsh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["pgahsh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["pahg-SHOO"]
         }
       }
     },
@@ -11960,6 +14942,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mahd-lee-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heed-LAHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heed-LAHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heed-LAHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heed-LEEK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heed-LEE-kah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heed-LAHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heed-lahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heed-lahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heed-LEE-koo"]
         }
       }
     },
@@ -11979,6 +14988,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-khah-BOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kee-BEE-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kee-BEE-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kee-BEET"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kee-BAH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["keeb-TAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kee-BEE-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kee-bee-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kee-bee-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kee-BOO"]
         }
       }
     },
@@ -12334,6 +15370,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shah-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["SHAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["SHAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shahrt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shahr"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["SHAH-rah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["SHAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["SHAH-roo"]
         }
       }
     },
@@ -12364,6 +15427,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-khahb-KOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khee-BAHK-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khee-BAHK-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khee-BAHKT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["khee-BEHK"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kheeb-KAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khee-BAHK-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["khee-bahk-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["khee-bahk-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kheeb-KOO"]
         }
       }
     },
@@ -12393,6 +15483,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["koh-ah-SOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kah-AHS-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kah-AHS-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kah-AHST"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kah-AHS"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kah-ah-SAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kah-AHS-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["keh-ahs-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["keh-ahs-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kah-ah-SOO"]
         }
       }
     },
@@ -12433,6 +15550,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-sahd-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["see-DAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["see-DAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["see-DAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["see-DEHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["seed-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["see-DAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["see-dahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["see-dahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["seed-ROO"]
         }
       }
     },
@@ -12452,6 +15596,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shoht-FOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shah-TAHF-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shah-TAHF-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shah-TAHFT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shah-TAHF"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shaht-FAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shah-TAHF-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shtahf-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shtahf-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shaht-FOO"]
         }
       }
     },
@@ -12471,6 +15642,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["khohs-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khah-SAHKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khah-SAHKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khah-SAHKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["khah-SAHKH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["khahs-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khah-SAHKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["khah-sahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["khah-sahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["khahs-KHOO"]
         }
       }
     },
@@ -12511,6 +15709,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meh-tsahl-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tsee-LAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tsee-LAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tsee-LAHMT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tsee-LEHM"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tseel-MAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tsee-LAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tsee-lahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tsee-lahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tseel-MOO"]
         }
       }
     },
@@ -12583,6 +15808,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["lohv-SHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["lah-VAHSH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["lah-VAHSH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["lah-VAHSHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["lah-VAHSH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["lahv-SHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["lah-VAHSH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["leh-vahsh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["leh-vahsh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["lahv-SHOO"]
         }
       }
     },

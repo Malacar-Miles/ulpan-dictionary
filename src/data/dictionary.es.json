@@ -21,7 +21,7 @@
     },
     "verbs": {
       "title": "Verbos y estados",
-      "note": "Las formas del presente aparecen en este orden: masculino singular / femenino singular / masculino plural / femenino plural. Se han añadido las formas que faltaban para completar la conjugación. Para grupos mixtos se usa el masculino plural. Las formas del pasado se indican por separado. יש y אין no siguen este esquema de conjugación."
+      "note": "Elige un tiempo para ver las formas con los pronombres en hebreo. Para grupos mixtos se usa el masculino plural. Se han añadido las formas que faltaban para completar la conjugación. יש y אין no siguen este modelo."
     },
     "adjectives": {
       "title": "Adjetivos y adverbios",
@@ -5183,6 +5183,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["lomdót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["lamádeti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["lamádeta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["lamádet"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["lamád"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["lamdá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["lamádnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["lemadetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["lemadetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["lamdú"]
         }
       }
     },
@@ -5202,6 +5229,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ovdót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["avádeti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["avádeta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["avádet"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["avád"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["avdá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["avádnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["avadetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["avadetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["avdú"]
         }
       }
     },
@@ -5221,6 +5275,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["holchót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["haláchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["haláchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["halácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["halách"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["halchá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["haláchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["halachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["halachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["halchú"]
         }
       }
     },
@@ -5240,6 +5321,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nosót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nasáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nasáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nasát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nasá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nasá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nasánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nesaatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nesaatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nasú"]
         }
       }
     },
@@ -5259,6 +5367,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yodót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yadáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yadáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yadát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yadá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yadá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yadánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yedaatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yedaatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yadú"]
         }
       }
     },
@@ -5278,6 +5413,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["kotvót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["katávti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["katávta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["katávt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["katáv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["katvá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["katávnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ktavtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ktavtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["katvú"]
         }
       }
     },
@@ -5297,6 +5459,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["korót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["karáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["karáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["karát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kará"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kará"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["karánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kratém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kratén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["karú"]
         }
       }
     },
@@ -5316,6 +5505,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ohavót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ahávti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ahávta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ahávt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["aháv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahavá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ahávnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ahavtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ahavtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ahavú"]
         }
       }
     },
@@ -5335,6 +5551,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["medabrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["dibárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["dibárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["dibárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["dibér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["dibrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["dibárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["dibartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["dibartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["dibrú"]
         }
       }
     },
@@ -5354,6 +5597,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["omrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["amárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["amárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["amárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["amár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["amrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["amárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["amartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["amartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["amrú"]
         }
       }
     },
@@ -5373,6 +5643,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["garót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["gárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["gárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["gart"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["gar"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["gára"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["gárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["gartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["gartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["gáru"]
         }
       }
     },
@@ -5392,6 +5689,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["margishót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hirgáshti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hirgáshta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hirgásht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hirgísh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hirgísha"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hirgáshnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hirgashtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hirgashtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hirgíshu"]
         }
       }
     },
@@ -5411,6 +5735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nimzaót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nimzéti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nimzéta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nimzét"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nimzá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nimzeá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nimzénu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nimzetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nimzetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nimzeú"]
         }
       }
     },
@@ -5430,6 +5781,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["chaserót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chasárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chasárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chasárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chasár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chasrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chasárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chasartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chasartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chasrú"]
         }
       }
     },
@@ -5449,6 +5827,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shoalót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shaálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shaálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shaált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shaál"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shaalá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shaálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shealtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shealtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shaalú"]
         }
       }
     },
@@ -5468,6 +5873,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["onót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["aníti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["aníta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["anít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["aná"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["antá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["anínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["anitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["anitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["anú"]
         }
       }
     },
@@ -5487,6 +5919,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mevinót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hevánti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hevánta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hevánt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hevín"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hevína"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hevánnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["havantém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["havantén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hevínu"]
         }
       }
     },
@@ -5510,6 +5969,30 @@
         "past-first-person-singular": {
           "pronunciations": ["ichárti"],
           "gloss": "llegué tarde"
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ichárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ichárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ichér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ichará"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ichárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ichartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ichartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["icharú"]
         }
       }
     },
@@ -5529,6 +6012,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["omdót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["amádeti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["amádeta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["amádet"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["amád"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["amdá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["amádnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["amadetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["amadetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["amdú"]
         }
       }
     },
@@ -5548,6 +6058,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yoshvót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yashávti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yashávta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yashávt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yasháv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yashvá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yashávnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeshavtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeshavtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yashvú"]
         }
       }
     },
@@ -5567,6 +6104,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["merimót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["herámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["herámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["herámt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["herím"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heríma"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["herámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["haramtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["haramtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["herímu"]
         }
       }
     },
@@ -5586,6 +6150,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["metaylót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tiyálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tiyálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tiyált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tiyél"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tiylá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tiyálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tiyaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tiyaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tiylú"]
         }
       }
     },
@@ -5614,6 +6205,24 @@
         },
         "past-3-plural": {
           "pronunciations": ["noldú"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["noládeti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["noládeta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["noládet"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["noládnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["noladetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["noladetén"]
         }
       }
     },
@@ -5660,6 +6269,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["baót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["báti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["báta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bat"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ba"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["báa"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["batém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["batén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["báu"]
         }
       }
     },
@@ -5679,6 +6315,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nichnasót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nichnásti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nichnásta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nichnást"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nichnás"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nichnesá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nichnásnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nichnastém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nichnastén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nichnesú"]
         }
       }
     },
@@ -5698,6 +6361,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yozót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yazáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yazáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yazát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yazá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yazá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yazánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yezatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yezatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yazú"]
         }
       }
     },
@@ -5717,6 +6407,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["roót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["raíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["raíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["raít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["raá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["raatá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["raínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["reitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["reitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["raú"]
         }
       }
     },
@@ -5736,6 +6453,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["razót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["rázti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["rázta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["razt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["raz"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ráza"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ráznu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["raztém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["raztén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["rázu"]
         }
       }
     },
@@ -5755,6 +6499,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["rozót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["razíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["razíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["razít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["razá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["raztá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["razínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["rezitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["rezitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["razú"]
         }
       }
     },
@@ -5774,6 +6545,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["konót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kaníti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kaníta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kanít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kaná"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kantá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kanínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["knitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["knitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kanú"]
         }
       }
     },
@@ -5793,6 +6591,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["ochlót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["achálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["achálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["achált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["achál"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["achlá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["achálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["achaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["achaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["achlú"]
         }
       }
     },
@@ -5812,6 +6637,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shotót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shatíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shatíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shatít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shatá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shatetá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shatínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shtitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shtitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shatú"]
         }
       }
     },
@@ -5831,6 +6683,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mesachakót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sichákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sichákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sichákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sichék"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sichaká"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sicháknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sichaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sichaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sichakú"]
         }
       }
     },
@@ -5850,6 +6729,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["bodkót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["badákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["badákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["badákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["badák"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["badká"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["badáknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bdaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bdaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["badkú"]
         }
       }
     },
@@ -5869,6 +6775,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nochechót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nacháchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nacháchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nachácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nachách"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nachchá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nacháchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nechachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nechachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nachchú"]
         }
       }
     },
@@ -5888,6 +6821,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mashlimót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hishlámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hishlámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hishlámt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hishlím"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hishlíma"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hishlámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hishlamtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hishlamtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hishlímu"]
         }
       }
     },
@@ -5907,6 +6867,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["metaplót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tipálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tipálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tipált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tipél"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tiplá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tipálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tipaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tipaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tiplú"]
         }
       }
     },
@@ -5926,6 +6913,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nisharót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nishárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nishárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nishárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nishár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nishará"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nishárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nishartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nishartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nisharú"]
         }
       }
     },
@@ -5945,6 +6959,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shomót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shamáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shamáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shamát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shamá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shamá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shamánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shmaatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shmaatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shamú"]
         }
       }
     },
@@ -5964,6 +7005,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mechakót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chikíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chikíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chikít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chiká"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chiktá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chikínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chikitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chikitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chikú"]
         }
       }
     },
@@ -5983,6 +7051,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["makirót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hikárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hikárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hikárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hikír"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hikíra"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hikárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hikartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hikartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hikíru"]
         }
       }
     },
@@ -6002,6 +7097,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["bochót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bachíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bachíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bachít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bachá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["bachtá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bachínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bchitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bchitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["bachú"]
         }
       }
     },
@@ -6021,6 +7143,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["domót le-"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["damíti le-"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["damíta le-"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["damít le-"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["damá le-"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["damtá le-"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["damínu le-"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["dmitém le-"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["dmitén le-"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["damú le-"]
         }
       }
     },
@@ -6045,6 +7194,33 @@
         "future-1-singular": {
           "pronunciations": ["agía"],
           "gloss": "llegaré"
+        },
+        "past-1-singular": {
+          "pronunciations": ["higáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["higáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["higát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["higía"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["higía"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["higánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["higaatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["higaatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["higíu"]
         }
       }
     },
@@ -7352,6 +8528,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["masbirót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hisbárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hisbárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hisbárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hisbír"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hisbíra"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hisbárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hisbartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hisbartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hisbíru"]
         }
       }
     },
@@ -7378,6 +8581,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mesaprót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sipárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sipárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sipárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sipér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["siprá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sipárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sipartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sipartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["siprú"]
         }
       }
     },
@@ -7397,6 +8627,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["metaarót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["teárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["teárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["teárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["teér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["teará"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["teárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["teartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["teartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tearú"]
         }
       }
     },
@@ -7432,6 +8689,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mevalót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bilíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bilíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bilít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bilá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["biltá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bilínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bilitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bilitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["bilú"]
         }
       }
     },
@@ -7451,6 +8735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["miztaarót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hiztaárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hiztaárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hiztaárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hiztaér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hiztaará"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hiztaárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hiztaartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hiztaartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hiztaarú"]
         }
       }
     },
@@ -7510,6 +8821,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nachót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["náchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["náchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nacht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nach"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nácha"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["náchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["náchu"]
         }
       }
     },
@@ -7600,6 +8938,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["matchilót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitchálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitchálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitchált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitchíl"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitchíla"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitchálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitchaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitchaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitchílu"]
         }
       }
     },
@@ -7642,6 +9007,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mitpanót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitpanéti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitpanéta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitpanét"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitpaná"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitpantá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitpanénu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitpanetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitpanetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitpanú"]
         }
       }
     },
@@ -7701,6 +9093,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["koavót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kaávti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kaávta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kaávt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kaáv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kaavá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kaávnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["keavtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["keavtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kaavú"]
         }
       }
     },
@@ -8077,6 +9496,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yecholót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yachólti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yachólta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yachólt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yachól"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yachlá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yachólnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yecholtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yecholtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yachlú"]
         }
       }
     },
@@ -8106,6 +9552,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["chosrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chasárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chasárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chasárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chasár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chasrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chasárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chasartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chasartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chasrú"]
         }
       }
     },
@@ -8125,6 +9598,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mekavót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kivíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kivíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kivít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kivá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kivtá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kivínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kivitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kivitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kivú"]
         }
       }
     },
@@ -8144,6 +9644,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shavót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shávti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shávta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shavt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shav"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sháva"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shávnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shavtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shavtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shávu"]
         }
       }
     },
@@ -8163,6 +9690,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mishtanót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hishtanéti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hishtanéta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hishtanét"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hishtaná"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hishtantá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hishtanénu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hishtanetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hishtanetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hishtanú"]
         }
       }
     },
@@ -8326,6 +9880,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mevakshót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bikáshti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bikáshta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bikásht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bikésh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["bikshá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bikáshnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bikashtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bikashtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["bikshú"]
         }
       }
     },
@@ -8381,6 +9962,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["meshalmót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shilámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shilámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shilámt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shilém"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shilmá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shilámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shilamtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shilamtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shilmú"]
         }
       }
     },
@@ -8400,6 +10008,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["olót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["alíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["alíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["alít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["alá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["altá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["alínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["alitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["alitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["alú"]
         }
       }
     },
@@ -8446,6 +10081,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["osrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["asárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["asárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["asárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["asár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["asrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["asárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["asartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["asartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["asrú"]
         }
       }
     },
@@ -8472,6 +10134,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mozót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["mazáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["mazáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["mazát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["mazá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["mazá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["mazánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["mezatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["mezatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["mazú"]
         }
       }
     },
@@ -8583,6 +10272,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mochakót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["machákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["machákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["machákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["machák"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["machaká"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["macháknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["mechaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["mechaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["machakú"]
         }
       }
     },
@@ -8663,6 +10379,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["choshvót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chashávti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chashávta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chashávt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chasháv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chashvá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chashávnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chashavtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chashavtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chashvú"]
         }
       }
     },
@@ -8682,6 +10425,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["zodkót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["zadákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["zadákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["zadákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["zadák"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["zadká"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["zadáknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["zdaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["zdaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["zadkú"]
         }
       }
     },
@@ -8827,6 +10597,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["osót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["asíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["asíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["asít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["asá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["astá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["asínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["asitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["asitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["asú"]
         }
       }
     },
@@ -8862,6 +10659,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["chayót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chayíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chayíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chayít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chay"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chaytá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chayínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["cheyitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["cheyitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chayú"]
         }
       }
     },
@@ -8911,6 +10735,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["sholchót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shaláchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shaláchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shalácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shalách"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shalchá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shaláchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shlachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shlachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shalchú"]
         }
       }
     },
@@ -8987,6 +10838,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mitpalelót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitpalálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitpalálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitpalált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitpalél"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitpalelá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitpalálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitpalaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitpalaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitpalelú"]
         }
       }
     },
@@ -9320,6 +11198,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["zochakót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["zachákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["zachákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["zachákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["zachák"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["zachaká"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["zacháknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["zchaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["zchaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["zachakú"]
         }
       }
     },
@@ -9369,6 +11274,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["maskimót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hiskámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hiskámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hiskámt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hiskím"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hiskíma"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hiskámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hiskamtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hiskamtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hiskímu"]
         }
       }
     },
@@ -9422,6 +11354,33 @@
         "future-3fs": {
           "pronunciations": ["tagíd"],
           "gloss": "ella dirá"
+        },
+        "past-1-singular": {
+          "pronunciations": ["higádeti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["higádeta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["higádet"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["higíd"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["higída"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["higádnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["higadetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["higadetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["higídu"]
         }
       }
     },
@@ -9587,6 +11546,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["metargelót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tirgálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tirgálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tirgált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tirgél"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tirgelá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tirgálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tirgaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tirgaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tirgelú"]
         }
       }
     },
@@ -9836,6 +11822,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["maadifót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heedáfti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heedáfta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heedáft"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heedíf"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heedífa"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heedáfnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heedaftém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heedaftén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heedífu"]
         }
       }
     },
@@ -9939,6 +11952,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mamshichót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["himsháchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["himsháchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["himshácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["himshích"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["himshícha"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["himsháchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["himshachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["himshachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["himshíchu"]
         }
       }
     },
@@ -10057,6 +12097,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mechinót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hechánti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hechánta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hechánt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hechín"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hechína"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hechánnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hachantém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hachantén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hechínu"]
         }
       }
     },
@@ -10076,6 +12143,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["kamót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kamt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kam"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["káma"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kamtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kamtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kámu"]
         }
       }
     },
@@ -10105,6 +12199,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mitlabshót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitlabáshti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitlabáshta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitlabásht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitlabésh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitlabshá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitlabáshnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitlabashtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitlabashtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitlabshú"]
         }
       }
     },
@@ -10124,6 +12245,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mitrachazót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitracházti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitracházta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitracházt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitrachéz"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitrachazá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitracháznu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitrachaztém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitrachaztén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitrachazú"]
         }
       }
     },
@@ -10159,6 +12307,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yeshenót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yashánti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yashánta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yashánt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yashán"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yashná"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yashánnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeshantém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeshantén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yashnú"]
         }
       }
     },
@@ -10188,6 +12363,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["memalót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["miléti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["miléta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["milét"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["milé"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["milá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["milénu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["miletém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["miletén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["milú"]
         }
       }
     },
@@ -10220,6 +12422,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["melamdót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["limádeti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["limádeta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["limádet"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["liméd"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["limdá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["limádnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["limadetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["limadetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["limdú"]
         }
       }
     },
@@ -10239,6 +12468,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mezachzechót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["zichzáchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["zichzáchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["zichzácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["zichzéach"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["zichzechá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["zichzáchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["zichzachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["zichzachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["zichzechú"]
         }
       }
     },
@@ -10258,6 +12514,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mitkalchót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitkaláchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitkaláchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitkalácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitkaléach"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitkalchá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitkaláchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitkalachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitkalachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitkalchú"]
         }
       }
     },
@@ -10287,6 +12570,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["yordót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["yarádeti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["yarádeta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["yarádet"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["yarád"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["yardá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["yarádnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["yeradetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["yeradetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["yardú"]
         }
       }
     },
@@ -10383,6 +12693,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mekablót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kibálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kibálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kibált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kibél"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kiblá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kibálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kibaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kibaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kiblú"]
         }
       }
     },
@@ -10409,6 +12746,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["sochót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shachíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shachíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shachít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shachá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shachatá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shachínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shchitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shchitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shachú"]
         }
       }
     },
@@ -10448,6 +12812,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["sogrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sagárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sagárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sagárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sagár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sagrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sagárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sgartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sgartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sagrú"]
         }
       }
     },
@@ -10467,6 +12858,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["potchót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["patáchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["patáchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["patácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["patách"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["patchá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["patáchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ptachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ptachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["patchú"]
         }
       }
     },
@@ -10569,6 +12987,30 @@
         "past-3-plural": {
           "pronunciations": ["hechlítu"],
           "gloss": "decidieron"
+        },
+        "past-1-singular": {
+          "pronunciations": ["hechláteti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hechláteta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hechlátet"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hechlít"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hechlíta"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hechlátnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hechlatetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hechlatetén"]
         }
       }
     },
@@ -10624,6 +13066,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["menazchót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nizáchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nizáchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nizácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nizéach"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nizchá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nizáchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nizachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nizachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nizchú"]
         }
       }
     },
@@ -10643,6 +13112,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["menakót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nikíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nikíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nikít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["niká"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["niktá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nikínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nikitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nikitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nikú"]
         }
       }
     },
@@ -10662,6 +13158,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["dolkót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["dalákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["dalákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["dalákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["dalák"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["dalká"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["daláknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["dlaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["dlaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["dalkú"]
         }
       }
     },
@@ -10728,6 +13251,33 @@
       "forms": {
         "infinitive": {
           "pronunciations": ["lihyót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hayíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hayíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hayít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hayá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["haytá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hayínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heyitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heyitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hayú"]
         }
       }
     },
@@ -10754,6 +13304,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["doagót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["daágti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["daágta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["daágt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["daág"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["daagá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["daágnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["deagtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["deagtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["daagú"]
         }
       }
     },
@@ -10773,6 +13350,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mitkashrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitkashárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitkashárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitkashárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitkashér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitkashrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitkashárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitkashartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitkashartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitkashrú"]
         }
       }
     },
@@ -10828,6 +13432,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mitgaagót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitgaagáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitgaagáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitgaagát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitgaagéa"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitgaagá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitgaagánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitgaagaatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitgaagaatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitgaagú"]
         }
       }
     },
@@ -10867,6 +13498,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mechapsót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chipásti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chipásta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chipást"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chipés"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chipsá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chipásnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chipastém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chipastén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chipsú"]
         }
       }
     },
@@ -11016,6 +13674,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["gomrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["gamárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["gamárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["gamárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["gamár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["gamrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["gamárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["gmartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["gmartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["gamrú"]
         }
       }
     },
@@ -11176,6 +13861,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mezalzelót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["zilzálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["zilzálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["zilzált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["zilzél"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["zilzelá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["zilzálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["zilzaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["zilzaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["zilzelú"]
         }
       }
     },
@@ -11212,6 +13924,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mesamsót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["simásti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["simásta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["simást"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["simés"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["simsá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["simásnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["simastém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["simastén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["simsú"]
         }
       }
     },
@@ -11231,6 +13970,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["kovót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kaváti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kaváta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kavát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kavá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kavá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kavánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kvaatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kvaatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kavú"]
         }
       }
     },
@@ -11326,6 +14092,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["zoakót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["zaákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["zaákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["zaákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["zaák"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["zaaká"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["zaáknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["zeaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["zeaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["zaakú"]
         }
       }
     },
@@ -11368,6 +14161,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["masminót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hismánti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hismánta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hismánt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hismín"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hismína"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hismánnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hismantém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hismantén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hismínu"]
         }
       }
     },
@@ -11616,6 +14436,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["tasót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["tásti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["tásta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["tast"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["tas"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["tása"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["tásnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["tastém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["tastén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["tásu"]
         }
       }
     },
@@ -11698,6 +14545,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mevakrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bikárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bikárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bikárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bikér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["bikrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bikárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bikartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bikartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["bikrú"]
         }
       }
     },
@@ -11724,6 +14598,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["nohagót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nahágti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nahágta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nahágt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nahág"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nahagá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nahágnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nehagtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nehagtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nahagú"]
         }
       }
     },
@@ -11789,6 +14690,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["lokchót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["lakáchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["lakáchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["lakácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["lakách"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["lakchá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["lakáchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["lekachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["lekachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["lakchú"]
         }
       }
     },
@@ -11815,6 +14743,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mevashlót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["bishálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["bishálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["bishált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["bishél"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["bishlá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["bishálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["bishaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["bishaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["bishlú"]
         }
       }
     },
@@ -11834,6 +14789,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["pogshót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["pagáshti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["pagáshta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["pagásht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["pagásh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["pagshá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["pagáshnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["pgashtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["pgashtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["pagshú"]
         }
       }
     },
@@ -11960,6 +14942,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["madlikót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hidlákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hidlákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hidlákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hidlík"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hidlíka"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hidláknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hidlaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hidlaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hidlíku"]
         }
       }
     },
@@ -11979,6 +14988,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mechabót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kibíti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kibíta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kibít"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kibá"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kibtá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kibínu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["kibitém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["kibitén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kibú"]
         }
       }
     },
@@ -12334,6 +15370,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["sharót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shart"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shar"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shára"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sháru"]
         }
       }
     },
@@ -12364,6 +15427,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mechabkót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chibákti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chibákta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chibákt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chibék"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chibká"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chibáknu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chibaktém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chibaktén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chibkú"]
         }
       }
     },
@@ -12393,6 +15483,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["koasót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["kaásti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["kaásta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["kaást"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["kaás"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["kaasá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["kaásnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["keastém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["keastén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["kaasú"]
         }
       }
     },
@@ -12433,6 +15550,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mesadrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sidárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sidárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sidárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sidér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sidrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sidárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sidartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sidartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sidrú"]
         }
       }
     },
@@ -12452,6 +15596,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["shotfót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shatáfti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shatáfta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shatáft"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shatáf"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shatfá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shatáfnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shtaftém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shtaftén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shatfú"]
         }
       }
     },
@@ -12471,6 +15642,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["choschót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chasáchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chasáchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chasácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chasách"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chaschá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chasáchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chasachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chasachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chaschú"]
         }
       }
     },
@@ -12511,6 +15709,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["mezalmót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["zilámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["zilámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["zilámt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["zilém"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["zilmá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["zilámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["zilamtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["zilamtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["zilmú"]
         }
       }
     },
@@ -12583,6 +15808,33 @@
         },
         "present-feminine-plural": {
           "pronunciations": ["lovshót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["laváshti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["laváshta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["lavásht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["lavásh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["lavshá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["laváshnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["levashtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["levashtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["lavshú"]
         }
       }
     },

@@ -4,7 +4,8 @@ import { memo, useContext, useId, type ReactNode } from 'react';
 import { ShowTranslationContext } from '../translationContext';
 import { TranslationBlur } from './TranslationBlur';
 import { useLocale } from '../localization/context';
-import type { DictionaryEntry, FormRow } from '../types';
+import { VerbGrid } from './VerbGrid';
+import type { CardChoice, DictionaryEntry, FormRow } from '../types';
 import { getEntrySpellings, rowFields } from '../helpers/dictionary';
 import { highlightRanges, matchesBinyan } from '../search';
 import { Highlight } from './Highlight';
@@ -16,16 +17,16 @@ type DictionaryCardProps = {
   onToggleCard: (id: string) => void;
   query: string;
   showNiqqud: boolean;
-  expanded: boolean | undefined;
-  onExpandedChange: (id: string, expanded: boolean) => void;
+  choice: CardChoice | undefined;
+  onChoiceChange: (id: string, choice: CardChoice) => void;
 };
 export const DictionaryCard = memo(
   ({
     entry,
     query,
     showNiqqud,
-    expanded,
-    onExpandedChange,
+    choice,
+    onChoiceChange,
     selected,
     onToggleCard,
   }: DictionaryCardProps) => {
@@ -34,6 +35,7 @@ export const DictionaryCard = memo(
     const showTranslation = useContext(ShowTranslationContext);
     const translation = (content: ReactNode) =>
       showTranslation ? content : <TranslationBlur>{content}</TranslationBlur>;
+    const expanded = choice?.expanded;
     const animate = expanded !== undefined;
     const { rows, defaultRow } = entry;
     const label = entry.binyan && binyanName(entry.binyan, showNiqqud);
@@ -49,12 +51,13 @@ export const DictionaryCard = memo(
       expandable &&
       (expanded !== undefined
         ? expanded
-        : rows.some((row) =>
+        : !!query &&
+          rows.some((row) =>
             (row.key === defaultRow.key ? [row.gloss ?? ''] : rowFields(row)).some(
               (field) => highlightRanges(field, query, locale).length > 0,
             ),
           ));
-    const toggle = () => onExpandedChange(entry.id, !open);
+    const toggle = () => onChoiceChange(entry.id, { ...choice, expanded: !open });
     const hebrew = (row: FormRow) => {
       const { visible, alternate } = getEntrySpellings(row, query, showNiqqud);
       return (
@@ -73,6 +76,7 @@ export const DictionaryCard = memo(
         </>
       );
     };
+    const tableRows = entry.binyan ? rows.filter((r) => r.grammar.kind === 'future') : rows;
     return (
       <article
         className={
@@ -132,41 +136,54 @@ export const DictionaryCard = memo(
               </div>
             )}
           </div>
-          <div className={styles['forms-grid']} role="table">
-            <div className="sr-only" role="row">
-              {(locale === 'ru'
-                ? ['Иврит', 'Произношение', 'Форма']
-                : locale === 'en'
-                  ? ['Hebrew', 'Pronunciation', 'Form']
-                  : ['Hebreo', 'Pronunciación', 'Forma']
-              ).map((text) => (
-                <span key={text} role="columnheader">
-                  {text}
-                </span>
+          {entry.binyan && (open || animate) && (
+            <VerbGrid
+              entry={entry}
+              query={query}
+              pointed={showNiqqud}
+              hebrew={hebrew}
+              translate={translation}
+              tense={choice?.tense}
+              choose={(tense) => onChoiceChange(entry.id, { expanded: true, tense })}
+            />
+          )}
+          {tableRows.length > 0 && (
+            <div className={styles['forms-grid']} role="table">
+              <div className="sr-only" role="row">
+                {(locale === 'ru'
+                  ? ['Иврит', 'Произношение', 'Форма']
+                  : locale === 'en'
+                    ? ['Hebrew', 'Pronunciation', 'Form']
+                    : ['Hebreo', 'Pronunciación', 'Forma']
+                ).map((text) => (
+                  <span key={text} role="columnheader">
+                    {text}
+                  </span>
+                ))}
+              </div>
+              {tableRows.map((row) => (
+                <div key={row.key} role="row" className={styles['form-row']}>
+                  <div role="cell">{hebrew(row)}</div>
+                  <div role="cell" className={styles['pronunciation']}>
+                    <Highlight text={row.pronunciation} query={query} />
+                  </div>
+                  <div role="cell">
+                    {translation(
+                      <>
+                        {row.label}
+                        {row.gloss && (
+                          <>
+                            {' '}
+                            · <Highlight text={row.gloss} query={query} />
+                          </>
+                        )}
+                      </>,
+                    )}
+                  </div>
+                </div>
               ))}
             </div>
-            {rows.map((row) => (
-              <div key={row.key} role="row" className={styles['form-row']}>
-                <div role="cell">{hebrew(row)}</div>
-                <div role="cell" className={styles['pronunciation']}>
-                  <Highlight text={row.pronunciation} query={query} />
-                </div>
-                <div role="cell">
-                  {translation(
-                    <>
-                      {row.label}
-                      {row.gloss && (
-                        <>
-                          {' '}
-                          · <Highlight text={row.gloss} query={query} />
-                        </>
-                      )}
-                    </>,
-                  )}
-                </div>
-              </div>
-            ))}
-          </div>
+          )}
         </CollapseSwap>
         <div className={styles['card-rule']} />
         <div className={styles['description-row']}>

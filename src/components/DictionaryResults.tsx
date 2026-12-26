@@ -5,7 +5,7 @@ import { VIRTUALIZE_RESULTS } from '../config';
 import { useLocale } from '../localization/context';
 import { photoTranslationPrompts } from '../localization/photoTranslationPrompts';
 import { copyWithClipboardEvent } from '../helpers/clipboard';
-import type { DictionarySection as Section } from '../types';
+import type { CardChoice, DictionarySection as Section } from '../types';
 import { VirtualDictionarySections } from './VirtualDictionarySections';
 import { DictionarySections } from './DictionarySection';
 import { EmptyResults } from './EmptyResults';
@@ -61,16 +61,16 @@ export const DictionaryResults = memo(
     const [expansion, setExpansion] = useState(() => ({
       query,
       activeTopic,
-      choices: new Map<string, boolean>(),
+      choices: new Map<string, CardChoice>(),
     }));
     // Keep choices above virtual rows, but discard them on search or tab changes.
     if (expansion.query !== query || expansion.activeTopic !== activeTopic) {
       setExpansion({ query, activeTopic, choices: new Map() });
     }
-    const onCardExpandedChange = useCallback((id: string, expanded: boolean) => {
+    const onCardChange = useCallback((id: string, choice: CardChoice) => {
       setExpansion((current) => ({
         ...current,
-        choices: new Map(current.choices).set(id, expanded),
+        choices: new Map(current.choices).set(id, choice),
       }));
     }, []);
     return (
@@ -131,7 +131,7 @@ export const DictionaryResults = memo(
             query={query}
             showNiqqud={showNiqqud}
             cardChoices={expansion.choices}
-            onCardExpandedChange={onCardExpandedChange}
+            onCardChange={onCardChange}
           />
         ) : (
           <EmptyResults onReset={onReset} />

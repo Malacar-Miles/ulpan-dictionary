@@ -84,7 +84,7 @@ describe('dictionary interface', () => {
       for (const badge of badges) expect(badge.textContent).toBe('פִּעֵל');
     }
   });
-  it('replaces the default with a table and reveals a searched inflection', () => {
+  it('replaces the default with tense tabs and reveals a searched inflection', () => {
     localStorage.setItem('ulpan-dictionary-language', 'es');
     const { container } = render(<App />);
     const search = screen.getByRole('searchbox');
@@ -113,9 +113,10 @@ describe('dictionary interface', () => {
         ?.closest('[aria-hidden]')
         ?.getAttribute('aria-hidden'),
     ).toBe('true');
-    expect(within(card()).getAllByRole('cell')).toHaveLength(15);
+    expect(within(card()).getAllByRole('tab')).toHaveLength(3);
+    expect(within(card()).getByRole('tabpanel').getAttribute('data-tense')).toBe('past');
     fireEvent.click(button());
-    expect(within(card()).queryByRole('table')).toBeNull();
+    expect(within(card()).queryByRole('tabpanel')).toBeNull();
     expect(
       card()
         .querySelector(`.${dictionaryCardStyles['card-roots']}`)
@@ -123,11 +124,7 @@ describe('dictionary interface', () => {
         ?.getAttribute('aria-hidden'),
     ).toBe('true');
     fireEvent.change(search, { target: { value: 'holchót' } });
-    expect(
-      within(card())
-        .getByRole('table')
-        .querySelector(`.${dictionaryCardStyles['pronunciation']} mark`)?.textContent,
-    ).toBe('holchót');
+    expect(within(card()).getByRole('tabpanel').querySelector('mark')?.textContent).toBe('holchót');
     expect(card().classList.contains(dictionaryCardStyles['animate-forms'])).toBe(false);
     fireEvent.change(search, { target: { value: 'laléchet' } });
     expect(button().getAttribute('aria-expanded')).toBe('false');
@@ -395,9 +392,7 @@ describe('localization', () => {
       'canción',
     );
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'holech' } });
-    expect(
-      container.querySelector(`.${dictionaryCardStyles['pronunciation']} mark`)?.textContent,
-    ).toBe('holéch');
+    expect(screen.getByRole('tabpanel').querySelector('mark')?.textContent).toBe('holéch');
     fireEvent.change(screen.getByRole('searchbox'), { target: { value: 'спасибо' } });
     expect(screen.getByText('No se encontraron resultados')).toBeTruthy();
     fireEvent.click(
@@ -579,7 +574,8 @@ it.each([false, true])(
 it('resets card choices on tab changes, topic changes, search changes, and app remounts', () => {
   vi.spyOn(config, 'VIRTUALIZE_RESULTS', 'get').mockReturnValue(false);
   const { unmount } = render(<App />);
-  const card = () => screen.getByRole('button', { name: 'Формы слова ללמוד' });
+  const card = () =>
+    document.querySelector<HTMLButtonElement>('button[aria-label="Формы слова ללמוד"]')!;
   fireEvent.click(card());
   fireEvent.click(screen.getByRole('button', { name: 'По дате добавления' }));
   expect(card().getAttribute('aria-expanded')).toBe('false');

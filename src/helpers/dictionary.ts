@@ -41,6 +41,8 @@ export const localizeSections = (
       const rows = entry.items.flatMap(({ lexemeId }) =>
         data.lexemes[lexemeId].forms.flatMap((form) =>
           form.variants.map((variant, i) => ({
+            grammar: form.grammar,
+            usage: variant.usage,
             key: [lexemeId, form.id, i].join('/'),
             hebrew: variant.hebrew,
             hebrewWithNiqqud: variant.hebrewWithNiqqud,

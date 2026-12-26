@@ -1,0 +1,165 @@
+.verb {
+  container-type: inline-size;
+  color: #536c5f;
+  font-size: 12px;
+  padding-bottom: 6px;
+}
+.heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.heading > div {
+  min-width: 0;
+}
+.reading {
+  display: block;
+  color: #a3693d;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.tabs,
+.columns,
+.panel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  text-align: center;
+}
+.tabs {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid #dce6df;
+  border-radius: 10px;
+  padding: 3px;
+  gap: 3px;
+  background: var(--color-control);
+}
+.tabs button {
+  min-width: 0;
+  min-height: 36px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--color-primary);
+  cursor: pointer;
+  font: 700 13px var(--font-ui);
+  padding: 2px;
+}
+.tabs button:disabled {
+  color: #7b8e84;
+  cursor: default;
+}
+.tabs button:enabled:hover {
+  background: #eaf3ec;
+}
+.tabs button[aria-selected='true']:enabled {
+  background: var(--color-primary);
+  color: white;
+}
+.tabs button:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 1px;
+}
+.columns {
+  padding: 10px 0 7px;
+  font-weight: 700;
+}
+.stack {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+/* Both panels size the same track, including during the fade. */
+.panel {
+  grid-area: 1 / 1;
+  grid-template-rows: repeat(2, 1fr);
+  opacity: 1;
+}
+/* Keep the paired rows aligned even when a long reading wraps on just one side. */
+.panel[data-tense='past'] {
+  grid-template-rows: repeat(5, auto);
+}
+.panel[aria-hidden='true'] {
+  opacity: 0;
+  visibility: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .panel {
+    transition: opacity 160ms ease;
+  }
+  .panel[aria-hidden='true'] {
+    transition:
+      opacity 160ms ease,
+      visibility 0s 160ms;
+  }
+}
+.column {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  grid-row: 1 / -1;
+  grid-template-rows: subgrid;
+}
+.column + .column {
+  border-left: 1px solid #dce6df;
+}
+.cell {
+  border-top: 1px solid #dce6df;
+  align-content: center;
+  padding: 6px 3px;
+}
+.panel[data-tense='past'] .column:last-child .cell:last-child {
+  grid-row: span 2;
+}
+.pair {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 7px;
+  font:
+    17px/1.35 Arial,
+    sans-serif;
+}
+.pair > div {
+  min-width: 0;
+}
+.panel[data-tense='past'] .pair span[lang='he'] {
+  font-size: 21px;
+}
+.panel[data-tense='present'] .pair {
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+}
+@container (width < 290px) {
+  .tabs button {
+    font-size: 12px;
+  }
+  .pair {
+    font-size: 16px;
+  }
+  .panel[data-tense='past'] .pair span[lang='he'] {
+    font-size: 19px;
+  }
+}
+@media (pointer: coarse) {
+  .tabs button {
+    min-height: 44px;
+  }
+}
+/* Just above the three-column breakpoint, recover space from the card gutters. */
+@media (750px < width < 960px), (470px < width < 601px) {
+  .verb {
+    margin-inline: -10px;
+  }
+}
+@container (width < 244px) {
+  .pair {
+    flex-direction: column;
+    align-items: center;
+  }
+  .panel[data-tense='past'] .pair span[lang='he'] {
+    font-size: 18px;
+  }
+}

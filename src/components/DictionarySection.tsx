@@ -2,7 +2,7 @@ import styles from './DictionarySection.module.css';
 import { memo } from 'react';
 import { useLocale } from '../localization/context';
 import type { PrintSelectionProps } from '../hooks/usePrintSelection';
-import type { DictionaryEntry, DictionarySection as Section } from '../types';
+import type { CardChoice, DictionaryEntry, DictionarySection as Section } from '../types';
 import { DictionaryCard } from './DictionaryCard';
 
 export const SectionHeading = memo(
@@ -68,7 +68,7 @@ export const EntryGrid = memo(
     query,
     showNiqqud,
     cardChoices,
-    onCardExpandedChange,
+    onCardChange,
     selectedIds,
     onToggleCard,
   }: {
@@ -86,8 +86,8 @@ export const EntryGrid = memo(
           onToggleCard={onToggleCard}
           query={query}
           showNiqqud={showNiqqud}
-          expanded={cardChoices.get(entry.id)}
-          onExpandedChange={onCardExpandedChange}
+          choice={cardChoices.get(entry.id)}
+          onChoiceChange={onCardChange}
         />
       ))}
     </div>
@@ -95,8 +95,8 @@ export const EntryGrid = memo(
 );
 
 type CardExpansionProps = {
-  cardChoices: ReadonlyMap<string, boolean>;
-  onCardExpandedChange: (id: string, expanded: boolean) => void;
+  cardChoices: ReadonlyMap<string, CardChoice>;
+  onCardChange: (id: string, choice: CardChoice) => void;
 };
 
 export type SectionListProps = {

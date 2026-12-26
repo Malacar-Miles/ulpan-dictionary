@@ -88,7 +88,14 @@ describe('ranked dictionary results', () => {
     pronunciation = '',
     meaning = '',
   ) => {
-    const row = { key: id, label: '', hebrew, hebrewWithNiqqud, pronunciation };
+    const row = {
+      grammar: { kind: 'fixed' },
+      key: id,
+      label: '',
+      hebrew,
+      hebrewWithNiqqud,
+      pronunciation,
+    };
     return { id, addedAt, meaning, rows: [row], defaultRow: row };
   };
   const old = '2026-01-01',

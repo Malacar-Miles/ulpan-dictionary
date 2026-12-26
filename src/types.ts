@@ -10,9 +10,13 @@ export type Grammar = Agreement & {
   addressee?: Agreement;
   object?: Agreement;
 };
+export type Tense = 'present' | 'past';
+export type CardChoice = { expanded: boolean; tense?: Tense };
 export type FormRow = HebrewSpellings & {
+  grammar: Grammar;
   key: string;
   pronunciation: string;
+  usage?: string;
   label: string;
   gloss?: string;
 };

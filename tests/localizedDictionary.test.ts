@@ -135,3 +135,16 @@ describe('split dictionary integrity', () => {
     }
   });
 });
+
+it('keeps one complete past paradigm per verb, including shared third-person plural', () => {
+  for (const verb of Object.values(data.lexemes).filter((v) => v.partOfSpeech === 'verb')) {
+    const past = verb.forms.filter((f) => f.grammar.kind === 'past');
+    expect(
+      past.map(({ grammar: g }) => [g.person, g.gender?.[0] ?? '', g.number?.[0]].join('')),
+      verb.lemma,
+    ).toEqual(['1s', '2ms', '2fs', '3ms', '3fs', '1p', '2mp', '2fp', '3p']);
+    for (const form of past)
+      for (const variant of form.variants)
+        expect(variant.hebrewWithNiqqud).toMatch(/[\u05b0-\u05bc]/u);
+  }
+});
