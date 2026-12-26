@@ -5,6 +5,7 @@
   padding-bottom: 6px;
 }
 .heading {
+  padding-right: var(--script-overhang, 0px);
   display: flex;
   justify-content: space-between;
   align-items: center;

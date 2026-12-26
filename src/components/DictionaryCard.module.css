@@ -18,6 +18,7 @@
   user-select: text;
 }
 .card-top {
+  padding-right: var(--script-overhang, 0px);
   min-height: var(--card-heading-height);
   padding-left: 2.5rem;
   display: flex;
@@ -104,6 +105,8 @@
   font-weight: var(--hebrew-weight, bolder);
 }
 .card-top .hebrew {
+  position: relative;
+  top: var(--script-ascent, 0px);
   min-width: 0;
   max-width: 100%;
 }

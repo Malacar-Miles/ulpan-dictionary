@@ -33,6 +33,9 @@
   }
 }
 .handwritten {
+  /* Gveret Levin's initial lamed extends beyond the right edge of the text. */
+  --script-overhang: 14px;
+  --script-ascent: 4px;
   --hebrew-font: 'Gveret Levin', Arial, sans-serif;
   --hebrew-weight: 400;
 }
