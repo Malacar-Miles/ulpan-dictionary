@@ -2542,6 +2542,60 @@
     },
     "word-834": {
       "meaning": "в прошлом году"
+    },
+    "word-835": {
+      "meaning": "свадьба"
+    },
+    "word-836": {
+      "meaning": "атмосфера, обстановка"
+    },
+    "word-837": {
+      "meaning": "набережная, променад"
+    },
+    "word-838": {
+      "meaning": "рекомендовать, советовать"
+    },
+    "word-839": {
+      "meaning": "поздравление, благословение"
+    },
+    "word-840": {
+      "meaning": "погода"
+    },
+    "word-841": {
+      "meaning": "чудесный, удивительный"
+    },
+    "word-842": {
+      "meaning": "ветер"
+    },
+    "word-843": {
+      "meaning": "тут и там, местами, время от времени"
+    },
+    "word-844": {
+      "meaning": "облако, туча"
+    },
+    "word-845": {
+      "meaning": "гид, экскурсовод"
+    },
+    "word-846": {
+      "meaning": "замечательный, великолепный"
+    },
+    "word-847": {
+      "meaning": "скучный"
+    },
+    "word-848": {
+      "meaning": "сытый"
+    },
+    "word-849": {
+      "meaning": "человек"
+    },
+    "word-850": {
+      "meaning": "кусок, кусочек"
+    },
+    "word-851": {
+      "meaning": "в течение, на протяжении"
+    },
+    "word-852": {
+      "meaning": "телеканал"
     }
   },
   "lexemes": {
@@ -15849,6 +15903,245 @@
       "forms": {
         "fixed": {
           "pronunciations": ["шана́ шеавра́"]
+        }
+      }
+    },
+    "word-835": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хатуна́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хатуно́т"]
+        }
+      }
+    },
+    "word-836": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["авира́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["авиро́т"]
+        }
+      }
+    },
+    "word-837": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["тайе́лет"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["таяло́т"]
+        }
+      }
+    },
+    "word-838": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhамли́ц"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мамли́ц"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мамлица́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мамлици́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мамлицо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hимла́цти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hимла́цта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hимла́цт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hимли́ц"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hимли́ца"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hимла́цну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hимлацте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hимлацте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hимли́цу"]
+        }
+      }
+    },
+    "word-839": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["браха́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["брахо́т"]
+        }
+      }
+    },
+    "word-840": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ме́зег hаави́р"]
+        }
+      }
+    },
+    "word-841": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["нифла́"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["нифлаа́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["нифлаи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["нифлао́т"]
+        }
+      }
+    },
+    "word-842": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["ру́ах"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["рухо́т"]
+        }
+      }
+    },
+    "word-843": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["по ваша́м"]
+        }
+      }
+    },
+    "word-844": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ана́н"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["анани́м"],
+          "gloss": "облака, тучи"
+        }
+      }
+    },
+    "word-845": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["мадри́х"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["мадриха́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["мадрихи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["мадрихо́т"]
+        }
+      }
+    },
+    "word-846": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["неhеда́р"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["неhеде́рет"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["неhедари́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["неhедаро́т"]
+        }
+      }
+    },
+    "word-847": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["мешааме́м"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["мешааме́мет"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["мешаамеми́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["мешаамемо́т"]
+        }
+      }
+    },
+    "word-848": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["саве́а"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["свеа́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["свеи́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["свео́т"]
+        }
+      }
+    },
+    "word-849": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ада́м"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["бней ада́м"],
+          "gloss": "люди"
+        }
+      }
+    },
+    "word-850": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хатиха́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хатихо́т"]
+        }
+      }
+    },
+    "word-851": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["беме́шех"]
+        }
+      }
+    },
+    "word-852": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ару́ц"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["аруци́м"]
         }
       }
     }

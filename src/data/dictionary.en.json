@@ -2542,6 +2542,60 @@
     },
     "word-834": {
       "meaning": "last year"
+    },
+    "word-835": {
+      "meaning": "wedding"
+    },
+    "word-836": {
+      "meaning": "atmosphere, ambiance"
+    },
+    "word-837": {
+      "meaning": "waterfront promenade"
+    },
+    "word-838": {
+      "meaning": "to recommend, to suggest"
+    },
+    "word-839": {
+      "meaning": "congratulatory message, blessing"
+    },
+    "word-840": {
+      "meaning": "weather"
+    },
+    "word-841": {
+      "meaning": "wonderful, amazing"
+    },
+    "word-842": {
+      "meaning": "wind"
+    },
+    "word-843": {
+      "meaning": "here and there, now and then"
+    },
+    "word-844": {
+      "meaning": "cloud"
+    },
+    "word-845": {
+      "meaning": "tour guide"
+    },
+    "word-846": {
+      "meaning": "great, magnificent"
+    },
+    "word-847": {
+      "meaning": "boring"
+    },
+    "word-848": {
+      "meaning": "full after eating"
+    },
+    "word-849": {
+      "meaning": "person, human being"
+    },
+    "word-850": {
+      "meaning": "piece, chunk"
+    },
+    "word-851": {
+      "meaning": "during, for the duration of"
+    },
+    "word-852": {
+      "meaning": "TV channel"
     }
   },
   "lexemes": {
@@ -15849,6 +15903,245 @@
       "forms": {
         "fixed": {
           "pronunciations": ["shah-NAH sheh-ahv-RAH"]
+        }
+      }
+    },
+    "word-835": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["khah-too-NAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["khah-too-NOHT"]
+        }
+      }
+    },
+    "word-836": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["ah-vee-RAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["ah-vee-ROHT"]
+        }
+      }
+    },
+    "word-837": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["tah-YEH-leht"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["tah-yah-LOHT"]
+        }
+      }
+    },
+    "word-838": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-hahm-LEETS"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mahm-LEETS"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mahm-lee-TSAH"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mahm-lee-TSEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mahm-lee-TSOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heem-LAHTS-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heem-LAHTS-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heem-LAHTST"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heem-LEETS"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heem-LEE-tsah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heem-LAHTS-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heem-lahts-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heem-lahts-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heem-LEE-tsoo"]
+        }
+      }
+    },
+    "word-839": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["brah-KHAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["brah-KHOHT"]
+        }
+      }
+    },
+    "word-840": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["MEH-zehg hah-ah-VEER"]
+        }
+      }
+    },
+    "word-841": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["neef-LAH"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["neef-lah-AH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["neef-lah-EEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["neef-lah-OHT"]
+        }
+      }
+    },
+    "word-842": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["ROO-ahkh"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["roo-KHOHT"]
+        }
+      }
+    },
+    "word-843": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["poh vah-SHAHM"]
+        }
+      }
+    },
+    "word-844": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ah-NAHN"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ah-nah-NEEM"],
+          "gloss": "clouds"
+        }
+      }
+    },
+    "word-845": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["mahd-REEKH"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["mahd-ree-KHAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["mahd-ree-KHEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["mahd-ree-KHOHT"]
+        }
+      }
+    },
+    "word-846": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["neh-heh-DAHR"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["neh-heh-DEH-reht"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["neh-heh-dah-REEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["neh-heh-dah-ROHT"]
+        }
+      }
+    },
+    "word-847": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["meh-shah-ah-MEHM"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["meh-shah-ah-MEH-meht"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["meh-shah-ah-meh-MEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["meh-shah-ah-meh-MOHT"]
+        }
+      }
+    },
+    "word-848": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["sah-VEH-ah"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["sveh-AH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["sveh-EEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["sveh-OHT"]
+        }
+      }
+    },
+    "word-849": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ah-DAHM"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["bnay ah-DAHM"],
+          "gloss": "people"
+        }
+      }
+    },
+    "word-850": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["khah-tee-KHAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["khah-tee-KHOHT"]
+        }
+      }
+    },
+    "word-851": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["beh-MEH-shehkh"]
+        }
+      }
+    },
+    "word-852": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ah-ROOTS"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ah-roo-TSEEM"]
         }
       }
     }

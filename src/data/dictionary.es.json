@@ -2542,6 +2542,60 @@
     },
     "word-834": {
       "meaning": "el año pasado"
+    },
+    "word-835": {
+      "meaning": "boda"
+    },
+    "word-836": {
+      "meaning": "ambiente, atmósfera"
+    },
+    "word-837": {
+      "meaning": "paseo marítimo"
+    },
+    "word-838": {
+      "meaning": "recomendar, aconsejar"
+    },
+    "word-839": {
+      "meaning": "felicitación, bendición"
+    },
+    "word-840": {
+      "meaning": "tiempo atmosférico"
+    },
+    "word-841": {
+      "meaning": "maravilloso, asombroso"
+    },
+    "word-842": {
+      "meaning": "viento"
+    },
+    "word-843": {
+      "meaning": "aquí y allá, de vez en cuando"
+    },
+    "word-844": {
+      "meaning": "nube"
+    },
+    "word-845": {
+      "meaning": "guía turístico"
+    },
+    "word-846": {
+      "meaning": "estupendo, magnífico"
+    },
+    "word-847": {
+      "meaning": "aburrido, tedioso"
+    },
+    "word-848": {
+      "meaning": "saciado, satisfecho después de comer"
+    },
+    "word-849": {
+      "meaning": "persona, ser humano"
+    },
+    "word-850": {
+      "meaning": "trozo, pedazo"
+    },
+    "word-851": {
+      "meaning": "durante, a lo largo de"
+    },
+    "word-852": {
+      "meaning": "canal de televisión"
     }
   },
   "lexemes": {
@@ -15849,6 +15903,245 @@
       "forms": {
         "fixed": {
           "pronunciations": ["shaná sheavrá"]
+        }
+      }
+    },
+    "word-835": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chatuná"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chatunót"]
+        }
+      }
+    },
+    "word-836": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["avirá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["avirót"]
+        }
+      }
+    },
+    "word-837": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["tayélet"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["tayalót"]
+        }
+      }
+    },
+    "word-838": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehamlíz"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mamlíz"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mamlizá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mamlizím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mamlizót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["himlázti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["himlázta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["himlázt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["himlíz"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["himlíza"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["himláznu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["himlaztém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["himlaztén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["himlízu"]
+        }
+      }
+    },
+    "word-839": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["brachá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["brachót"]
+        }
+      }
+    },
+    "word-840": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["méseg haavír"]
+        }
+      }
+    },
+    "word-841": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["niflá"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["niflaá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["niflaím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["niflaót"]
+        }
+      }
+    },
+    "word-842": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["rúach"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["ruchót"]
+        }
+      }
+    },
+    "word-843": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["po vashám"]
+        }
+      }
+    },
+    "word-844": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["anán"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ananím"],
+          "gloss": "nubes"
+        }
+      }
+    },
+    "word-845": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["madrích"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["madrichá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["madrichím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["madrichót"]
+        }
+      }
+    },
+    "word-846": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["nehedár"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["nehedéret"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["nehedarím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["nehedarót"]
+        }
+      }
+    },
+    "word-847": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["meshaamém"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["meshaamémet"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["meshaamemím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["meshaamemót"]
+        }
+      }
+    },
+    "word-848": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["savéa"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["sveá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["sveím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["sveót"]
+        }
+      }
+    },
+    "word-849": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["adám"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["bney adám"],
+          "gloss": "personas"
+        }
+      }
+    },
+    "word-850": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chatichá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chatichót"]
+        }
+      }
+    },
+    "word-851": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["beméshech"]
+        }
+      }
+    },
+    "word-852": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["arúz"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["aruzím"]
         }
       }
     }
