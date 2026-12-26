@@ -114,7 +114,7 @@ describe('dictionary interface', () => {
         ?.getAttribute('aria-hidden'),
     ).toBe('true');
     expect(within(card()).getAllByRole('tab')).toHaveLength(3);
-    expect(within(card()).getByRole('tabpanel').getAttribute('data-tense')).toBe('past');
+    expect(within(card()).getByRole('tabpanel').getAttribute('data-tense')).toBe('present');
     fireEvent.click(button());
     expect(within(card()).queryByRole('tabpanel')).toBeNull();
     expect(

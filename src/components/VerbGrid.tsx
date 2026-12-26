@@ -63,7 +63,7 @@ export const VerbGrid = ({ entry, query, pointed, hebrew, translate, tense, choo
     );
   };
   const active =
-    tense ?? (groups.past.length && score('past') <= score('present') ? 'past' : 'present');
+    tense ?? (!groups.present.length || score('past') < score('present') ? 'past' : 'present');
   const reading = (row: FormRow) => (
     <span className={styles.reading}>
       <Highlight text={row.pronunciation} query={query} />

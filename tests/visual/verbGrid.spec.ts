@@ -15,9 +15,15 @@ for (const locale of ['en', 'ru', 'es'] as const) {
       page.getByText(catalogs[locale].records(total, formatUpdatedDate(data.updatedAt, locale))),
     ).toBeVisible();
     const search = page.getByRole('searchbox');
-    await search.fill('כתבנו');
+    await search.fill('ללמוד');
     const card = page.getByRole('article').first();
     const tabs = card.getByRole('tab');
+    await card.getByRole('button').click();
+    await expect(tabs.first()).toHaveAttribute('aria-selected', 'true');
+    await search.fill('למדנו');
+    await expect(tabs.nth(1)).toHaveAttribute('aria-selected', 'true');
+    await expect(card.getByRole('tabpanel').locator('mark').first()).toBeVisible();
+    await search.fill('כתבנו');
     await expect(tabs).toHaveCount(3);
     await expect(tabs.nth(1)).toHaveAttribute('aria-selected', 'true');
     await expect(tabs.last()).toBeDisabled();
