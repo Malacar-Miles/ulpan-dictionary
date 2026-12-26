@@ -8,10 +8,5 @@ export const useDictionaryData = (locale: Locale) => {
   useEffect(() => {
     void dictionaryRepository.load(locale);
   }, [locale]);
-  return {
-    snapshot,
-    retry: () => {
-      void dictionaryRepository.load(locale);
-    },
-  };
+  return snapshot;
 };

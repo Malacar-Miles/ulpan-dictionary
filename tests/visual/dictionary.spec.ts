@@ -3,6 +3,24 @@ import { expect, test } from '@playwright/test';
 const copyPromptLabel = 'Скопировать запрос для перевода слов с фото';
 const promptCopied = 'Скопирован запрос к чат-боту для перевода новых слов с фото.';
 
+test('retry reloads the page after a dictionary load failure', async ({ page }) => {
+  const localeAsset = '**/dictionary.ru*.json*';
+  await page.route(localeAsset, (route) => {
+    if (route.request().resourceType() === 'fetch') return route.fulfill({ status: 404 });
+    return route.continue();
+  });
+  await page.goto('/');
+  const retry = page.getByRole('alert').getByRole('button', { name: 'Перезагрузить страницу' });
+  await expect(retry).toHaveCSS('padding-top', /^[1-9]\d*px$/);
+  await expect(retry).toHaveCSS('padding-left', /^[1-9]\d*px$/);
+  await page.unroute(localeAsset);
+  await retry.click();
+  await expect(page.getByRole('searchbox')).toBeEnabled();
+  expect(
+    await page.evaluate(() => performance.getEntriesByType('navigation')[0].toJSON().type),
+  ).toBe('reload');
+});
+
 test('copies localized photo instructions followed by the entire Hebrew word list', async ({
   context,
   page,

@@ -17,7 +17,7 @@ const emptySections: DictionarySection[] = [];
 
 export const useDictionary = () => {
   const { locale, messages } = useLocale();
-  const { snapshot, retry } = useDictionaryData(locale);
+  const snapshot = useDictionaryData(locale);
   const data = snapshot.status === 'ready' ? snapshot.data : undefined;
   const core = data?.core;
   const sections = data?.sections ?? emptySections;
@@ -74,7 +74,6 @@ export const useDictionary = () => {
   return {
     loading: snapshot.status === 'loading',
     error: snapshot.status === 'error',
-    retry,
     query,
     resultsQuery,
     activeTopic,

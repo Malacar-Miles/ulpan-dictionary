@@ -1,6 +1,6 @@
 import dictionaryCardStyles from '../src/components/DictionaryCard.module.css';
 // @vitest-environment jsdom
-import { act, cleanup, fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { act, cleanup, fireEvent, render, screen } from '@testing-library/react';
 import { afterEach, beforeEach, expect, it, vi } from 'vitest';
 import { StrictMode } from 'react';
 import { App } from '../src/App';
@@ -119,21 +119,17 @@ it('starts directly in saved Spanish without requesting Russian', async () => {
   expect(requests).toHaveLength(2);
 });
 
-it.each([0, 1])('retries failed asset %s while retaining the successful asset', async (failed) => {
+it.each([0, 1])('offers a retry when asset %s fails', async (failed) => {
   render(<App />);
   await respond(1 - failed, failed === 0 ? ru : core);
   await respond(failed, null, false);
   expect(screen.getByRole('alert').textContent).toContain('Не удалось загрузить');
-  fireEvent.click(screen.getByRole('button', { name: 'Повторить' }));
-  expect(screen.getByRole('status')).toBeTruthy();
-  expect(requests).toHaveLength(3);
-  expect(requests[2].url).toBe(requests[failed].url);
-  await respond(2, failed === 0 ? core : ru);
-  expect(screen.queryByRole('alert')).toBeNull();
-  expect(screen.getByRole('searchbox').matches(':disabled')).toBe(false);
+  expect(screen.getByRole('button', { name: 'Перезагрузить страницу' }).matches(':disabled')).toBe(
+    false,
+  );
 });
 
-it('recovers from a network failure on language switch', async () => {
+it('offers a retry after a network failure on language switch', async () => {
   render(<App />);
   await respond(0, core);
   await respond(1, ru);
@@ -143,10 +139,9 @@ it('recovers from a network failure on language switch', async () => {
     requests[2].response.reject(new Error('offline'));
   });
   expect(screen.getByRole('alert').textContent).toContain('No se pudo cargar');
-  fireEvent.click(screen.getByRole('button', { name: 'Reintentar' }));
-  expect(requests).toHaveLength(4);
-  await respond(3, es);
-  expect(screen.queryByRole('alert')).toBeNull();
+  expect(screen.getByRole('button', { name: 'Recargar la página' }).matches(':disabled')).toBe(
+    false,
+  );
 });
 
 it('keeps concurrent locale results separate when requests finish out of order', async () => {
@@ -164,22 +159,23 @@ it('keeps concurrent locale results separate when requests finish out of order',
   expect(repository.getSnapshot('es').status).toBe('ready');
 });
 
-it('allows retry after invalid JSON or a mismatched locale', async () => {
+it.each(['invalid JSON', 'mismatched locale'])('offers a retry after %s', async (failure) => {
   render(<App />);
   await respond(0, core);
-  await act(async () => {
-    requests[1].response.resolve({
-      ok: true,
-      json: async () => {
-        throw new SyntaxError('bad JSON');
-      },
+  if (failure === 'invalid JSON') {
+    await act(async () => {
+      requests[1].response.resolve({
+        ok: true,
+        json: async () => {
+          throw new SyntaxError('bad JSON');
+        },
+      });
     });
-  });
-  fireEvent.click(screen.getByRole('button', { name: 'Повторить' }));
-  await respond(2, es);
+  } else {
+    await respond(1, es);
+  }
   expect(screen.getByRole('alert')).toBeTruthy();
-  fireEvent.click(screen.getByRole('button', { name: 'Повторить' }));
-  await respond(3, core);
-  await respond(4, ru);
-  await waitFor(() => expect(screen.queryByRole('alert')).toBeNull());
+  expect(screen.getByRole('button', { name: 'Перезагрузить страницу' }).matches(':disabled')).toBe(
+    false,
+  );
 });

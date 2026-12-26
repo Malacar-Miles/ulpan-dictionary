@@ -1,3 +1,4 @@
+import buttonStyles from './components/Button.module.css';
 import styles from './App.module.css';
 import { ShowTranslationContext } from './translationContext';
 import { useTranslationPreference } from './hooks/useTranslationPreference';
@@ -64,8 +65,12 @@ const DictionaryApp = () => {
         ) : dictionary.error ? (
           <div className={styles['dictionary-loading']} role="alert">
             <p>{messages.loadError}</p>
-            <button type="button" onClick={dictionary.retry}>
-              {messages.retry}
+            <button
+              type="button"
+              className={buttonStyles['button']}
+              onClick={() => window.location.reload()}
+            >
+              {messages.reloadPage}
             </button>
           </div>
         ) : (

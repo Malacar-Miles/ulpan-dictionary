@@ -15,6 +15,7 @@ type Messages = {
   printFontsError: string;
   loading: string;
   loadError: string;
+  reloadPage: string;
   retry: string;
   root: string;
   rootUnlisted: string;
@@ -72,6 +73,7 @@ export const catalogs: Record<Locale, Messages> = {
     printFontsError: 'Couldn’t load the font. Try again or turn off handwriting.',
     loading: 'Loading dictionary…',
     loadError: 'Couldn’t load the dictionary. Check your connection and try again.',
+    reloadPage: 'Reload page',
     retry: 'Try again',
     root: 'Root:',
     rootUnlisted: 'not listed',
@@ -129,6 +131,7 @@ export const catalogs: Record<Locale, Messages> = {
 
     loading: 'Загрузка словаря…',
     loadError: 'Не удалось загрузить словарь. Проверь подключение и попробуй ещё раз.',
+    reloadPage: 'Перезагрузить страницу',
     retry: 'Повторить',
     root: 'корень:',
     rootUnlisted: 'не указан',
@@ -189,6 +192,7 @@ export const catalogs: Record<Locale, Messages> = {
 
     loading: 'Cargando el diccionario…',
     loadError: 'No se pudo cargar el diccionario. Comprueba la conexión e inténtalo de nuevo.',
+    reloadPage: 'Recargar la página',
     retry: 'Reintentar',
     root: 'raíz:',
     rootUnlisted: 'sin indicar',
