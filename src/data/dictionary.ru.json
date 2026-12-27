@@ -2617,6 +2617,21 @@
     },
     "word-859": {
       "meaning": "ещё не, пока нет"
+    },
+    "word-860": {
+      "meaning": "изучение, обучение. В значении «учёба, занятия» обычно употребляется множественное число."
+    },
+    "word-861": {
+      "meaning": "чтобы, для того чтобы. Перед инфинитивом употребляется כדי, перед предложением — כדי ש־. כדי ללמוד — чтобы учиться"
+    },
+    "word-862": {
+      "meaning": "машина, автомобиль"
+    },
+    "word-863": {
+      "meaning": "физкультура, физическое воспитание"
+    },
+    "word-864": {
+      "meaning": "обращать внимание, замечать. לשים לב ל־ — обращать внимание на кого-либо или что-либо"
     }
   },
   "lexemes": {
@@ -16379,6 +16394,87 @@
       "forms": {
         "fixed": {
           "pronunciations": ["од ло"]
+        }
+      }
+    },
+    "word-860": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["лиму́д"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["лимуди́м"],
+          "gloss": "учёба, занятия"
+        }
+      }
+    },
+    "word-861": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["кедэ́й"]
+        }
+      }
+    },
+    "word-862": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["мехони́т"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["мехонийо́т"]
+        }
+      }
+    },
+    "word-863": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["хину́х гуфани́"]
+        }
+      }
+    },
+    "word-864": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["ласи́м лев"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["сам лев"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["сама́ лев"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["сами́м лев"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["само́т лев"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["са́мти лев"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["са́мта лев"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["самт лев"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["сам лев"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["са́ма лев"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["са́мну лев"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["самте́м лев"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["самте́н лев"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["са́му лев"]
         }
       }
     }

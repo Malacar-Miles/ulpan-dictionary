@@ -2617,6 +2617,21 @@
     },
     "word-859": {
       "meaning": "not yet"
+    },
+    "word-860": {
+      "meaning": "study, learning. The plural usually refers to studies or classes."
+    },
+    "word-861": {
+      "meaning": "in order to, so that. Use כדי before an infinitive and כדי ש־ before a clause. כדי ללמוד — in order to study"
+    },
+    "word-862": {
+      "meaning": "car, automobile"
+    },
+    "word-863": {
+      "meaning": "physical education (PE)"
+    },
+    "word-864": {
+      "meaning": "to pay attention, to notice. לשים לב ל־ means to pay attention to someone or something."
     }
   },
   "lexemes": {
@@ -16379,6 +16394,87 @@
       "forms": {
         "fixed": {
           "pronunciations": ["ohd loh"]
+        }
+      }
+    },
+    "word-860": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["lee-MOOD"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["lee-moo-DEEM"],
+          "gloss": "studies, classes"
+        }
+      }
+    },
+    "word-861": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["keh-DAY"]
+        }
+      }
+    },
+    "word-862": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["meh-khoh-NEET"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["meh-khoh-nee-YOHT"]
+        }
+      }
+    },
+    "word-863": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["khee-NOOKH goo-fah-NEE"]
+        }
+      }
+    },
+    "word-864": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lah-SEEM lehv"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["sahm lehv"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["sah-MAH lehv"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sah-MEEM lehv"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sah-MOHT lehv"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["SAHM-tee lehv"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["SAHM-tah lehv"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sahmt lehv"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sahm lehv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["SAH-mah lehv"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["SAHM-noo lehv"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sahm-TEHM lehv"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sahm-TEHN lehv"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["SAH-moo lehv"]
         }
       }
     }

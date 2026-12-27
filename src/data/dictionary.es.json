@@ -2617,6 +2617,21 @@
     },
     "word-859": {
       "meaning": "todavía no, aún no"
+    },
+    "word-860": {
+      "meaning": "estudio, aprendizaje. Para hablar de los estudios o las clases suele usarse el plural."
+    },
+    "word-861": {
+      "meaning": "para, para que. Se usa כדי con infinitivo y כדי ש־ con una oración. כדי ללמוד — para estudiar"
+    },
+    "word-862": {
+      "meaning": "coche, auto, automóvil"
+    },
+    "word-863": {
+      "meaning": "educación física"
+    },
+    "word-864": {
+      "meaning": "prestar atención, fijarse. לשים לב ל־ — prestar atención a alguien o a algo"
     }
   },
   "lexemes": {
@@ -16379,6 +16394,87 @@
       "forms": {
         "fixed": {
           "pronunciations": ["od lo"]
+        }
+      }
+    },
+    "word-860": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["limúd"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["limudím"],
+          "gloss": "estudios, clases"
+        }
+      }
+    },
+    "word-861": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kedéy"]
+        }
+      }
+    },
+    "word-862": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["mechonít"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["mechoniyót"]
+        }
+      }
+    },
+    "word-863": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["chinúch gufaní"]
+        }
+      }
+    },
+    "word-864": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lasím lev"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["sam lev"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["samá lev"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["samím lev"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["samót lev"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sámti lev"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sámta lev"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["samt lev"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sam lev"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sáma lev"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sámnu lev"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["samtém lev"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["samtén lev"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sámu lev"]
         }
       }
     }
