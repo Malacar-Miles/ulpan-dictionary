@@ -2079,7 +2079,7 @@
       "meaning": "религиозный, верующий. О женщине говорят דתייה или דתית. В остальных случаях женская форма — דתית, например מסורת דתית — религиозная традиция"
     },
     "word-680": {
-      "meaning": "быть. В настоящем времени связку обычно опускают. אני בבית — я дома"
+      "meaning": "быть, находиться. В настоящем времени связку обычно опускают. אני בבית — я дома"
     },
     "word-681": {
       "meaning": "не (при запрете или просьбе с глаголом в будущем времени). אל תדאג — не волнуйся"
@@ -2596,6 +2596,27 @@
     },
     "word-852": {
       "meaning": "телеканал"
+    },
+    "word-853": {
+      "meaning": "класть, ставить, надевать. В настоящем времени שמה произносится сама́, в разговорной речи чаще са́ма."
+    },
+    "word-854": {
+      "meaning": "забывать, забыть"
+    },
+    "word-855": {
+      "meaning": "ссориться, спорить. В настоящем времени רבה произносится рава́, в разговорной речи чаще ра́ва."
+    },
+    "word-856": {
+      "meaning": "у кого-либо. אני אצל הרופא — я у врача"
+    },
+    "word-857": {
+      "meaning": "клуб"
+    },
+    "word-858": {
+      "meaning": "парикмахерская"
+    },
+    "word-859": {
+      "meaning": "ещё не, пока нет"
     }
   },
   "lexemes": {
@@ -8111,6 +8132,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["им"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ити́"],
+          "gloss": "со мной"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["итха́"],
+          "gloss": "с тобой"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ита́х"],
+          "gloss": "с тобой"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ито́"],
+          "gloss": "с ним"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["ита́"],
+          "gloss": "с ней"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["ита́ну"],
+          "gloss": "с нами"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["итхе́м"],
+          "gloss": "с вами"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["итхе́н"],
+          "gloss": "с вами"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["ита́м"],
+          "gloss": "с ними"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["ита́н"],
+          "gloss": "с ними"
         }
       }
     },
@@ -16142,6 +16203,182 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["аруци́м"]
+        }
+      }
+    },
+    "word-853": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["ласи́м"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["сам"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["сама́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["сами́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["само́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["са́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["са́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["самт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["сам"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["са́ма"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["са́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["самте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["самте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["са́му"]
+        }
+      }
+    },
+    "word-854": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лишко́ах"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["шохе́ах"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["шоха́хат"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["шохехи́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["шохехо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шаха́хти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шаха́хта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шаха́хт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шаха́х"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шахха́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шаха́хну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шхахте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шхахте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шахху́"]
+        }
+      }
+    },
+    "word-855": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лари́в"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["рав"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["рава́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["рави́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["раво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ра́вти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ра́вта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["равт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["рав"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ра́ва"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ра́вну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["равте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["равте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ра́ву"]
+        }
+      }
+    },
+    "word-856": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["э́цель"]
+        },
+        "phrase": {
+          "pronunciations": ["лиhйо́т э́цель"],
+          "gloss": "быть у кого-либо"
+        }
+      }
+    },
+    "word-857": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["моадо́н"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["моадони́м"]
+        }
+      }
+    },
+    "word-858": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["миспара́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["миспаро́т"]
+        }
+      }
+    },
+    "word-859": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["од ло"]
         }
       }
     }

@@ -2079,7 +2079,7 @@
       "meaning": "religious, observant. For a woman use דתייה or דתית. For other feminine nouns use דתית, as in מסורת דתית (religious tradition)."
     },
     "word-680": {
-      "meaning": "to be (usually omitted in the present tense)"
+      "meaning": "to be, to be located. In the present tense, the linking verb is usually omitted. אני בבית — I’m at home."
     },
     "word-681": {
       "meaning": "don’t (negative command)"
@@ -2596,6 +2596,27 @@
     },
     "word-852": {
       "meaning": "TV channel"
+    },
+    "word-853": {
+      "meaning": "to put, to place, to put on. In the present tense, שמה is pronounced sah-MAH or, in everyday speech, usually SAH-mah."
+    },
+    "word-854": {
+      "meaning": "to forget"
+    },
+    "word-855": {
+      "meaning": "to argue, to quarrel. In the present tense, רבה is pronounced rah-VAH or, in everyday speech, usually RAH-vah."
+    },
+    "word-856": {
+      "meaning": "at someone’s place or office. אני אצל הרופא — I’m at the doctor’s"
+    },
+    "word-857": {
+      "meaning": "club"
+    },
+    "word-858": {
+      "meaning": "hair salon, barbershop"
+    },
+    "word-859": {
+      "meaning": "not yet"
     }
   },
   "lexemes": {
@@ -8111,6 +8132,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["eem"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ee-TEE"],
+          "gloss": "with me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["eet-KHAH"],
+          "gloss": "with you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ee-TAKH"],
+          "gloss": "with you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ee-TOH"],
+          "gloss": "with him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["ee-TAH"],
+          "gloss": "with her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["ee-TAH-noo"],
+          "gloss": "with us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["eet-KHEHM"],
+          "gloss": "with you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["eet-KHEHN"],
+          "gloss": "with you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["ee-TAHM"],
+          "gloss": "with them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["ee-TAHN"],
+          "gloss": "with them"
         }
       }
     },
@@ -16142,6 +16203,182 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["ah-roo-TSEEM"]
+        }
+      }
+    },
+    "word-853": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lah-SEEM"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["sahm"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["sah-MAH"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sah-MEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sah-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["SAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["SAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sahmt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sahm"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["SAH-mah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["SAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["SAH-moo"]
+        }
+      }
+    },
+    "word-854": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leesh-KOH-akh"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["shoh-KHEH-akh"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["shoh-KHAH-khaht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["shoh-kheh-KHEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["shoh-kheh-KHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shah-KHAKH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shah-KHAKH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shah-KHAKHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shah-KHAKH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shahkh-KHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shah-KHAKH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shkhahkh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shkhahkh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shahkh-KHOO"]
+        }
+      }
+    },
+    "word-855": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lah-REEV"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["rahv"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["rah-VAH"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["rah-VEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["rah-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["RAHV-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["RAHV-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["rahvt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["rahv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["RAH-vah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["RAHV-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["rahv-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["rahv-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["RAH-voo"]
+        }
+      }
+    },
+    "word-856": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["EH-tsehl"]
+        },
+        "phrase": {
+          "pronunciations": ["leeh-YOHT EH-tsehl"],
+          "gloss": "to be at someone’s place or office"
+        }
+      }
+    },
+    "word-857": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["moh-ah-DOHN"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["moh-ah-doh-NEEM"]
+        }
+      }
+    },
+    "word-858": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["mees-pah-RAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["mees-pah-ROHT"]
+        }
+      }
+    },
+    "word-859": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ohd loh"]
         }
       }
     }

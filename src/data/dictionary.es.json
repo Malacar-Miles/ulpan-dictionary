@@ -2079,7 +2079,7 @@
       "meaning": "religioso, creyente. Para una mujer se usa דתייה o דתית. En los demás casos, la forma femenina es דתית, por ejemplo מסורת דתית — tradición religiosa"
     },
     "word-680": {
-      "meaning": "ser, estar. En presente suele omitirse la cópula. אני בבית — estoy en casa"
+      "meaning": "ser, estar, encontrarse en un lugar. En presente suele omitirse la cópula. אני בבית — estoy en casa"
     },
     "word-681": {
       "meaning": "no (para prohibiciones o peticiones, con el verbo en futuro). אל תדאג — no te preocupes"
@@ -2596,6 +2596,27 @@
     },
     "word-852": {
       "meaning": "canal de televisión"
+    },
+    "word-853": {
+      "meaning": "poner, colocar, ponerse. En presente, שמה se pronuncia samá, pero en el habla coloquial suele decirse sáma."
+    },
+    "word-854": {
+      "meaning": "olvidar"
+    },
+    "word-855": {
+      "meaning": "pelearse, discutir. En presente, רבה se pronuncia ravá, pero en el habla coloquial suele decirse ráva."
+    },
+    "word-856": {
+      "meaning": "en casa de alguien, en la consulta de un profesional. אני אצל הרופא — estoy en la consulta del médico"
+    },
+    "word-857": {
+      "meaning": "club"
+    },
+    "word-858": {
+      "meaning": "peluquería, barbería"
+    },
+    "word-859": {
+      "meaning": "todavía no, aún no"
     }
   },
   "lexemes": {
@@ -8111,6 +8132,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["im"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ití"],
+          "gloss": "conmigo"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["itchá"],
+          "gloss": "contigo"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["itách"],
+          "gloss": "contigo"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["itó"],
+          "gloss": "con él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["itá"],
+          "gloss": "con ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["itánu"],
+          "gloss": "con nosotros, con nosotras"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["itchém"],
+          "gloss": "con ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["itchén"],
+          "gloss": "con ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["itám"],
+          "gloss": "con ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["itán"],
+          "gloss": "con ellas"
         }
       }
     },
@@ -16142,6 +16203,182 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["aruzím"]
+        }
+      }
+    },
+    "word-853": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lasím"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["sam"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["samá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["samím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["samót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["samt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sam"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sáma"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["samtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["samtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sámu"]
+        }
+      }
+    },
+    "word-854": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lishkóach"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["shochéach"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["shocháchat"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["shochechím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["shochechót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shacháchti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shacháchta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shachácht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shachách"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shachchá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shacháchnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shchachtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shchachtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shachchú"]
+        }
+      }
+    },
+    "word-855": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["larív"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["rav"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["ravá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ravím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ravót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["rávti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["rávta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ravt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["rav"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ráva"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["rávnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ravtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ravtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["rávu"]
+        }
+      }
+    },
+    "word-856": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["ézel"]
+        },
+        "phrase": {
+          "pronunciations": ["lihyót ézel"],
+          "gloss": "estar en casa de alguien o en su consulta"
+        }
+      }
+    },
+    "word-857": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["moadón"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["moadoním"]
+        }
+      }
+    },
+    "word-858": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["mispará"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["misparót"]
+        }
+      }
+    },
+    "word-859": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["od lo"]
         }
       }
     }
