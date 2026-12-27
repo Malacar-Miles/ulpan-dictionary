@@ -1,5 +1,20 @@
 import { expect, test } from '@playwright/test';
 
+test('the infinitive caption stays visible when the meaning is hidden', async ({ page }) => {
+  await page.addInitScript(() => localStorage.setItem('ulpan-dictionary-language', 'en'));
+  await page.goto('/');
+  await page.getByRole('searchbox').fill('ללמוד');
+  const card = page.getByRole('article').first();
+  await page.getByRole('checkbox', { name: 'Translation', exact: true }).uncheck();
+  await card.getByRole('button', { name: /ללמוד/ }).click();
+  await expect(card.getByText('Infinitive')).toBeVisible();
+  await expect(card.locator('[data-translation-blur]')).toHaveCount(1);
+  await expect(card.locator('p [data-translation-blur] button')).toHaveAttribute(
+    'aria-expanded',
+    'false',
+  );
+});
+
 test('translation practice reveals descriptions and table cells without affecting print', async ({
   page,
 }, testInfo) => {
@@ -7,10 +22,10 @@ test('translation practice reveals descriptions and table cells without affectin
   await page.goto('/');
   const preference = page.getByRole('checkbox', { name: 'Перевод', exact: true });
   await expect(preference).toBeChecked();
-  await page.getByRole('searchbox').fill('ללמוד');
+  await page.getByRole('searchbox').fill('כתובת');
   await preference.uncheck();
   const card = page.locator('article').first();
-  const expand = card.getByRole('button', { name: 'Формы слова ללמוד', exact: true });
+  const expand = card.getByRole('button', { name: 'Формы слова כתובת', exact: true });
   const description = card.getByRole('button', { name: 'Показать перевод на 5 секунд' }).last();
   await expect(description).toHaveCSS('backdrop-filter', 'blur(12px)');
   await expect(description).toHaveCSS('transition-duration', '0.16s, 0.16s, 0.16s, 0.16s');
@@ -52,10 +67,10 @@ test('translation practice reveals descriptions and table cells without affectin
 test('nested translations stay masked throughout expansion', async ({ page }, testInfo) => {
   await page.emulateMedia({ reducedMotion: 'no-preference' });
   await page.goto('/');
-  await page.getByRole('searchbox').fill('ללמוד');
+  await page.getByRole('searchbox').fill('כתובת');
   await page.getByRole('checkbox', { name: 'Перевод', exact: true }).uncheck();
   const card = page.locator('article').first();
-  await card.getByRole('button', { name: 'Формы слова ללמוד', exact: true }).click();
+  await card.getByRole('button', { name: 'Формы слова כתובת', exact: true }).click();
   await card.evaluate((element) => {
     for (const animation of element.getAnimations({ subtree: true })) {
       animation.pause();

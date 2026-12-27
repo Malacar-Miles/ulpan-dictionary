@@ -57,7 +57,7 @@ export const VerbGrid = ({ entry, query, pointed, hebrew, translate, tense, choo
     <div className={styles.verb}>
       <div className={styles.heading}>
         <div>
-          {translate(base.label)}
+          {base.label}
           {reading(base)}
         </div>
         <div>{hebrew(base)}</div>
