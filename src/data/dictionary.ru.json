@@ -2674,6 +2674,12 @@
     },
     "word-878": {
       "meaning": "речь, разговор"
+    },
+    "word-879": {
+      "meaning": "сохранять, хранить, беречь, охранять. לשמור על חום הגוף — сохранять тепло тела"
+    },
+    "word-880": {
+      "meaning": "жакет, пиджак, короткая куртка"
     }
   },
   "lexemes": {
@@ -16831,6 +16837,62 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["дибури́м"]
+        }
+      }
+    },
+    "word-879": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лишмо́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["шоме́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["шоме́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["шомри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["шомро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["шама́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["шама́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["шама́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["шама́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["шамра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["шама́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["шмарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["шмарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["шамру́"]
+        }
+      }
+    },
+    "word-880": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["жаке́т"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["жаке́тим"]
         }
       }
     }

@@ -3556,6 +3556,16 @@
               "defaultFormId": "noun-masculine-singular"
             }
           ]
+        },
+        {
+          "id": "word-880",
+          "addedAt": "2026-12-28",
+          "items": [
+            {
+              "lexemeId": "word-880",
+              "defaultFormId": "noun-masculine-singular"
+            }
+          ]
         }
       ],
       "id": "places"
@@ -6493,6 +6503,16 @@
           "items": [
             {
               "lexemeId": "word-877",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-879",
+          "addedAt": "2026-12-28",
+          "items": [
+            {
+              "lexemeId": "word-879",
               "defaultFormId": "infinitive"
             }
           ]
@@ -64123,6 +64143,249 @@
             {
               "hebrew": "דיבורים",
               "hebrewWithNiqqud": "דִּבּוּרִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-879": {
+      "lemma": "לשמור",
+      "binyan": "פעל",
+      "partOfSpeech": "verb",
+      "root": "ש־מ־ר",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "לשמור",
+              "hebrewWithNiqqud": "לִשְׁמֹר"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שומר",
+              "hebrewWithNiqqud": "שׁוֹמֵר"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שומרת",
+              "hebrewWithNiqqud": "שׁוֹמֶרֶת"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שומרים",
+              "hebrewWithNiqqud": "שׁוֹמְרִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שומרות",
+              "hebrewWithNiqqud": "שׁוֹמְרוֹת"
+            }
+          ]
+        },
+        {
+          "id": "past-1-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שמרתי",
+              "hebrewWithNiqqud": "שָׁמַרְתִּי"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שמרת",
+              "hebrewWithNiqqud": "שָׁמַרְתָּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שמרת",
+              "hebrewWithNiqqud": "שָׁמַרְתְּ"
+            }
+          ]
+        },
+        {
+          "id": "past-3-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שמר",
+              "hebrewWithNiqqud": "שָׁמַר"
+            }
+          ]
+        },
+        {
+          "id": "past-3-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "שמרה",
+              "hebrewWithNiqqud": "שָׁמְרָה"
+            }
+          ]
+        },
+        {
+          "id": "past-1-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שמרנו",
+              "hebrewWithNiqqud": "שָׁמַרְנוּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שמרתם",
+              "hebrewWithNiqqud": "שְׁמַרְתֶּם"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שמרתן",
+              "hebrewWithNiqqud": "שְׁמַרְתֶּן"
+            }
+          ]
+        },
+        {
+          "id": "past-3-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "שמרו",
+              "hebrewWithNiqqud": "שָׁמְרוּ"
+            }
+          ]
+        }
+      ]
+    },
+    "word-880": {
+      "lemma": "ז׳קט",
+      "partOfSpeech": "noun",
+      "root": null,
+      "forms": [
+        {
+          "id": "noun-masculine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ז׳קט",
+              "hebrewWithNiqqud": "זָ׳קֵט"
+            }
+          ]
+        },
+        {
+          "id": "noun-masculine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "ז׳קטים",
+              "hebrewWithNiqqud": "זָ׳קֵטִים"
             }
           ]
         }

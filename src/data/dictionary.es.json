@@ -1,7 +1,7 @@
 {
   "schemaVersion": 3,
   "locale": "es",
-  "intro": "La pronunciación es aproximada; la tilde indica el acento. h representa una ה pronunciada; ch, el sonido de ח o כ sin dagesh; sh, el de שׁ; z, el de צ (ts). s representa tanto ס/שׂ como ז. g siempre representa el sonido de «gato», incluso ante e o i; y representa el sonido de י consonántica. Son convenciones personales de aprendizaje, no reglas de ortografía española. Se incluyen ejemplos y aclaraciones.",
+  "intro": "La pronunciación es aproximada; la tilde indica el acento. h representa una ה pronunciada; ch, el sonido de ח o כ sin dagesh; sh, el de שׁ; z, el de צ (ts). s representa tanto ס/שׂ como ז. zh representa el sonido de ז׳. g siempre representa el sonido de «gato», incluso ante e o i; y representa el sonido de י consonántica. Son convenciones personales de aprendizaje, no reglas de ortografía española. Se incluyen ejemplos y aclaraciones.",
   "sections": {
     "greetings": {
       "title": "Saludos y comunicación",
@@ -2674,6 +2674,12 @@
     },
     "word-878": {
       "meaning": "habla, conversación"
+    },
+    "word-879": {
+      "meaning": "conservar, guardar, cuidar, vigilar. לשמור על חום הגוף — mantener el calor corporal"
+    },
+    "word-880": {
+      "meaning": "chaqueta, saco"
     }
   },
   "lexemes": {
@@ -16831,6 +16837,62 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["diburím"]
+        }
+      }
+    },
+    "word-879": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lishmór"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["shomér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["shoméret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["shomrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["shomrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shamárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shamárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shamárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shamár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shamrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shamárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shmartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shmartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shamrú"]
+        }
+      }
+    },
+    "word-880": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["zhakét"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["zhakétim"]
         }
       }
     }

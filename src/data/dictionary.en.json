@@ -2674,6 +2674,12 @@
     },
     "word-878": {
       "meaning": "speech, conversation"
+    },
+    "word-879": {
+      "meaning": "to keep, to preserve, to save, to guard. לשמור על חום הגוף — to retain body heat"
+    },
+    "word-880": {
+      "meaning": "jacket, blazer"
     }
   },
   "lexemes": {
@@ -16831,6 +16837,62 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["dee-boo-REEM"]
+        }
+      }
+    },
+    "word-879": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leesh-MOHR"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["shoh-MEHR"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["shoh-MEH-reht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["shohm-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["shohm-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["shah-MAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["shah-MAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["shah-MAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["shah-MAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["shahm-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["shah-MAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["shmahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["shmahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["shahm-ROO"]
+        }
+      }
+    },
+    "word-880": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["zhah-KEHT"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["zhah-KEH-teem"]
         }
       }
     }
