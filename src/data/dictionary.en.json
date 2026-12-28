@@ -2658,7 +2658,7 @@
       "meaning": "scarf"
     },
     "word-873": {
-      "meaning": "glove"
+      "meaning": "gloves. זוג כפפות — a pair of gloves"
     },
     "word-874": {
       "meaning": "sweater"
@@ -16711,7 +16711,8 @@
     "word-873": {
       "forms": {
         "noun-feminine-singular": {
-          "pronunciations": ["kfah-FAH"]
+          "pronunciations": ["kfah-FAH"],
+          "gloss": "glove"
         },
         "noun-feminine-plural": {
           "pronunciations": ["kfah-FOHT"]

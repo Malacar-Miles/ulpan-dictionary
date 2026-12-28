@@ -2658,7 +2658,7 @@
       "meaning": "bufanda"
     },
     "word-873": {
-      "meaning": "guante"
+      "meaning": "guantes. זוג כפפות — un par de guantes"
     },
     "word-874": {
       "meaning": "suéter"
@@ -16711,7 +16711,8 @@
     "word-873": {
       "forms": {
         "noun-feminine-singular": {
-          "pronunciations": ["kfafá"]
+          "pronunciations": ["kfafá"],
+          "gloss": "guante"
         },
         "noun-feminine-plural": {
           "pronunciations": ["kfafót"]

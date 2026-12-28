@@ -2658,7 +2658,7 @@
       "meaning": "шарф"
     },
     "word-873": {
-      "meaning": "перчатка"
+      "meaning": "перчатки. זוג כפפות — пара перчаток"
     },
     "word-874": {
       "meaning": "свитер"
@@ -16711,7 +16711,8 @@
     "word-873": {
       "forms": {
         "noun-feminine-singular": {
-          "pronunciations": ["кфафа́"]
+          "pronunciations": ["кфафа́"],
+          "gloss": "перчатка"
         },
         "noun-feminine-plural": {
           "pronunciations": ["кфафо́т"]
