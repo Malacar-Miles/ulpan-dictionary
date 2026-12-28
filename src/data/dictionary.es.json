@@ -2632,6 +2632,48 @@
     },
     "word-864": {
       "meaning": "prestar atención, fijarse. לשים לב ל־ — prestar atención a alguien o a algo"
+    },
+    "word-865": {
+      "meaning": "moverse, desplazarse. En presente, זזה se pronuncia sasá o sása. En pasado se pronuncia sása."
+    },
+    "word-866": {
+      "meaning": "árbol"
+    },
+    "word-867": {
+      "meaning": "celebrar, festejar"
+    },
+    "word-868": {
+      "meaning": "vestido"
+    },
+    "word-869": {
+      "meaning": "pantalones"
+    },
+    "word-870": {
+      "meaning": "parar, detenerse, detener a alguien"
+    },
+    "word-871": {
+      "meaning": "conviene, vale la pena. כדאי לזוז — conviene moverse"
+    },
+    "word-872": {
+      "meaning": "bufanda"
+    },
+    "word-873": {
+      "meaning": "guante"
+    },
+    "word-874": {
+      "meaning": "suéter"
+    },
+    "word-875": {
+      "meaning": "ponerse algo en la cabeza, vendar una herida. לחבוש כובע — ponerse un sombrero"
+    },
+    "word-876": {
+      "meaning": "sombrero, gorro, gorra"
+    },
+    "word-877": {
+      "meaning": "caer, caerse"
+    },
+    "word-878": {
+      "meaning": "habla, conversación"
     }
   },
   "lexemes": {
@@ -16475,6 +16517,320 @@
         },
         "past-3-plural": {
           "pronunciations": ["sámu lev"]
+        }
+      }
+    },
+    "word-865": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lasús"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["sas"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["sasá", "sása"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sasím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sasót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sásti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sásta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sast"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sas"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sása"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sásnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["sastém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["sastén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sásu"]
+        }
+      }
+    },
+    "word-866": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ez"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ezím"]
+        }
+      }
+    },
+    "word-867": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lachgóg", "lachóg"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["chogég"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["chogéget"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["chogegím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["chogegót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chagágti", "chagóti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chagágta", "chagóta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chagágt", "chagót"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chagág"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chagegá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chagágnu", "chagónu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chagagtém", "chagotém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chagagtén", "chagotén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chagegú"]
+        }
+      }
+    },
+    "word-868": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["simlá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["smalót"]
+        }
+      }
+    },
+    "word-869": {
+      "forms": {
+        "noun-masculine-dual": {
+          "pronunciations": ["michnasáyim"]
+        }
+      }
+    },
+    "word-870": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["laazór"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["ozér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["ozéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ozrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ozrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["azárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["azárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["azárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["azár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["azrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["azárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["azartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["azartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["azrú"]
+        }
+      }
+    },
+    "word-871": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["kedáy"]
+        }
+      }
+    },
+    "word-872": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["zaíf"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["zeifím"]
+        }
+      }
+    },
+    "word-873": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["kfafá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["kfafót"]
+        }
+      }
+    },
+    "word-874": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["svéder"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["svéderim"]
+        }
+      }
+    },
+    "word-875": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lachbósh", "lachavósh"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["chovésh"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["chovéshet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["chovshím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["chovshót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chaváshti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chaváshta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chavásht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chavásh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chavshá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chaváshnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chavashtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chavashtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chavshú"]
+        }
+      }
+    },
+    "word-876": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ková", "kóva"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["kovaím"]
+        }
+      }
+    },
+    "word-877": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lipól"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["nofél"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["nofélet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["noflím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["noflót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nafálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nafálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nafált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nafál"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["naflá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nafálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nefaltém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nefaltén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["naflú"]
+        }
+      }
+    },
+    "word-878": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["dibúr"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["diburím"]
         }
       }
     }

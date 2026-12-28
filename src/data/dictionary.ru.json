@@ -2632,6 +2632,48 @@
     },
     "word-864": {
       "meaning": "обращать внимание, замечать. לשים לב ל־ — обращать внимание на кого-либо или что-либо"
+    },
+    "word-865": {
+      "meaning": "двигаться, сдвинуться с места. В настоящем времени זזה произносится заза́ или за́за, в прошедшем — за́за."
+    },
+    "word-866": {
+      "meaning": "дерево"
+    },
+    "word-867": {
+      "meaning": "праздновать, отмечать"
+    },
+    "word-868": {
+      "meaning": "платье"
+    },
+    "word-869": {
+      "meaning": "брюки, штаны"
+    },
+    "word-870": {
+      "meaning": "останавливаться, останавливать, задерживать"
+    },
+    "word-871": {
+      "meaning": "стоит, имеет смысл. כדאי לזוז — стоит подвинуться"
+    },
+    "word-872": {
+      "meaning": "шарф"
+    },
+    "word-873": {
+      "meaning": "перчатка"
+    },
+    "word-874": {
+      "meaning": "свитер"
+    },
+    "word-875": {
+      "meaning": "надевать головной убор, перевязывать рану. לחבוש כובע — надеть шапку"
+    },
+    "word-876": {
+      "meaning": "головной убор, шапка, шляпа, кепка"
+    },
+    "word-877": {
+      "meaning": "падать"
+    },
+    "word-878": {
+      "meaning": "речь, разговор"
     }
   },
   "lexemes": {
@@ -16475,6 +16517,320 @@
         },
         "past-3-plural": {
           "pronunciations": ["са́му лев"]
+        }
+      }
+    },
+    "word-865": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лазу́з"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["заз"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["заза́", "за́за"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["зази́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["зазо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["за́зти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["за́зта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["зазт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["заз"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["за́за"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["за́зну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["зазте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["зазте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["за́зу"]
+        }
+      }
+    },
+    "word-866": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["эц"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["эци́м"]
+        }
+      }
+    },
+    "word-867": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лахго́г", "лахо́г"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["хоге́г"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["хоге́гет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["хогеги́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["хогего́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хага́гти", "хаго́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хага́гта", "хаго́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хага́гт", "хаго́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хага́г"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хагега́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хага́гну", "хаго́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хагагте́м", "хаготе́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хагагте́н", "хаготе́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хагегу́"]
+        }
+      }
+    },
+    "word-868": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["симла́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["смало́т"]
+        }
+      }
+    },
+    "word-869": {
+      "forms": {
+        "noun-masculine-dual": {
+          "pronunciations": ["михнаса́йим"]
+        }
+      }
+    },
+    "word-870": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лаацо́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["оце́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["оце́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["оцри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["оцро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["аца́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["аца́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["аца́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["аца́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ацра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["аца́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ацарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ацарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ацру́"]
+        }
+      }
+    },
+    "word-871": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["кеда́й"]
+        }
+      }
+    },
+    "word-872": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["цаи́ф"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["цеифи́м"]
+        }
+      }
+    },
+    "word-873": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["кфафа́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["кфафо́т"]
+        }
+      }
+    },
+    "word-874": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["све́дер"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["све́дерим"]
+        }
+      }
+    },
+    "word-875": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лахбо́ш", "лахаво́ш"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["хове́ш"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["хове́шет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ховши́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ховшо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хава́шти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хава́шта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хава́шт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хава́ш"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хавша́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хава́шну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хаваште́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хаваште́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хавшу́"]
+        }
+      }
+    },
+    "word-876": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["кова́", "ко́ва"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["коваи́м"]
+        }
+      }
+    },
+    "word-877": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["липо́л"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["нофе́л"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["нофе́лет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["нофли́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["нофло́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["нафа́лти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["нафа́лта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["нафа́лт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["нафа́л"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["нафла́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["нафа́лну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["нефалте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["нефалте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["нафлу́"]
+        }
+      }
+    },
+    "word-878": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["дибу́р"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["дибури́м"]
         }
       }
     }
