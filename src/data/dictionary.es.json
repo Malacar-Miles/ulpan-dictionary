@@ -2680,6 +2680,45 @@
     },
     "word-880": {
       "meaning": "chaqueta, saco"
+    },
+    "word-881": {
+      "meaning": "bailar"
+    },
+    "word-882": {
+      "meaning": "fresco"
+    },
+    "word-883": {
+      "meaning": "tibio, cálido y agradable"
+    },
+    "word-884": {
+      "meaning": "más de, más que"
+    },
+    "word-885": {
+      "meaning": "menos de, menos que"
+    },
+    "word-886": {
+      "meaning": "ponerse calcetines o medias"
+    },
+    "word-887": {
+      "meaning": "calcetín. En hebreo se admite tanto el masculino como el femenino."
+    },
+    "word-888": {
+      "meaning": "calzarse, ponerse los zapatos"
+    },
+    "word-889": {
+      "meaning": "falda"
+    },
+    "word-890": {
+      "meaning": "camiseta sin mangas, camiseta interior"
+    },
+    "word-891": {
+      "meaning": "traje de baño"
+    },
+    "word-892": {
+      "meaning": "manga"
+    },
+    "word-893": {
+      "meaning": "sandalia"
     }
   },
   "lexemes": {
@@ -16642,6 +16681,14 @@
       "forms": {
         "noun-masculine-dual": {
           "pronunciations": ["michnasáyim"]
+        },
+        "phrase-short": {
+          "gloss": "pantalones cortos",
+          "pronunciations": ["michnasáyim kzarím"]
+        },
+        "phrase-long": {
+          "gloss": "pantalones largos",
+          "pronunciations": ["michnasáyim arukím"]
         }
       }
     },
@@ -16894,6 +16941,252 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["zhakétim"]
+        }
+      }
+    },
+    "word-881": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lirkód"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["rokéd"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["rokédet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["rokdím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["rokdót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["rakádeti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["rakádeta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["rakádet"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["rakád"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["rakdá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["rakádnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["rekadetém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["rekadetén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["rakdú"]
+        }
+      }
+    },
+    "word-882": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["karír"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["krirá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["krirím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["krirót"]
+        }
+      }
+    },
+    "word-883": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["chamím"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["chamimá"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["chamimím"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["chamimót"]
+        }
+      }
+    },
+    "word-884": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["yotér mi-"]
+        }
+      }
+    },
+    "word-885": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["pachót mi-"]
+        }
+      }
+    },
+    "word-886": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["ligróv"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["gorév"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["gorévet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["gorvím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["gorvót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["garávti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["garávta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["garávt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["garáv"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["garvá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["garávnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["gravtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["gravtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["garvú"]
+        }
+      }
+    },
+    "word-887": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["gérev"]
+        },
+        "noun-masculine-dual": {
+          "pronunciations": ["garbáyim"],
+          "gloss": "calcetines"
+        }
+      }
+    },
+    "word-888": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["linól"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["noél"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["noélet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["noalím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["noalót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["naálti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["naálta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["naált"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["naál"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["naalá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["naálnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nealtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nealtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["naalú"]
+        }
+      }
+    },
+    "word-889": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chazaít"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chazaiyót"]
+        }
+      }
+    },
+    "word-890": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["gufiyá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["gufiyót"]
+        }
+      }
+    },
+    "word-891": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["béged yam"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["bigdéy yam"]
+        }
+      }
+    },
+    "word-892": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["sharvúl"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["sharvulím"]
+        }
+      }
+    },
+    "word-893": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["sandál"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["sandalím"],
+          "gloss": "sandalias"
         }
       }
     }

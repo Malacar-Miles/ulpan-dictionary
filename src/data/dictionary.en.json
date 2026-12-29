@@ -2680,6 +2680,45 @@
     },
     "word-880": {
       "meaning": "jacket, blazer"
+    },
+    "word-881": {
+      "meaning": "to dance"
+    },
+    "word-882": {
+      "meaning": "cool, slightly cold"
+    },
+    "word-883": {
+      "meaning": "pleasantly warm, lukewarm"
+    },
+    "word-884": {
+      "meaning": "more than"
+    },
+    "word-885": {
+      "meaning": "less than, fewer than"
+    },
+    "word-886": {
+      "meaning": "to put on socks or stockings"
+    },
+    "word-887": {
+      "meaning": "sock. In Hebrew, both masculine and feminine agreement are correct."
+    },
+    "word-888": {
+      "meaning": "to put on shoes or other footwear"
+    },
+    "word-889": {
+      "meaning": "skirt"
+    },
+    "word-890": {
+      "meaning": "tank top, undershirt"
+    },
+    "word-891": {
+      "meaning": "swimsuit, swim trunks"
+    },
+    "word-892": {
+      "meaning": "sleeve"
+    },
+    "word-893": {
+      "meaning": "sandal"
     }
   },
   "lexemes": {
@@ -16642,6 +16681,14 @@
       "forms": {
         "noun-masculine-dual": {
           "pronunciations": ["meekh-nah-SAH-yeem"]
+        },
+        "phrase-short": {
+          "gloss": "shorts",
+          "pronunciations": ["meekh-nah-SAH-yeem ktsah-REEM"]
+        },
+        "phrase-long": {
+          "gloss": "long pants",
+          "pronunciations": ["meekh-nah-SAH-yeem ah-roo-KEEM"]
         }
       }
     },
@@ -16894,6 +16941,252 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["zhah-KEH-teem"]
+        }
+      }
+    },
+    "word-881": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leer-KOHD"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["roh-KEHD"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["roh-KEH-deht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["rohk-DEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["rohk-DOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["rah-KAH-deh-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["rah-KAH-deh-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["rah-KAH-deht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["rah-KAHD"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["rahk-DAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["rah-KAHD-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["reh-kah-deh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["reh-kah-deh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["rahk-DOO"]
+        }
+      }
+    },
+    "word-882": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["kah-REER"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["kree-RAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["kree-REEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["kree-ROHT"]
+        }
+      }
+    },
+    "word-883": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["khah-MEEM"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["khah-mee-MAH"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["khah-mee-MEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["khah-mee-MOHT"]
+        }
+      }
+    },
+    "word-884": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["yoh-TEHR mee-"]
+        }
+      }
+    },
+    "word-885": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["pah-KHOHT mee-"]
+        }
+      }
+    },
+    "word-886": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leeg-ROHV"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["goh-REHV"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["goh-REH-veht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["gohr-VEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["gohr-VOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["gah-RAHV-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["gah-RAHV-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["gah-RAHVT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["gah-RAHV"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["gahr-VAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["gah-RAHV-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["grahv-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["grahv-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["gahr-VOO"]
+        }
+      }
+    },
+    "word-887": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["GEH-rehv"]
+        },
+        "noun-masculine-dual": {
+          "pronunciations": ["gahr-BAH-yeem"],
+          "gloss": "socks"
+        }
+      }
+    },
+    "word-888": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leen-OHL"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["noh-EHL"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["noh-EH-leht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["noh-ah-LEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["noh-ah-LOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nah-AHL-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nah-AHL-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nah-AHLT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nah-AHL"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nah-ah-LAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nah-AHL-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["neh-ahl-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["neh-ahl-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nah-ah-LOO"]
+        }
+      }
+    },
+    "word-889": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["khah-tsah-EET"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["khah-tsah-ee-YOHT"]
+        }
+      }
+    },
+    "word-890": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["goo-fee-YAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["goo-fee-YOHT"]
+        }
+      }
+    },
+    "word-891": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["BEH-gehd yahm"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["beeg-DAY yahm"]
+        }
+      }
+    },
+    "word-892": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["shahr-VOOL"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["shahr-voo-LEEM"]
+        }
+      }
+    },
+    "word-893": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["sahn-DAHL"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["sahn-dah-LEEM"],
+          "gloss": "sandals"
         }
       }
     }

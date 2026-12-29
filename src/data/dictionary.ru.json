@@ -2680,6 +2680,45 @@
     },
     "word-880": {
       "meaning": "жакет, пиджак, короткая куртка"
+    },
+    "word-881": {
+      "meaning": "танцевать"
+    },
+    "word-882": {
+      "meaning": "прохладный"
+    },
+    "word-883": {
+      "meaning": "приятно тёплый, тепловатый"
+    },
+    "word-884": {
+      "meaning": "больше чем, более"
+    },
+    "word-885": {
+      "meaning": "меньше чем, менее"
+    },
+    "word-886": {
+      "meaning": "надевать носки или чулки"
+    },
+    "word-887": {
+      "meaning": "носок. В иврите допустимы и мужской, и женский род."
+    },
+    "word-888": {
+      "meaning": "обуваться, надевать обувь"
+    },
+    "word-889": {
+      "meaning": "юбка"
+    },
+    "word-890": {
+      "meaning": "майка"
+    },
+    "word-891": {
+      "meaning": "купальник, плавки"
+    },
+    "word-892": {
+      "meaning": "рукав"
+    },
+    "word-893": {
+      "meaning": "сандалия"
     }
   },
   "lexemes": {
@@ -16642,6 +16681,14 @@
       "forms": {
         "noun-masculine-dual": {
           "pronunciations": ["михнаса́йим"]
+        },
+        "phrase-short": {
+          "gloss": "шорты",
+          "pronunciations": ["михнаса́йим кцари́м"]
+        },
+        "phrase-long": {
+          "gloss": "длинные брюки",
+          "pronunciations": ["михнаса́йим аруки́м"]
         }
       }
     },
@@ -16894,6 +16941,252 @@
         },
         "noun-masculine-plural": {
           "pronunciations": ["жаке́тим"]
+        }
+      }
+    },
+    "word-881": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лирко́д"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["рокэ́д"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["рокэ́дет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["рокди́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["рокдо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["рака́дети"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["рака́дета"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["рака́дет"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["рака́д"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ракда́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["рака́дну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["рекадете́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["рекадете́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ракду́"]
+        }
+      }
+    },
+    "word-882": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["кари́р"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["крира́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["крири́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["криро́т"]
+        }
+      }
+    },
+    "word-883": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["хами́м"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["хамима́"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["хамими́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["хамимо́т"]
+        }
+      }
+    },
+    "word-884": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["йотэ́р ми-"]
+        }
+      }
+    },
+    "word-885": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["пахо́т ми-"]
+        }
+      }
+    },
+    "word-886": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лигро́в"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["горэ́в"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["горэ́вет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["горви́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["горво́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["гара́вти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["гара́вта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["гара́вт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["гара́в"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["гарва́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["гара́вну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["гравте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["гравте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["гарву́"]
+        }
+      }
+    },
+    "word-887": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["гэ́рев"]
+        },
+        "noun-masculine-dual": {
+          "pronunciations": ["гарба́йим"],
+          "gloss": "носки"
+        }
+      }
+    },
+    "word-888": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["линъо́ль"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["ноэ́ль"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["ноэ́лет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ноали́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ноало́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["наа́льти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["наа́льта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["наа́льт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["наа́ль"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["наала́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["наа́льну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["неальте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["неальте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["наалу́"]
+        }
+      }
+    },
+    "word-889": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хацаи́т"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хацаийо́т"]
+        }
+      }
+    },
+    "word-890": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["гуфия́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["гуфийо́т"]
+        }
+      }
+    },
+    "word-891": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["бе́гед ям"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["бигдэ́й ям"]
+        }
+      }
+    },
+    "word-892": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["шарву́ль"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["шарвули́м"]
+        }
+      }
+    },
+    "word-893": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["санда́ль"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["сандали́м"],
+          "gloss": "сандалии"
         }
       }
     }
