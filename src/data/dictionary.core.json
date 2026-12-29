@@ -6606,6 +6606,26 @@
               "defaultFormId": "infinitive"
             }
           ]
+        },
+        {
+          "id": "word-894",
+          "addedAt": "2026-12-29",
+          "items": [
+            {
+              "lexemeId": "word-894",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-895",
+          "addedAt": "2026-12-29",
+          "items": [
+            {
+              "lexemeId": "word-895",
+              "defaultFormId": "infinitive"
+            }
+          ]
         }
       ],
       "id": "verbs"
@@ -65535,6 +65555,422 @@
             {
               "hebrew": "סנדלים",
               "hebrewWithNiqqud": "סַנְדָּלִים"
+            }
+          ]
+        }
+      ]
+    },
+    "word-894": {
+      "lemma": "להיפגש",
+      "partOfSpeech": "verb",
+      "binyan": "נפעל",
+      "root": "פ־ג־ש",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "להיפגש",
+              "hebrewWithNiqqud": "לְהִפָּגֵשׁ"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגש",
+              "hebrewWithNiqqud": "נִפְגָּשׁ"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשת",
+              "hebrewWithNiqqud": "נִפְגֶּשֶׁת"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשים",
+              "hebrewWithNiqqud": "נִפְגָּשִׁים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשות",
+              "hebrewWithNiqqud": "נִפְגָּשׁוֹת"
+            }
+          ]
+        },
+        {
+          "id": "past-1-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשתי",
+              "hebrewWithNiqqud": "נִפְגַּשְׁתִּי"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשת",
+              "hebrewWithNiqqud": "נִפְגַּשְׁתָּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשת",
+              "hebrewWithNiqqud": "נִפְגַּשְׁתְּ"
+            }
+          ]
+        },
+        {
+          "id": "past-3-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגש",
+              "hebrewWithNiqqud": "נִפְגַּשׁ"
+            }
+          ]
+        },
+        {
+          "id": "past-3-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשה",
+              "hebrewWithNiqqud": "נִפְגְּשָׁה"
+            }
+          ]
+        },
+        {
+          "id": "past-1-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשנו",
+              "hebrewWithNiqqud": "נִפְגַּשְׁנוּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשתם",
+              "hebrewWithNiqqud": "נִפְגַּשְׁתֶּם"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשתן",
+              "hebrewWithNiqqud": "נִפְגַּשְׁתֶּן"
+            }
+          ]
+        },
+        {
+          "id": "past-3-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "נפגשו",
+              "hebrewWithNiqqud": "נִפְגְּשׁוּ"
+            }
+          ]
+        }
+      ]
+    },
+    "word-895": {
+      "lemma": "להתחתן",
+      "partOfSpeech": "verb",
+      "binyan": "התפעל",
+      "root": "ח־ת־ן",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "להתחתן",
+              "hebrewWithNiqqud": "לְהִתְחַתֵּן"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מתחתן",
+              "hebrewWithNiqqud": "מִתְחַתֵּן"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מתחתנת",
+              "hebrewWithNiqqud": "מִתְחַתֶּנֶת"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מתחתנים",
+              "hebrewWithNiqqud": "מִתְחַתְּנִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מתחתנות",
+              "hebrewWithNiqqud": "מִתְחַתְּנוֹת"
+            }
+          ]
+        },
+        {
+          "id": "past-1-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתנתי",
+              "hebrewWithNiqqud": "הִתְחַתַּנְתִּי"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתנת",
+              "hebrewWithNiqqud": "הִתְחַתַּנְתָּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתנת",
+              "hebrewWithNiqqud": "הִתְחַתַּנְתְּ"
+            }
+          ]
+        },
+        {
+          "id": "past-3-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתן",
+              "hebrewWithNiqqud": "הִתְחַתֵּן"
+            }
+          ]
+        },
+        {
+          "id": "past-3-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתנה",
+              "hebrewWithNiqqud": "הִתְחַתְּנָה"
+            }
+          ]
+        },
+        {
+          "id": "past-1-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתנו",
+              "hebrewWithNiqqud": "הִתְחַתַּנּוּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתנתם",
+              "hebrewWithNiqqud": "הִתְחַתַּנְתֶּם"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתנתן",
+              "hebrewWithNiqqud": "הִתְחַתַּנְתֶּן"
+            }
+          ]
+        },
+        {
+          "id": "past-3-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "התחתנו",
+              "hebrewWithNiqqud": "הִתְחַתְּנוּ"
             }
           ]
         }

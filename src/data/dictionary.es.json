@@ -2719,6 +2719,12 @@
     },
     "word-893": {
       "meaning": "sandalia"
+    },
+    "word-894": {
+      "meaning": "encontrarse con alguien, reunirse con alguien"
+    },
+    "word-895": {
+      "meaning": "casarse"
     }
   },
   "lexemes": {
@@ -17187,6 +17193,98 @@
         "noun-masculine-plural": {
           "pronunciations": ["sandalím"],
           "gloss": "sandalias"
+        }
+      }
+    },
+    "word-894": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehipagésh"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["nifgásh"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["nifgéshet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["nifgashím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["nifgashót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nifgáshti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nifgáshta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nifgásht"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nifgásh"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["nifgeshá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nifgáshnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nifgashtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nifgashtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["nifgeshú"]
+        }
+      }
+    },
+    "word-895": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehitchatén"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mitchatén"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mitchaténet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mitchatním"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mitchatnót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hitchatánti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hitchatánta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hitchatánt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hitchatén"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hitchatná"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hitchatánnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hitchatantém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hitchatantén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hitchatnú"]
         }
       }
     }

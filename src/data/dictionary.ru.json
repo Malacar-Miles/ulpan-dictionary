@@ -2719,6 +2719,12 @@
     },
     "word-893": {
       "meaning": "сандалия"
+    },
+    "word-894": {
+      "meaning": "встречаться, встретиться с кем-либо"
+    },
+    "word-895": {
+      "meaning": "жениться, выходить замуж, вступать в брак"
     }
   },
   "lexemes": {
@@ -17187,6 +17193,98 @@
         "noun-masculine-plural": {
           "pronunciations": ["сандали́м"],
           "gloss": "сандалии"
+        }
+      }
+    },
+    "word-894": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhипагэ́ш"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["нифга́ш"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["нифгэ́шет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["нифгаши́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["нифгашо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["нифга́шти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["нифга́шта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["нифга́шт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["нифга́ш"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["нифгеша́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["нифга́шну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["нифгаште́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["нифгаште́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["нифгешу́"]
+        }
+      }
+    },
+    "word-895": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhитхатэ́н"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["митхатэ́н"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["митхатэ́нет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["митхатни́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["митхатно́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hитхата́нти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hитхата́нта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hитхата́нт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hитхатэ́н"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hитхатна́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hитхата́нну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hитхатанте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hитхатанте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hитхатну́"]
         }
       }
     }

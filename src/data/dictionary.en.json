@@ -2719,6 +2719,12 @@
     },
     "word-893": {
       "meaning": "sandal"
+    },
+    "word-894": {
+      "meaning": "to meet up with someone, to meet with someone"
+    },
+    "word-895": {
+      "meaning": "to get married"
     }
   },
   "lexemes": {
@@ -17187,6 +17193,98 @@
         "noun-masculine-plural": {
           "pronunciations": ["sahn-dah-LEEM"],
           "gloss": "sandals"
+        }
+      }
+    },
+    "word-894": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-hee-pah-GEHSH"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["neef-GAHSH"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["neef-GEH-sheht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["neef-gah-SHEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["neef-gah-SHOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["neef-GAHSH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["neef-GAHSH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["neef-GAHSHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["neef-GAHSH"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["neef-geh-SHAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["neef-GAHSH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["neef-gahsh-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["neef-gahsh-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["neef-geh-SHOO"]
+        }
+      }
+    },
+    "word-895": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-heet-khah-TEHN"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meet-khah-TEHN"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meet-khah-TEH-neht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meet-khaht-NEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meet-khaht-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heet-khah-TAHN-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heet-khah-TAHN-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heet-khah-TAHNT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heet-khah-TEHN"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heet-khaht-NAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heet-khah-TAHN-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heet-khah-tahn-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heet-khah-tahn-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heet-khaht-NOO"]
         }
       }
     }
