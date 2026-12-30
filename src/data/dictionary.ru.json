@@ -2727,7 +2727,7 @@
       "meaning": "жениться, выходить замуж, вступать в брак"
     },
     "word-896": {
-      "meaning": "такие"
+      "meaning": "такой"
     },
     "word-897": {
       "meaning": "град"
@@ -17366,15 +17366,15 @@
     "word-896": {
       "forms": {
         "agreement-masculine-singular": {
-          "pronunciations": ["казэ́"],
-          "gloss": "такой"
+          "pronunciations": ["казэ́"]
         },
         "agreement-feminine-singular": {
           "pronunciations": ["казо́т"],
           "gloss": "такая"
         },
         "agreement-plural": {
-          "pronunciations": ["каэ́ле"]
+          "pronunciations": ["каэ́ле"],
+          "gloss": "такие"
         }
       }
     },

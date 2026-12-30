@@ -2727,7 +2727,7 @@
       "meaning": "to get married"
     },
     "word-896": {
-      "meaning": "like these"
+      "meaning": "like this"
     },
     "word-897": {
       "meaning": "hail"
@@ -17366,15 +17366,15 @@
     "word-896": {
       "forms": {
         "agreement-masculine-singular": {
-          "pronunciations": ["kah-ZEH"],
-          "gloss": "like this (masculine)"
+          "pronunciations": ["kah-ZEH"]
         },
         "agreement-feminine-singular": {
           "pronunciations": ["kah-ZOHT"],
           "gloss": "like this (feminine)"
         },
         "agreement-plural": {
-          "pronunciations": ["kah-EH-leh"]
+          "pronunciations": ["kah-EH-leh"],
+          "gloss": "like these"
         }
       }
     },

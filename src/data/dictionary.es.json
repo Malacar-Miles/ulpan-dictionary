@@ -17366,15 +17366,15 @@
     "word-896": {
       "forms": {
         "agreement-masculine-singular": {
-          "pronunciations": ["kasé"],
-          "gloss": "así (masculino)"
+          "pronunciations": ["kasé"]
         },
         "agreement-feminine-singular": {
           "pronunciations": ["kasót"],
           "gloss": "así (femenino)"
         },
         "agreement-plural": {
-          "pronunciations": ["kaéle"]
+          "pronunciations": ["kaéle"],
+          "gloss": "así (plural)"
         }
       }
     },
