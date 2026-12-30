@@ -2725,6 +2725,81 @@
     },
     "word-895": {
       "meaning": "жениться, выходить замуж, вступать в брак"
+    },
+    "word-896": {
+      "meaning": "такие"
+    },
+    "word-897": {
+      "meaning": "град"
+    },
+    "word-898": {
+      "meaning": "морось, мелкий дождь, капание"
+    },
+    "word-899": {
+      "meaning": "туман"
+    },
+    "word-900": {
+      "meaning": "облачный, пасмурный. היום מעונן — сегодня облачно."
+    },
+    "word-901": {
+      "meaning": "помнить"
+    },
+    "word-902": {
+      "meaning": "сапоги"
+    },
+    "word-903": {
+      "meaning": "домашние тапочки"
+    },
+    "word-904": {
+      "meaning": "экран, монитор"
+    },
+    "word-905": {
+      "meaning": "оставлять, оставить. להשאיר את התיק בבית — оставить сумку дома."
+    },
+    "word-906": {
+      "meaning": "офис, кабинет, министерство"
+    },
+    "word-907": {
+      "meaning": "спектакль, представление, показ. הצגת התוכנית — представление программы."
+    },
+    "word-908": {
+      "meaning": "студент вуза"
+    },
+    "word-909": {
+      "meaning": "словарь"
+    },
+    "word-910": {
+      "meaning": "мир, отсутствие войны. При встрече — «привет», «здравствуйте», при прощании — «до свидания»."
+    },
+    "word-911": {
+      "meaning": "повторение материала, возвращение, репетиция"
+    },
+    "word-912": {
+      "meaning": "арендатор, съёмщик"
+    },
+    "word-913": {
+      "meaning": "арендовать, снимать. לשכור דירה — снять квартиру."
+    },
+    "word-914": {
+      "meaning": "подписывать, подписать. לחתום על חוזה — подписать договор."
+    },
+    "word-915": {
+      "meaning": "договор, контракт"
+    },
+    "word-916": {
+      "meaning": "кофе"
+    },
+    "word-917": {
+      "meaning": "давать, дать"
+    },
+    "word-918": {
+      "meaning": "адвокат, юрист"
+    },
+    "word-919": {
+      "meaning": "предлагать, предложить"
+    },
+    "word-920": {
+      "meaning": "заём, ссуда, кредит"
     }
   },
   "lexemes": {
@@ -17285,6 +17360,516 @@
         },
         "past-3-plural": {
           "pronunciations": ["hитхатну́"]
+        }
+      }
+    },
+    "word-896": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["казэ́"],
+          "gloss": "такой"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["казо́т"],
+          "gloss": "такая"
+        },
+        "agreement-plural": {
+          "pronunciations": ["каэ́ле"]
+        }
+      }
+    },
+    "word-897": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["бара́д"]
+        }
+      }
+    },
+    "word-898": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["тифту́ф"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["тифтуфи́м"],
+          "gloss": "отдельные капли дождя"
+        }
+      }
+    },
+    "word-899": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["арафэ́л"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["арфили́м"],
+          "gloss": "туманы"
+        }
+      }
+    },
+    "word-900": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["меуна́н"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["меунэ́нет"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["меунани́м"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["меунано́т"]
+        }
+      }
+    },
+    "word-901": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лизко́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["зохэ́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["зохэ́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["зохри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["зохро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["заха́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["заха́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["заха́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["заха́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["захра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["заха́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["зхартэ́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["зхартэ́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["захру́"]
+        }
+      }
+    },
+    "word-902": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["мага́ф"],
+          "gloss": "сапог"
+        },
+        "noun-masculine-dual": {
+          "pronunciations": ["магафа́йим"]
+        }
+      }
+    },
+    "word-903": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["на́ал ба́йит"],
+          "gloss": "домашняя тапочка"
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["наалэ́й ба́йит"]
+        }
+      }
+    },
+    "word-904": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["маса́х"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["масаки́м"],
+          "gloss": "экраны, мониторы"
+        }
+      }
+    },
+    "word-905": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhаши́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["маши́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["машира́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["машири́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["маширо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hиша́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hиша́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hиша́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hиши́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hиши́ра"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hиша́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hишартэ́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hишартэ́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hиши́ру"]
+        }
+      }
+    },
+    "word-906": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["мисра́д"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["мисради́м"],
+          "gloss": "офисы, кабинеты, министерства"
+        }
+      }
+    },
+    "word-907": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["hацага́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["hацаго́т"],
+          "gloss": "спектакли, представления, показы"
+        }
+      }
+    },
+    "word-908": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["студэ́нт"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["студэ́нтит"],
+          "gloss": "студентка"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["студэ́нтим"],
+          "gloss": "студенты"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["студэ́нтийот"],
+          "gloss": "студентки"
+        }
+      }
+    },
+    "word-909": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["мило́н"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["милони́м"],
+          "gloss": "словари"
+        }
+      }
+    },
+    "word-910": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["шало́м"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["шломо́т"],
+          "gloss": "приветы, приветствия"
+        }
+      }
+    },
+    "word-911": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["хазара́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["хазаро́т"],
+          "gloss": "повторения, возвращения, репетиции"
+        }
+      }
+    },
+    "word-912": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["сохэ́р"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["сохэ́рет"],
+          "gloss": "арендаторша, съёмщица"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["сохри́м"],
+          "gloss": "арендаторы, съёмщики"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["сохро́т"],
+          "gloss": "арендаторши, съёмщицы"
+        }
+      }
+    },
+    "word-913": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лиско́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["сохэ́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["сохэ́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["сохри́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["сохро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["саха́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["саха́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["саха́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["саха́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["сахра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["саха́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["схартэ́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["схартэ́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["сахру́"]
+        }
+      }
+    },
+    "word-914": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лахто́м"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["хотэ́м"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["хотэ́мет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["хотми́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["хотмо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["хата́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["хата́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["хата́мт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["хата́м"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["хатма́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["хата́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["хатамтэ́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["хатамтэ́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["хатму́"]
+        }
+      }
+    },
+    "word-915": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["хозэ́"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["хози́м"],
+          "gloss": "договоры, контракты"
+        }
+      }
+    },
+    "word-916": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["кафэ́"]
+        }
+      }
+    },
+    "word-917": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["латэ́т"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["нотэ́н"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["нотэ́нет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["нотни́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["нотно́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ната́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ната́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ната́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ната́н"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["натна́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ната́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["нататэ́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["нататэ́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["натну́"]
+        }
+      }
+    },
+    "word-918": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["орэ́х дин"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["орэ́хет дин"],
+          "gloss": "адвокат, юрист (женщина)"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["орхэ́й дин"],
+          "gloss": "адвокаты, юристы"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["орхо́т дин"],
+          "gloss": "адвокаты, юристы (женщины)"
+        }
+      }
+    },
+    "word-919": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["леhаци́а"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["маци́а"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мациа́"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мации́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мацио́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hица́ти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hица́та"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hица́т"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hици́а"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hици́а"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hица́ну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hицаатэ́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hицаатэ́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hици́у"]
+        }
+      }
+    },
+    "word-920": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["hалваа́"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["hалвао́т"],
+          "gloss": "займы, ссуды, кредиты"
         }
       }
     }

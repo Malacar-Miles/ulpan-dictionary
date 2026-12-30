@@ -2725,6 +2725,81 @@
     },
     "word-895": {
       "meaning": "casarse"
+    },
+    "word-896": {
+      "meaning": "así, de este tipo"
+    },
+    "word-897": {
+      "meaning": "granizo"
+    },
+    "word-898": {
+      "meaning": "llovizna, goteo"
+    },
+    "word-899": {
+      "meaning": "niebla"
+    },
+    "word-900": {
+      "meaning": "nublado, cubierto. היום מעונן — hoy está nublado."
+    },
+    "word-901": {
+      "meaning": "recordar"
+    },
+    "word-902": {
+      "meaning": "botas"
+    },
+    "word-903": {
+      "meaning": "zapatillas de casa"
+    },
+    "word-904": {
+      "meaning": "pantalla, monitor"
+    },
+    "word-905": {
+      "meaning": "dejar. להשאיר את התיק בבית — dejar el bolso en casa."
+    },
+    "word-906": {
+      "meaning": "oficina, despacho, ministerio"
+    },
+    "word-907": {
+      "meaning": "obra de teatro, función, presentación. הצגת התוכנית — presentación del programa."
+    },
+    "word-908": {
+      "meaning": "estudiante universitario"
+    },
+    "word-909": {
+      "meaning": "diccionario"
+    },
+    "word-910": {
+      "meaning": "paz, ausencia de guerra. Como saludo significa «hola» y como despedida, «adiós»."
+    },
+    "word-911": {
+      "meaning": "repaso, regreso, ensayo"
+    },
+    "word-912": {
+      "meaning": "inquilino, arrendatario"
+    },
+    "word-913": {
+      "meaning": "alquilar. לשכור דירה — alquilar un apartamento."
+    },
+    "word-914": {
+      "meaning": "firmar. לחתום על חוזה — firmar un contrato."
+    },
+    "word-915": {
+      "meaning": "contrato, acuerdo"
+    },
+    "word-916": {
+      "meaning": "café (bebida)"
+    },
+    "word-917": {
+      "meaning": "dar"
+    },
+    "word-918": {
+      "meaning": "abogado"
+    },
+    "word-919": {
+      "meaning": "ofrecer, proponer, sugerir"
+    },
+    "word-920": {
+      "meaning": "préstamo, crédito"
     }
   },
   "lexemes": {
@@ -17285,6 +17360,516 @@
         },
         "past-3-plural": {
           "pronunciations": ["hitchatnú"]
+        }
+      }
+    },
+    "word-896": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["kasé"],
+          "gloss": "así (masculino)"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["kasót"],
+          "gloss": "así (femenino)"
+        },
+        "agreement-plural": {
+          "pronunciations": ["kaéle"]
+        }
+      }
+    },
+    "word-897": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["barád"]
+        }
+      }
+    },
+    "word-898": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["tiftúf"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["tiftufím"],
+          "gloss": "gotas de lluvia dispersas"
+        }
+      }
+    },
+    "word-899": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["arafél"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["arfilím"],
+          "gloss": "nieblas"
+        }
+      }
+    },
+    "word-900": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["meunán"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["meunénet"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["meunaním"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["meunanót"]
+        }
+      }
+    },
+    "word-901": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["liskór"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["sochér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["sochéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sochrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sochrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sachárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sachárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sachárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sachár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sachrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sachárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["schartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["schartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sachrú"]
+        }
+      }
+    },
+    "word-902": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["magáf"],
+          "gloss": "bota"
+        },
+        "noun-masculine-dual": {
+          "pronunciations": ["magafáyim"]
+        }
+      }
+    },
+    "word-903": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["náal báyit"],
+          "gloss": "zapatilla de casa"
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["naaléy báyit"]
+        }
+      }
+    },
+    "word-904": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["masách"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["masakím"],
+          "gloss": "pantallas, monitores"
+        }
+      }
+    },
+    "word-905": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehashír"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mashír"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mashirá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mashirím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mashirót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hishárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hishárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hishárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hishír"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hishíra"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hishárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hishartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hishartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hishíru"]
+        }
+      }
+    },
+    "word-906": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["misrád"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["misradím"],
+          "gloss": "oficinas, despachos, ministerios"
+        }
+      }
+    },
+    "word-907": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["hazagá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["hazagót"],
+          "gloss": "obras, funciones, presentaciones"
+        }
+      }
+    },
+    "word-908": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["studént"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["studéntit"],
+          "gloss": "estudiante universitaria"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["studéntim"],
+          "gloss": "estudiantes universitarios"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["studéntiyot"],
+          "gloss": "estudiantes universitarias"
+        }
+      }
+    },
+    "word-909": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["milón"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["miloním"],
+          "gloss": "diccionarios"
+        }
+      }
+    },
+    "word-910": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["shalóm"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["shlomót"],
+          "gloss": "saludos"
+        }
+      }
+    },
+    "word-911": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["chasará"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["chasarót"],
+          "gloss": "repasos, regresos, ensayos"
+        }
+      }
+    },
+    "word-912": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["sochér"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["sochéret"],
+          "gloss": "inquilina, arrendataria"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["sochrím"],
+          "gloss": "inquilinos, arrendatarios"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["sochrót"],
+          "gloss": "inquilinas, arrendatarias"
+        }
+      }
+    },
+    "word-913": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["liskór"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["sochér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["sochéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sochrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sochrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sachárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sachárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sachárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sachár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sachrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sachárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["schartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["schartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sachrú"]
+        }
+      }
+    },
+    "word-914": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lachtóm"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["chotém"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["chotémet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["chotmím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["chotmót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["chatámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["chatámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["chatámt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["chatám"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["chatmá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["chatámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["chatamtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["chatamtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["chatmú"]
+        }
+      }
+    },
+    "word-915": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["chosé"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["chosím"],
+          "gloss": "contratos, acuerdos"
+        }
+      }
+    },
+    "word-916": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kafé"]
+        }
+      }
+    },
+    "word-917": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["latét"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["notén"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["noténet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["notním"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["notnót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["natáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["natáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["natát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["natán"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["natná"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["natánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["natatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["natatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["natnú"]
+        }
+      }
+    },
+    "word-918": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["oréch din"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["oréchet din"],
+          "gloss": "abogada"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["orchéy din"],
+          "gloss": "abogados"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["orchót din"],
+          "gloss": "abogadas"
+        }
+      }
+    },
+    "word-919": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lehazía"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mazía"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["maziá"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["maziím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["maziót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hizáti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hizáta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hizát"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hizía"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hizía"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hizánu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hizaatém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hizaatén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hizíu"]
+        }
+      }
+    },
+    "word-920": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["halvaá"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["halvaót"],
+          "gloss": "préstamos, créditos"
         }
       }
     }

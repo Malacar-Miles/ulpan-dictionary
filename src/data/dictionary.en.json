@@ -2725,6 +2725,81 @@
     },
     "word-895": {
       "meaning": "to get married"
+    },
+    "word-896": {
+      "meaning": "like these"
+    },
+    "word-897": {
+      "meaning": "hail"
+    },
+    "word-898": {
+      "meaning": "drizzle, dripping"
+    },
+    "word-899": {
+      "meaning": "fog"
+    },
+    "word-900": {
+      "meaning": "cloudy, overcast. היום מעונן — it’s cloudy today."
+    },
+    "word-901": {
+      "meaning": "to remember"
+    },
+    "word-902": {
+      "meaning": "boots"
+    },
+    "word-903": {
+      "meaning": "slippers"
+    },
+    "word-904": {
+      "meaning": "screen, monitor"
+    },
+    "word-905": {
+      "meaning": "to leave something behind. להשאיר את התיק בבית — to leave the bag at home."
+    },
+    "word-906": {
+      "meaning": "office, government ministry"
+    },
+    "word-907": {
+      "meaning": "play, performance, presentation. הצגת התוכנית — presentation of the program."
+    },
+    "word-908": {
+      "meaning": "college student"
+    },
+    "word-909": {
+      "meaning": "dictionary"
+    },
+    "word-910": {
+      "meaning": "peace, absence of war. Also used to say hello or goodbye."
+    },
+    "word-911": {
+      "meaning": "review of material, return, rehearsal"
+    },
+    "word-912": {
+      "meaning": "tenant, renter"
+    },
+    "word-913": {
+      "meaning": "to rent. לשכור דירה — to rent an apartment."
+    },
+    "word-914": {
+      "meaning": "to sign. לחתום על חוזה — to sign a contract."
+    },
+    "word-915": {
+      "meaning": "contract, agreement"
+    },
+    "word-916": {
+      "meaning": "coffee"
+    },
+    "word-917": {
+      "meaning": "to give"
+    },
+    "word-918": {
+      "meaning": "lawyer, attorney"
+    },
+    "word-919": {
+      "meaning": "to offer, propose, suggest"
+    },
+    "word-920": {
+      "meaning": "loan"
     }
   },
   "lexemes": {
@@ -17285,6 +17360,516 @@
         },
         "past-3-plural": {
           "pronunciations": ["heet-khaht-NOO"]
+        }
+      }
+    },
+    "word-896": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["kah-ZEH"],
+          "gloss": "like this (masculine)"
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["kah-ZOHT"],
+          "gloss": "like this (feminine)"
+        },
+        "agreement-plural": {
+          "pronunciations": ["kah-EH-leh"]
+        }
+      }
+    },
+    "word-897": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["bah-RAHD"]
+        }
+      }
+    },
+    "word-898": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["teef-TOOF"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["teef-too-FEEM"],
+          "gloss": "scattered raindrops"
+        }
+      }
+    },
+    "word-899": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["ah-rah-FEHL"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["ahr-fee-LEEM"],
+          "gloss": "fogs"
+        }
+      }
+    },
+    "word-900": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["meh-oo-NAHN"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["meh-oo-NEH-neht"]
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["meh-oo-nah-NEEM"]
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["meh-oo-nah-NOHT"]
+        }
+      }
+    },
+    "word-901": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leez-KOHR"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["zoh-KHEHR"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["zoh-KHEH-reht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["zohkh-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["zohkh-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["zah-KHAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["zah-KHAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["zah-KHAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["zah-KHAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["zahkh-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["zah-KHAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["zkhahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["zkhahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["zahkh-ROO"]
+        }
+      }
+    },
+    "word-902": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["mah-GAHF"],
+          "gloss": "boot"
+        },
+        "noun-masculine-dual": {
+          "pronunciations": ["mah-gah-FAH-yeem"]
+        }
+      }
+    },
+    "word-903": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["NAH-ahl BAH-yeet"],
+          "gloss": "slipper"
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["nah-ah-LAY BAH-yeet"]
+        }
+      }
+    },
+    "word-904": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["mah-SAHKH"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["mah-sah-KEEM"],
+          "gloss": "screens, monitors"
+        }
+      }
+    },
+    "word-905": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-hahsh-EER"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mahsh-EER"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mahsh-ee-RAH"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mahsh-ee-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mahsh-ee-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["heesh-AHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["heesh-AHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["heesh-AHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["heesh-EER"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["heesh-EE-rah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["heesh-AHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["heesh-ahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["heesh-ahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["heesh-EE-roo"]
+        }
+      }
+    },
+    "word-906": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["mees-RAHD"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["mees-rah-DEEM"],
+          "gloss": "offices, government ministries"
+        }
+      }
+    },
+    "word-907": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["hah-tsah-GAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["hah-tsah-GOHT"],
+          "gloss": "plays, performances, presentations"
+        }
+      }
+    },
+    "word-908": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["stoo-DEHNT"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["stoo-DEHN-teet"],
+          "gloss": "female college student"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["stoo-DEHN-teem"],
+          "gloss": "college students"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["stoo-DEHN-tee-yoht"],
+          "gloss": "female college students"
+        }
+      }
+    },
+    "word-909": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["mee-LOHN"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["mee-loh-NEEM"],
+          "gloss": "dictionaries"
+        }
+      }
+    },
+    "word-910": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["shah-LOHM"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["shloh-MOHT"],
+          "gloss": "greetings"
+        }
+      }
+    },
+    "word-911": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["khah-zah-RAH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["khah-zah-ROHT"],
+          "gloss": "reviews, returns, rehearsals"
+        }
+      }
+    },
+    "word-912": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["soh-KHEHR"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["soh-KHEH-reht"],
+          "gloss": "female tenant"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["sohkh-REEM"],
+          "gloss": "tenants, renters"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["sohkh-ROHT"],
+          "gloss": "female tenants"
+        }
+      }
+    },
+    "word-913": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lees-KOHR"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["soh-KHEHR"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["soh-KHEH-reht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["sohkh-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["sohkh-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["sah-KHAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["sah-KHAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["sah-KHAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["sah-KHAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["sahkh-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["sah-KHAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["skhahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["skhahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["sahkh-ROO"]
+        }
+      }
+    },
+    "word-914": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lahkh-TOHM"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["khoh-TEHM"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["khoh-TEH-meht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["khoht-MEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["khoht-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["khah-TAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["khah-TAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["khah-TAHMT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["khah-TAHM"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["khaht-MAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["khah-TAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["khah-tahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["khah-tahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["khaht-MOO"]
+        }
+      }
+    },
+    "word-915": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["khoh-ZEH"]
+        },
+        "noun-masculine-plural": {
+          "pronunciations": ["khoh-ZEEM"],
+          "gloss": "contracts, agreements"
+        }
+      }
+    },
+    "word-916": {
+      "forms": {
+        "noun-masculine-singular": {
+          "pronunciations": ["kah-FEH"]
+        }
+      }
+    },
+    "word-917": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lah-TEHT"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["noh-TEHN"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["noh-TEH-neht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["noht-NEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["noht-NOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["nah-TAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["nah-TAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["nah-TAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["nah-TAHN"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["naht-NAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["nah-TAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["nah-tah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["nah-tah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["naht-NOO"]
+        }
+      }
+    },
+    "word-918": {
+      "forms": {
+        "agreement-masculine-singular": {
+          "pronunciations": ["oh-REHKH deen"]
+        },
+        "agreement-feminine-singular": {
+          "pronunciations": ["oh-REH-kheht deen"],
+          "gloss": "female lawyer"
+        },
+        "agreement-masculine-plural": {
+          "pronunciations": ["ohr-KHAY deen"],
+          "gloss": "lawyers"
+        },
+        "agreement-feminine-plural": {
+          "pronunciations": ["ohr-KHOHT deen"],
+          "gloss": "female lawyers"
+        }
+      }
+    },
+    "word-919": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-hah-TSEE-ah"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mah-TSEE-ah"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mah-tsee-AH"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mah-tsee-EEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mah-tsee-OHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["hee-TSAH-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["hee-TSAH-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["hee-TSAHT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["hee-TSEE-ah"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["hee-TSEE-ah"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["hee-TSAH-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["hee-tsah-ah-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["hee-tsah-ah-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["hee-TSEE-oo"]
+        }
+      }
+    },
+    "word-920": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["hahl-vah-AH"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["hahl-vah-OHT"],
+          "gloss": "loans"
         }
       }
     }
