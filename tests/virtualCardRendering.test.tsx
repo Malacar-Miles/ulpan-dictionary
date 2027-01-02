@@ -10,9 +10,10 @@ import { localizeSections } from '../src/helpers/dictionary';
 import * as highlighting from '../src/helpers/highlight';
 import { LocaleContext } from '../src/localization/context';
 
-const layout = vi.hoisted(() => ({ offset: 0, height: 500 }));
+const layout = vi.hoisted(() => ({ offset: 0, height: 500, scrollToIndex: vi.fn() }));
 vi.mock('@tanstack/react-virtual', () => {
   const virtualizer = {
+    scrollToIndex: layout.scrollToIndex,
     measureElement: () => {},
     getTotalSize: () => layout.height,
     getVirtualItems: () => [
@@ -32,9 +33,9 @@ afterEach(() => {
   vi.unstubAllGlobals();
 });
 
-it('updates virtual positioning without rerendering cards, while content and expansion still update', () => {
-  vi.stubGlobal('matchMedia', () => ({
-    matches: false,
+const createView = (touch = false) => {
+  vi.stubGlobal('matchMedia', (query: string) => ({
+    matches: touch && query === '(pointer: coarse)',
     addEventListener: vi.fn(),
     removeEventListener: vi.fn(),
   }));
@@ -45,7 +46,6 @@ it('updates virtual positioning without rerendering cards, while content and exp
       disconnect = vi.fn();
     },
   );
-  const highlightCalls = vi.spyOn(highlighting, 'getHighlightSegments');
   const section = localizeSections(core, ru as DictionaryLocalization, 'ru').find(
     (section) => section.id === 'verbs',
   )!;
@@ -59,6 +59,7 @@ it('updates virtual positioning without rerendering cards, while content and exp
   const view = (query = '', showNiqqud = true) => (
     <LocaleContext.Provider value={locale}>
       <div data-dictionary-scroll>
+        <div />
         <main>
           <DictionaryResults
             sections={sections}
@@ -79,6 +80,35 @@ it('updates virtual positioning without rerendering cards, while content and exp
       </div>
     </LocaleContext.Provider>
   );
+  return view;
+};
+
+it.each([
+  { width: 390, height: 844, touch: true, expected: 1 },
+  { width: 430, height: 960, touch: true, expected: 1 },
+  { width: 844, height: 390, touch: true, expected: 1 },
+  { width: 600, height: 900, touch: true, expected: 0 },
+  { width: 430, height: 961, touch: true, expected: 0 },
+  { width: 390, height: 844, touch: false, expected: 0 },
+])(
+  'scrolls to the first card after a search on $width x $height, touch=$touch',
+  async ({ width, height, touch, expected }) => {
+    vi.stubGlobal('screen', { width, height });
+    layout.scrollToIndex.mockClear();
+    const view = createView(touch);
+    const { rerender } = render(view(''));
+    rerender(view('т'));
+    rerender(view('то'));
+    expect(layout.scrollToIndex).not.toHaveBeenCalled();
+    await new Promise(requestAnimationFrame);
+    expect(layout.scrollToIndex).toHaveBeenCalledTimes(expected);
+    if (expected) expect(layout.scrollToIndex).toHaveBeenCalledWith(1, { align: 'start' });
+  },
+);
+
+it('updates virtual positioning without rerendering cards, while content and expansion still update', () => {
+  const highlightCalls = vi.spyOn(highlighting, 'getHighlightSegments');
+  const view = createView();
   const { container, rerender } = render(view());
   highlightCalls.mockClear();
   layout.offset = 80;

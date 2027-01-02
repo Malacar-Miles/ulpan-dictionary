@@ -3,6 +3,13 @@ import { useLayoutEffect, useSyncExternalStore } from 'react';
 
 const touchScrollQuery = '(pointer: coarse)';
 const usesTouchScroller = () => window.matchMedia(touchScrollQuery).matches;
+// Screen dimensions stay stable when the keyboard shrinks the visual viewport.
+export const isPhoneSearch = (touchScroller: boolean, query: string) =>
+  touchScroller &&
+  !!query.trim() &&
+  window.screen.height <= 960 &&
+  Math.min(window.screen.width, window.screen.height) < 600;
+
 const subscribe = (notify: () => void) => {
   const media = window.matchMedia(touchScrollQuery);
   media.addEventListener('change', notify);

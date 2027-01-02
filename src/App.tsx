@@ -29,6 +29,7 @@ const DictionaryApp = () => {
   const { controlsRef, scrollRef, preserveSearchFocus } = useDictionaryLayout(
     dictionary.resultsQuery,
     dictionary.filterKey,
+    dictionary.count > 0,
   );
 
   return (

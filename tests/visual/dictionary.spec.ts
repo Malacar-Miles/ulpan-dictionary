@@ -39,8 +39,8 @@ test('copies localized photo instructions followed by the entire Hebrew word lis
   const lines = wordList.split('\n');
   expect(lines.length).toBeGreaterThan(1);
   expect(new Set(lines).size).toBe(lines.length);
-  expect(lines.every((line) => /^[א-ת־]+(?: [א-ת־]+)*$/u.test(line))).toBe(true);
-  expect(lines).toEqual(expect.arrayContaining(['מה נשמע', 'ללמוד', 'אותו', 'מורה']));
+  expect(lines.every((line) => /^[א-ת־׳]+(?: [א-ת־׳]+)*$/u.test(line))).toBe(true);
+  expect(lines).toEqual(expect.arrayContaining(['מה נשמע', 'ללמוד', 'אותו', 'מורה', 'ז׳קט']));
   expect(lines).not.toContain('לומדת');
 
   await page.getByRole('button', { name: 'Язык интерфейса' }).click();
@@ -149,7 +149,7 @@ test('dictionary appearance and display states', async ({ page }) => {
   await page.getByRole('button', { name: 'Все', exact: true }).click();
   await page.getByRole('searchbox').fill('ללמוד');
   await page.getByRole('button', { name: 'Формы слова ללמוד', exact: true }).click();
-  await expect(page.getByRole('table').first()).toBeVisible();
+  await expect(page.getByRole('tabpanel').first()).toBeVisible();
   await expect(page).toHaveScreenshot('forms.png');
   await page.getByRole('checkbox', { name: 'Пропись' }).check();
   await page.getByRole('checkbox', { name: 'Никуд' }).uncheck();
@@ -171,21 +171,21 @@ test('card motion and selection survive expansion and searching', async ({ page 
   await search.fill('ללמוד');
   const toggle = page.getByRole('button', { name: 'Формы слова ללמוד', exact: true });
   const card = page.locator('article').filter({ has: toggle });
-  const panel = card.locator('div[aria-hidden="false"]');
+  const panel = card.locator('div[aria-hidden="false"]:not([role="tabpanel"])');
   await expect(card).toHaveCSS('user-select', 'text');
   await expect(search).toHaveCSS('user-select', 'text');
   await toggle.click();
   await expect(toggle).toHaveAttribute('aria-expanded', 'true');
   await expect(panel).toHaveCSS('transition-duration', '0.252s, 0s');
-  await expect(card.getByRole('table')).toBeVisible();
+  await expect(card.getByRole('tabpanel')).toBeVisible();
   await toggle.click();
   await expect(toggle).toHaveAttribute('aria-expanded', 'false');
   await expect(panel).toHaveCSS('transition-duration', '0.168s, 0s');
-  await expect(card.getByRole('table')).toBeHidden();
+  await expect(card.getByRole('tabpanel')).toBeHidden();
   await search.fill('לומדת');
   await expect(toggle).toHaveAttribute('aria-expanded', 'true');
   await expect(panel).toHaveCSS('transition-duration', '0s, 0s');
-  await expect(card.getByRole('table')).toBeVisible();
+  await expect(card.getByRole('tabpanel')).toBeVisible();
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await toggle.click();
   await expect(panel).toHaveCSS('transition-duration', '0s');

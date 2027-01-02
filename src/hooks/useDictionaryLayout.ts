@@ -1,5 +1,6 @@
 import { useLayoutEffect, useRef, type PointerEvent } from 'react';
-import { useSearchViewport, useTouchScroller } from '../useSearchViewport';
+import { VIRTUALIZE_RESULTS } from '../config';
+import { isPhoneSearch, useSearchViewport, useTouchScroller } from '../useSearchViewport';
 
 const preserveSearchFocus = (event: PointerEvent<HTMLDivElement>) => {
   // Keep search focused while changing controls on touch screens so the layout does
@@ -13,7 +14,11 @@ const preserveSearchFocus = (event: PointerEvent<HTMLDivElement>) => {
     event.preventDefault();
 };
 
-export const useDictionaryLayout = (query: string, activeTopic: string | null) => {
+export const useDictionaryLayout = (
+  query: string,
+  activeTopic: string | null,
+  hasResults: boolean,
+) => {
   const controlsRef = useRef<HTMLDivElement>(null);
   const scrollRef = useRef<HTMLDivElement>(null);
   const touchScroller = useTouchScroller();
@@ -36,12 +41,13 @@ export const useDictionaryLayout = (query: string, activeTopic: string | null) =
 
   useLayoutEffect(() => {
     const scroller = scrollRef.current;
-    if (!scroller) return;
+    if (!scroller || (VIRTUALIZE_RESULTS && hasResults && isPhoneSearch(touchScroller, query)))
+      return;
     // Return to the first result without revealing a header the reader has scrolled past.
     const headerHeight = scroller.querySelector('header')!.offsetHeight;
     if ((touchScroller ? scroller.scrollTop : window.scrollY) > headerHeight)
       (touchScroller ? scroller : window).scrollTo({ top: headerHeight, behavior: 'instant' });
-  }, [query, activeTopic, touchScroller]);
+  }, [query, activeTopic, touchScroller, hasResults]);
 
   return { controlsRef, scrollRef, preserveSearchFocus };
 };
