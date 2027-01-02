@@ -1,9 +1,14 @@
-import { PrintVerbCard } from './PrintVerbCard';
+import { PrintGridCard } from './PrintGridCard';
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import type { DictionaryEntry, FormRow } from '../types';
 import { useLocale } from '../localization/context';
-import { buildPrintRows, printCardSpan, printFormColumns } from '../helpers/printLayout';
+import {
+  buildPrintRows,
+  printCardSpan,
+  printFormColumns,
+  usesPrintGrid,
+} from '../helpers/printLayout';
 import { NiqqudToggle } from './NiqqudToggle';
 import { HandwritingToggle } from './HandwritingToggle';
 import { PrintIcon } from './PrintIcon';
@@ -138,13 +143,13 @@ export const PrintPreview = ({
           {rows.map((row) => (
             <div
               className="print-card-row"
-              data-paired={expanded && !!row[0].binyan}
+              data-paired={expanded && usesPrintGrid(row[0])}
               key={row[0].id}
             >
               {row.map((entry) => {
-                if (expanded && entry.binyan)
+                if (expanded && usesPrintGrid(entry))
                   return (
-                    <PrintVerbCard key={entry.id} entry={entry} pointed={niqqud} hebrew={hebrew} />
+                    <PrintGridCard key={entry.id} entry={entry} pointed={niqqud} hebrew={hebrew} />
                   );
                 const detailed = expanded && entry.rows.length > 1;
                 return (

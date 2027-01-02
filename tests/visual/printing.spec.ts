@@ -128,8 +128,8 @@ test('preview defaults, five-column layout, expanded grouping, font readiness an
   await expect(firstRow.locator('.print-verb')).toHaveCount(2);
   const verb = firstRow.locator('.print-verb').first();
   await expect(verb).toHaveCSS('grid-column-start', 'span 2');
-  await expect(verb.locator('[data-print-tense="present"] .print-verb-form')).toHaveCount(4);
-  await expect(verb.locator('[data-print-tense="past"] .print-verb-form')).toHaveCount(9);
+  await expect(verb.locator('[data-print-tense="present"] .print-grid-form')).toHaveCount(4);
+  await expect(verb.locator('[data-print-tense="past"] .print-grid-form')).toHaveCount(9);
   expect(
     await firstRow.evaluate((row) =>
       Math.abs(row.clientWidth / 2 - row.children[0].getBoundingClientRect().width),
@@ -239,30 +239,48 @@ test('the complete expanded dictionary fits within printable row dimensions in a
       .filter((l) => l.partOfSpeech === 'verb')
       .flatMap((l) => l.forms)
       .reduce((n, f) => n + f.variants.length, 0);
-    await expect(dialog.locator('.print-verb-form')).toHaveCount(expectedForms);
-    const lastPair = dialog.locator('[data-paired="true"]').last();
-    const odd = (await dialog.locator('.print-verb').count()) % 2 === 1;
-    await expect(lastPair.locator('.print-verb')).toHaveCount(odd ? 1 : 2);
-    const wide = dialog.locator('[data-columns="2"]:not(.print-verb)').first();
-    if (odd) await expect(lastPair.locator('[data-columns="2"]')).toHaveCount(2);
-    await expect(wide.locator('.print-card-form-column')).toHaveCount(2);
-    const sizes = await wide.evaluate((card) => ({
-      width: card.getBoundingClientRect().width,
-      verbWidth: card.previousElementSibling?.getBoundingClientRect().width,
-      counts: [...card.querySelectorAll('.print-card-form-column')].map(
-        (column) => column.children.length,
-      ),
-      descriptionWidth: card.querySelector('.print-card-meaning')!.getBoundingClientRect().width,
-      formsWidth: card.querySelector('.print-card-forms')!.getBoundingClientRect().width,
-    }));
-    if (odd) expect(sizes.width).toBeCloseTo(sizes.verbWidth!, 1);
-    expect(Math.abs(sizes.counts[0] - sizes.counts[1])).toBeLessThanOrEqual(1);
-    expect(sizes.descriptionWidth).toBeCloseTo(sizes.formsWidth, 1);
+    await expect(dialog.locator('.print-verb .print-grid-form')).toHaveCount(expectedForms);
+    const suffixLexemes = Object.values(core.lexemes).filter((l) =>
+      l.forms.some(({ grammar }) => grammar.kind === 'suffix' || grammar.possessor),
+    );
+    const suffixes = dialog.locator('.print-suffix');
+    await expect(suffixes).toHaveCount(suffixLexemes.length);
+    await expect(suffixes.locator('.print-grid-form')).toHaveCount(
+      suffixLexemes.flatMap((l) => l.forms).reduce((n, f) => n + f.variants.length, 0),
+    );
+    await expect(suffixes.locator('[data-print-tense]')).toHaveCount(0);
+    await expect(dialog.locator('[data-print-card="word-164"] .print-grid-cell')).toHaveCount(10);
+    await expect(
+      dialog.locator('[data-print-card="word-752"] .print-grid-cell .print-grid-form'),
+    ).toHaveCount(11);
     for (const handwriting of [false, true]) {
       await dialog
         .getByRole('checkbox', { name: labels.handwriting, exact: true })
         .setChecked(handwriting);
       await expect(dialog.getByRole('button', { name: /PDF/ })).toBeEnabled();
+      expect(
+        await suffixes.evaluateAll((cards) =>
+          cards.every((card) => {
+            const columns = Array.from(card.querySelectorAll('.print-grid-column'));
+            const width = card.getBoundingClientRect().width;
+            if (
+              Math.abs(card.parentElement!.clientWidth / 2 - width) > 5 ||
+              card.scrollWidth > card.clientWidth + 1
+            )
+              return false;
+            return (
+              columns.length === 1 ||
+              Array.from(columns[0].children).every(
+                (cell, i) =>
+                  Math.abs(
+                    cell.getBoundingClientRect().top -
+                      columns[1].children[i].getBoundingClientRect().top,
+                  ) < 1,
+              )
+            );
+          }),
+        ),
+      ).toBe(true);
       const heights = await dialog
         .locator('.print-card-row')
         .evaluateAll((rows) => rows.map((row) => row.getBoundingClientRect().height));
@@ -287,5 +305,43 @@ test('the complete expanded dictionary fits within printable row dimensions in a
       pageRanges: '1',
     });
     await dialog.getByRole('button', { name: labels.printClose, exact: true }).click();
+  }
+});
+
+test('prints pronoun cards in matched columns with their own glosses', async ({
+  page,
+}, testInfo) => {
+  await page.goto('/');
+  const topic = 'Местоимения, предлоги и союзы';
+  await page.locator('[data-topic-trigger]').click();
+  await page.getByRole('button', { name: topic, exact: true }).click();
+  await page.getByRole('button', { name: 'Выбрать все: ' + topic, exact: true }).click();
+  await page.getByRole('button', { name: catalogs.ru.printPreview, exact: true }).click();
+  const dialog = page.getByRole('dialog');
+  await expect(dialog.locator('.print-grid')).toHaveCount(0);
+  await dialog.getByRole('checkbox', { name: catalogs.ru.printExpand }).check();
+  await dialog.getByRole('checkbox', { name: catalogs.ru.niqqud, exact: true }).uncheck();
+  const first = dialog.locator('.print-card-row').first();
+  await expect(first.locator('.print-suffix')).toHaveCount(2);
+  const card = dialog.locator('[data-print-card="word-215"]');
+  await expect(card.locator('.print-grid-cell bdi')).toHaveText([
+    'אני',
+    'אתה',
+    'את',
+    'הוא',
+    'היא',
+    'אנחנו',
+    'אתם',
+    'אתן',
+    'הם',
+    'הן',
+  ]);
+  const cell = card.locator('.print-grid-cell').first();
+  await expect(cell).toContainText('איתי');
+  await expect(cell).toContainText('со мной');
+  await expect(dialog.locator('[data-print-card="word-856"]')).toContainText('להיות אצל');
+  if (testInfo.project.name === 'desktop') {
+    await dialog.getByRole('checkbox', { name: catalogs.ru.niqqud, exact: true }).check();
+    await page.pdf({ path: testInfo.outputPath('suffixes.pdf'), preferCSSPageSize: true });
   }
 });

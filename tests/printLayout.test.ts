@@ -104,3 +104,17 @@ it('pairs verbs first, then fills the spare half without borrowing a fifth slot'
   expect(buildPrintRows([a, ...verbs], true)).toEqual([verbs.slice(0, 2), [verbs[2], a]]);
   expect(buildPrintRows(verbs, true)).toEqual([verbs.slice(0, 2), [verbs[2]]]);
 });
+
+it('pairs expanded suffix cards after verbs and fills the final half with ordinary cards', () => {
+  const verb = entries.find((e) => e.binyan)!;
+  const [a, b] = ['word-212', 'word-164'].map((id) => entries.find((e) => e.id === id)!);
+  const singles = ['x', 'y', 'z'].map((id) => entryWithForms(id, 1));
+  expect(buildPrintRows([...singles, a, verb, b], true)).toEqual([
+    [verb, a],
+    [b, ...singles.slice(0, 2)],
+    [singles[2]],
+  ]);
+  const wide = entryWithForms('wide', 7);
+  expect(buildPrintRows([wide, a], true)).toEqual([[a, wide]]);
+  expect(buildPrintRows([a, b], true)).toEqual([[a, b]]);
+});
