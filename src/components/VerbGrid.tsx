@@ -1,4 +1,10 @@
-import { numbers, verbCells, verbLabels } from '../helpers/verbForms';
+import {
+  numbers,
+  verbCells,
+  verbLabels,
+  suffixAgreement,
+  suffixColumns,
+} from '../helpers/verbForms';
 import { useId, type ReactNode } from 'react';
 import { rowFields } from '../helpers/dictionary';
 import { useLocale } from '../localization/context';
@@ -10,17 +16,98 @@ import styles from './VerbGrid.module.css';
 
 const tenses = ['present', 'past'] as const;
 
-type Props = {
+type GridProps = {
   entry: DictionaryEntry;
   query: string;
   pointed: boolean;
   hebrew: (row: FormRow) => ReactNode;
   translate: (content: ReactNode) => ReactNode;
+};
+
+type Props = GridProps & {
   tense?: Tense;
   choose: (tense: Tense) => void;
 };
 
-export const VerbGrid = ({ entry, query, pointed, hebrew, translate, tense, choose }: Props) => {
+const Reading = ({ row, query }: { row: FormRow; query: string }) => (
+  <span className={styles.reading}>
+    <Highlight text={row.pronunciation} query={query} />
+  </span>
+);
+
+const Heading = ({ row, grid }: { row: FormRow; grid: GridProps }) => (
+  <div className={styles.heading}>
+    <div>
+      {row.label}
+      <Reading row={row} query={grid.query} />
+      {row.gloss && grid.translate(<Highlight text={row.gloss} query={grid.query} />)}
+    </div>
+    <div>{grid.hebrew(row)}</div>
+  </div>
+);
+
+const Cell = ({ forms, pronoun, grid }: { forms: FormRow[]; pronoun: string; grid: GridProps }) => {
+  const { locale } = useLocale();
+  const { pointed, query, hebrew, translate } = grid;
+  return (
+    <div className={styles.cell}>
+      {forms.map((row) => (
+        <div key={row.key}>
+          <div dir="rtl" className={styles.pair}>
+            <bdi lang="he">{pointed ? pronoun : pronoun.replace(/\p{M}/gu, '')}</bdi>
+            <div dir="ltr">{hebrew(row)}</div>
+          </div>
+          <Reading row={row} query={query} />
+          {row.usage && translate(grammarLabel({ kind: 'agreement' }, locale, row.usage))}
+          {row.gloss && translate(<Highlight text={row.gloss} query={query} />)}
+        </div>
+      ))}
+    </div>
+  );
+};
+
+export const SuffixGrid = (grid: GridProps) => {
+  const { locale } = useLocale();
+  const { rows } = grid.entry;
+  const columns = suffixColumns(rows);
+  return (
+    <div className={styles.verb}>
+      {rows
+        .filter((row) => !suffixAgreement(row))
+        .map((row) => (
+          <Heading key={row.key} row={row} grid={grid} />
+        ))}
+      <div className={styles.columns} data-single={columns.length === 1}>
+        {columns.map(({ number }) => (
+          <span key={number}>{verbLabels[locale][number === 'singular' ? 1 : 2]}</span>
+        ))}
+      </div>
+      <div
+        className={styles.panel}
+        data-single={columns.length === 1}
+        data-suffix-grid=""
+        style={{ gridTemplateRows: 'repeat(' + columns[0].cells.length + ', auto)' }}
+      >
+        {columns.map(({ number, cells }) => (
+          <div className={styles.column} key={number}>
+            {cells.map((cell, index) =>
+              cell ? (
+                <Cell key={cell.pronoun} {...cell} grid={grid} />
+              ) : (
+                <div key={index} className={styles.cell} aria-hidden="true">
+                  —
+                </div>
+              ),
+            )}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+export const VerbGrid = (grid: Props) => {
+  const { entry, query, tense, choose } = grid;
   const id = useId();
   const { locale } = useLocale();
   const [label, singular, plural] = verbLabels[locale];
@@ -47,21 +134,10 @@ export const VerbGrid = ({ entry, query, pointed, hebrew, translate, tense, choo
   };
   const active =
     tense ?? (!groups.present.length || score('past') < score('present') ? 'past' : 'present');
-  const reading = (row: FormRow) => (
-    <span className={styles.reading}>
-      <Highlight text={row.pronunciation} query={query} />
-    </span>
-  );
   const base = entry.defaultRow;
   return (
     <div className={styles.verb}>
-      <div className={styles.heading}>
-        <div>
-          {base.label}
-          {reading(base)}
-        </div>
-        <div>{hebrew(base)}</div>
-      </div>
+      <Heading row={base} grid={grid} />
       <div role="tablist" aria-label={label} className={styles.tabs}>
         {tenses.map((t) => (
           <button
@@ -117,22 +193,7 @@ export const VerbGrid = ({ entry, query, pointed, hebrew, translate, tense, choo
               return (
                 <div className={styles.column} key={number}>
                   {Array.from(cells, ([pronoun, forms]) => (
-                    <div key={pronoun} className={styles.cell}>
-                      {forms.map((row) => (
-                        <div key={row.key}>
-                          <div dir="rtl" className={styles.pair}>
-                            <bdi lang="he">
-                              {pointed ? pronoun : pronoun.replace(/\p{M}/gu, '')}
-                            </bdi>
-                            <div dir="ltr">{hebrew(row)}</div>
-                          </div>
-                          {reading(row)}
-                          {row.usage &&
-                            translate(grammarLabel({ kind: 'agreement' }, locale, row.usage))}
-                          {row.gloss && translate(<Highlight text={row.gloss} query={query} />)}
-                        </div>
-                      ))}
-                    </div>
+                    <Cell key={pronoun} forms={forms} grid={grid} pronoun={pronoun} />
                   ))}
                 </div>
               );

@@ -4,7 +4,8 @@ import { memo, useContext, useId, type ReactNode } from 'react';
 import { ShowTranslationContext } from '../translationContext';
 import { TranslationBlur } from './TranslationBlur';
 import { useLocale } from '../localization/context';
-import { VerbGrid } from './VerbGrid';
+import { suffixAgreement } from '../helpers/verbForms';
+import { SuffixGrid, VerbGrid } from './VerbGrid';
 import type { CardChoice, DictionaryEntry, FormRow } from '../types';
 import { getEntrySpellings, rowFields } from '../helpers/dictionary';
 import { highlightRanges, matchesBinyan } from '../search';
@@ -76,7 +77,13 @@ export const DictionaryCard = memo(
         </>
       );
     };
-    const tableRows = entry.binyan ? rows.filter((r) => r.grammar.kind === 'future') : rows;
+    const hasSuffixes = !entry.binyan && rows.some(suffixAgreement);
+    const tableRows = entry.binyan
+      ? rows.filter((r) => r.grammar.kind === 'future')
+      : hasSuffixes
+        ? []
+        : rows;
+    const gridProps = { entry, query, pointed: showNiqqud, hebrew, translate: translation };
     return (
       <article
         className={
@@ -138,15 +145,12 @@ export const DictionaryCard = memo(
           </div>
           {entry.binyan && (open || animate) && (
             <VerbGrid
-              entry={entry}
-              query={query}
-              pointed={showNiqqud}
-              hebrew={hebrew}
-              translate={translation}
+              {...gridProps}
               tense={choice?.tense}
               choose={(tense) => onChoiceChange(entry.id, { expanded: true, tense })}
             />
           )}
+          {hasSuffixes && (open || animate) && <SuffixGrid {...gridProps} />}
           {tableRows.length > 0 && (
             <div className={styles['forms-grid']} role="table">
               <div className="sr-only" role="row">
