@@ -1365,7 +1365,7 @@
       "meaning": "please take"
     },
     "word-441": {
-      "meaning": "the same"
+      "meaning": "the same. Used before a noun and agrees with it in gender and number."
     },
     "word-442": {
       "meaning": "definite direct object marker. With pronoun suffixes it means “me,” “you,” “him,” etc."
@@ -9834,19 +9834,19 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["oh-TOH"],
-          "gloss": "the same"
+          "gloss": "אותו יום — the same day"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["oh-TAH"],
-          "gloss": "the same"
+          "gloss": "אותה שעה — the same hour"
         },
         "agreement-masculine-plural": {
           "pronunciations": ["oh-TAHM"],
-          "gloss": "the same"
+          "gloss": "אותם ימים — the same days"
         },
         "agreement-feminine-plural": {
           "pronunciations": ["oh-TAHN"],
-          "gloss": "the same"
+          "gloss": "אותן שעות — the same hours"
         }
       }
     },

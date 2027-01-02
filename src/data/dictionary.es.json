@@ -1365,7 +1365,7 @@
       "meaning": "toma, por favor; a un grupo, tomen, por favor. En plural se muestra la forma habitual moderna para ambos géneros."
     },
     "word-441": {
-      "meaning": "el mismo, la misma, los mismos, las mismas. Ante un sustantivo, por ejemplo אותו יום — el mismo día."
+      "meaning": "el mismo, la misma, los mismos, las mismas. Se usa antes del sustantivo y concuerda con él en género y número."
     },
     "word-442": {
       "meaning": "marca del complemento directo definido. Con sufijos pronominales expresa me, te, lo, la, etc. Por ejemplo, אני רואה אותו — lo veo."
@@ -9834,19 +9834,19 @@
       "forms": {
         "agreement-masculine-singular": {
           "pronunciations": ["otó"],
-          "gloss": "el mismo"
+          "gloss": "אותו יום — el mismo día"
         },
         "agreement-feminine-singular": {
           "pronunciations": ["otá(h)"],
-          "gloss": "la misma"
+          "gloss": "אותה שעה — la misma hora"
         },
         "agreement-masculine-plural": {
           "pronunciations": ["otám"],
-          "gloss": "los mismos"
+          "gloss": "אותם ימים — los mismos días"
         },
         "agreement-feminine-plural": {
           "pronunciations": ["otán"],
-          "gloss": "las mismas"
+          "gloss": "אותן שעות — las mismas horas"
         }
       }
     },
