@@ -8297,6 +8297,14 @@
           "pronunciations": ["shelá"],
           "gloss": "de ella"
         },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["shelachém"],
+          "gloss": "de ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["shelachén"],
+          "gloss": "de ustedes"
+        },
         "suffix-3-masculine-plural": {
           "pronunciations": ["shelahém"],
           "gloss": "de ellos"

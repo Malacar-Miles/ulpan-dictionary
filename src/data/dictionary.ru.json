@@ -8297,6 +8297,14 @@
           "pronunciations": ["шела́"],
           "gloss": "её"
         },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["шелахе́м"],
+          "gloss": "ваш, ваша, ваше, ваши"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["шелахе́н"],
+          "gloss": "ваш, ваша, ваше, ваши"
+        },
         "suffix-3-masculine-plural": {
           "pronunciations": ["шелаhе́м"],
           "gloss": "их"

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30",
+  "updatedAt": "2027-01-02",
   "sections": [
     {
       "entries": [
@@ -30414,6 +30414,40 @@
             {
               "hebrew": "שלנו",
               "hebrewWithNiqqud": "שֶׁלָּנוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שלכם",
+              "hebrewWithNiqqud": "שֶׁלָּכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שלכן",
+              "hebrewWithNiqqud": "שֶׁלָּכֶן"
             }
           ]
         },

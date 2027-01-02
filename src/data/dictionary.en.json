@@ -8297,6 +8297,14 @@
           "pronunciations": ["sheh-LAH"],
           "gloss": "her"
         },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["sheh-lah-KHEHM"],
+          "gloss": "your (plural)"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["sheh-lah-KHEHN"],
+          "gloss": "your (plural)"
+        },
         "suffix-3-masculine-plural": {
           "pronunciations": ["sheh-lah-HEHM"],
           "gloss": "their"

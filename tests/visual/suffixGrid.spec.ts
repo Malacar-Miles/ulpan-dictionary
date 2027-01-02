@@ -69,9 +69,14 @@ test('keeps base forms, partial paradigms and separate third-person plurals', as
   await expect(grid.locator('bdi')).toHaveCount(10);
   await expect(grid.locator('..').getByText('את', { exact: true }).first()).toBeVisible();
   await expect(grid.locator('span[lang=he]').last()).toHaveText('אותן');
-  await search.fill('שלהן');
-  await expect(grid.locator('bdi')).toHaveCount(8);
-  await expect(grid.getByText('—', { exact: true })).toHaveCount(2);
+  for (const form of ['שלכם', 'שלכן']) {
+    await search.fill(form);
+    await expect(grid.locator('bdi')).toHaveCount(10);
+    await expect(grid.locator('mark')).toHaveText(form);
+    await expect(grid.getByText('—', { exact: true })).toHaveCount(0);
+  }
+  await search.fill('שלומכן');
+  await expect(grid.getByText('—', { exact: true })).toHaveCount(1);
   await search.fill('שמות');
   const names = page.locator('[data-suffix-grid]').filter({ hasText: 'שמי' }).first();
   await expect(names.locator('bdi')).toHaveCount(5);
