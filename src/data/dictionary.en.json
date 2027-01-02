@@ -2800,6 +2800,24 @@
     },
     "word-920": {
       "meaning": "loan"
+    },
+    "word-921": {
+      "meaning": "degrees (temperature)"
+    },
+    "word-922": {
+      "meaning": "more. For example, יותר חם means “warmer.”"
+    },
+    "word-923": {
+      "meaning": "forecast. תחזית מזג האוויר means “weather forecast.”"
+    },
+    "word-924": {
+      "meaning": "to hurry"
+    },
+    "word-925": {
+      "meaning": "to finish, to complete"
+    },
+    "word-926": {
+      "meaning": "to pass, to cross, to move to a new home"
     }
   },
   "lexemes": {
@@ -18349,6 +18367,173 @@
         "noun-feminine-plural": {
           "pronunciations": ["hahl-vah-OHT"],
           "gloss": "loans"
+        }
+      }
+    },
+    "word-921": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["mah-ah-LAH"],
+          "gloss": "degree"
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["mah-ah-LOHT"]
+        }
+      }
+    },
+    "word-922": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["yoh-TEHR"]
+        }
+      }
+    },
+    "word-923": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["tah-khah-ZEET"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["tah-khah-zee-YOHT"],
+          "gloss": "forecasts"
+        }
+      }
+    },
+    "word-924": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-mah-HEHR"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meh-mah-HEHR"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meh-mah-HEH-reht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meh-mah-hah-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meh-mah-hah-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["mee-HAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["mee-HAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["mee-HAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["mee-HEHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["mee-hah-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["mee-HAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["mee-hahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["mee-hahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["mee-hah-ROO"]
+        }
+      }
+    },
+    "word-925": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["leh-sah-YEHM"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["meh-sah-YEHM"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["meh-sah-YEH-meht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["meh-seye-MEEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["meh-seye-MOHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["see-YAHM-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["see-YAHM-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["see-YAHMT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["see-YEHM"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["seey-MAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["see-YAHM-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["see-yahm-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["see-yahm-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["seey-MOO"]
+        }
+      }
+    },
+    "word-926": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lah-ah-VOHR"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["oh-VEHR"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["oh-VEH-reht"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ohv-REEM"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ohv-ROHT"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ah-VAHR-tee"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ah-VAHR-tah"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ah-VAHRT"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ah-VAHR"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["ahv-RAH"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ah-VAHR-noo"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["ah-vahr-TEHM"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["ah-vahr-TEHN"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["ahv-ROO"]
         }
       }
     }

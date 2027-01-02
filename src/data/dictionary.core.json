@@ -3736,6 +3736,26 @@
               "defaultFormId": "noun-masculine-singular"
             }
           ]
+        },
+        {
+          "id": "word-921",
+          "addedAt": "2027-01-02",
+          "items": [
+            {
+              "lexemeId": "word-921",
+              "defaultFormId": "noun-feminine-plural"
+            }
+          ]
+        },
+        {
+          "id": "word-923",
+          "addedAt": "2027-01-02",
+          "items": [
+            {
+              "lexemeId": "word-923",
+              "defaultFormId": "noun-feminine-singular"
+            }
+          ]
         }
       ],
       "id": "places"
@@ -6856,6 +6876,36 @@
               "defaultFormId": "infinitive"
             }
           ]
+        },
+        {
+          "id": "word-924",
+          "addedAt": "2027-01-02",
+          "items": [
+            {
+              "lexemeId": "word-924",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-925",
+          "addedAt": "2027-01-02",
+          "items": [
+            {
+              "lexemeId": "word-925",
+              "defaultFormId": "infinitive"
+            }
+          ]
+        },
+        {
+          "id": "word-926",
+          "addedAt": "2027-01-02",
+          "items": [
+            {
+              "lexemeId": "word-926",
+              "defaultFormId": "infinitive"
+            }
+          ]
         }
       ],
       "id": "verbs"
@@ -8209,6 +8259,16 @@
             {
               "lexemeId": "word-900",
               "defaultFormId": "agreement-masculine-singular"
+            }
+          ]
+        },
+        {
+          "id": "word-922",
+          "addedAt": "2027-01-02",
+          "items": [
+            {
+              "lexemeId": "word-922",
+              "defaultFormId": "fixed"
             }
           ]
         }
@@ -70239,6 +70299,719 @@
             {
               "hebrew": "הלוואות",
               "hebrewWithNiqqud": "הַלְוָאוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-921": {
+      "lemma": "מעלה",
+      "partOfSpeech": "noun",
+      "root": "ע־ל־ה",
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מעלה",
+              "hebrewWithNiqqud": "מַעֲלָה"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מעלות",
+              "hebrewWithNiqqud": "מַעֲלוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-922": {
+      "lemma": "יותר",
+      "partOfSpeech": "adverb",
+      "root": "י־ת־ר",
+      "forms": [
+        {
+          "id": "fixed",
+          "grammar": {
+            "kind": "fixed"
+          },
+          "variants": [
+            {
+              "hebrew": "יותר",
+              "hebrewWithNiqqud": "יוֹתֵר"
+            }
+          ]
+        }
+      ]
+    },
+    "word-923": {
+      "lemma": "תחזית",
+      "partOfSpeech": "noun",
+      "root": "ח־ז־ה",
+      "forms": [
+        {
+          "id": "noun-feminine-singular",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "תחזית",
+              "hebrewWithNiqqud": "תַּחֲזִית"
+            }
+          ]
+        },
+        {
+          "id": "noun-feminine-plural",
+          "grammar": {
+            "kind": "noun",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "תחזיות",
+              "hebrewWithNiqqud": "תַּחֲזִיּוֹת"
+            }
+          ]
+        }
+      ]
+    },
+    "word-924": {
+      "lemma": "למהר",
+      "partOfSpeech": "verb",
+      "binyan": "פיעל",
+      "root": "מ־ה־ר",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "למהר",
+              "hebrewWithNiqqud": "לְמַהֵר"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ממהר",
+              "hebrewWithNiqqud": "מְמַהֵר"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "ממהרת",
+              "hebrewWithNiqqud": "מְמַהֶרֶת"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "ממהרים",
+              "hebrewWithNiqqud": "מְמַהֲרִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "ממהרות",
+              "hebrewWithNiqqud": "מְמַהֲרוֹת"
+            }
+          ]
+        },
+        {
+          "id": "past-1-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהרתי",
+              "hebrewWithNiqqud": "מִהַרְתִּי"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהרת",
+              "hebrewWithNiqqud": "מִהַרְתָּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהרת",
+              "hebrewWithNiqqud": "מִהַרְתְּ"
+            }
+          ]
+        },
+        {
+          "id": "past-3-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהר",
+              "hebrewWithNiqqud": "מִהֵר"
+            }
+          ]
+        },
+        {
+          "id": "past-3-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהרה",
+              "hebrewWithNiqqud": "מִהֲרָה"
+            }
+          ]
+        },
+        {
+          "id": "past-1-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהרנו",
+              "hebrewWithNiqqud": "מִהַרְנוּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהרתם",
+              "hebrewWithNiqqud": "מִהַרְתֶּם"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהרתן",
+              "hebrewWithNiqqud": "מִהַרְתֶּן"
+            }
+          ]
+        },
+        {
+          "id": "past-3-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מיהרו",
+              "hebrewWithNiqqud": "מִהֲרוּ"
+            }
+          ]
+        }
+      ]
+    },
+    "word-925": {
+      "lemma": "לסיים",
+      "partOfSpeech": "verb",
+      "binyan": "פיעל",
+      "root": "ס־י־ם",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "לסיים",
+              "hebrewWithNiqqud": "לְסַיֵּם"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מסיים",
+              "hebrewWithNiqqud": "מְסַיֵּם"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "מסיימת",
+              "hebrewWithNiqqud": "מְסַיֶּמֶת"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מסיימים",
+              "hebrewWithNiqqud": "מְסַיְּמִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "מסיימות",
+              "hebrewWithNiqqud": "מְסַיְּמוֹת"
+            }
+          ]
+        },
+        {
+          "id": "past-1-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "סיימתי",
+              "hebrewWithNiqqud": "סִיַּמְתִּי"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "סיימת",
+              "hebrewWithNiqqud": "סִיַּמְתָּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "סיימת",
+              "hebrewWithNiqqud": "סִיַּמְתְּ"
+            }
+          ]
+        },
+        {
+          "id": "past-3-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "סיים",
+              "hebrewWithNiqqud": "סִיֵּם"
+            }
+          ]
+        },
+        {
+          "id": "past-3-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "סיימה",
+              "hebrewWithNiqqud": "סִיְּמָה"
+            }
+          ]
+        },
+        {
+          "id": "past-1-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "סיימנו",
+              "hebrewWithNiqqud": "סִיַּמְנוּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "סיימתם",
+              "hebrewWithNiqqud": "סִיַּמְתֶּם"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "סיימתן",
+              "hebrewWithNiqqud": "סִיַּמְתֶּן"
+            }
+          ]
+        },
+        {
+          "id": "past-3-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "סיימו",
+              "hebrewWithNiqqud": "סִיְּמוּ"
+            }
+          ]
+        }
+      ]
+    },
+    "word-926": {
+      "lemma": "לעבור",
+      "partOfSpeech": "verb",
+      "binyan": "פעל",
+      "root": "ע־ב־ר",
+      "forms": [
+        {
+          "id": "infinitive",
+          "grammar": {
+            "kind": "infinitive"
+          },
+          "variants": [
+            {
+              "hebrew": "לעבור",
+              "hebrewWithNiqqud": "לַעֲבֹר"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עובר",
+              "hebrewWithNiqqud": "עוֹבֵר"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-singular",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עוברת",
+              "hebrewWithNiqqud": "עוֹבֶרֶת"
+            }
+          ]
+        },
+        {
+          "id": "present-masculine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "עוברים",
+              "hebrewWithNiqqud": "עוֹבְרִים"
+            }
+          ]
+        },
+        {
+          "id": "present-feminine-plural",
+          "grammar": {
+            "kind": "present",
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "עוברות",
+              "hebrewWithNiqqud": "עוֹבְרוֹת"
+            }
+          ]
+        },
+        {
+          "id": "past-1-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עברתי",
+              "hebrewWithNiqqud": "עָבַרְתִּי"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עברת",
+              "hebrewWithNiqqud": "עָבַרְתָּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עברת",
+              "hebrewWithNiqqud": "עָבַרְתְּ"
+            }
+          ]
+        },
+        {
+          "id": "past-3-masculine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "masculine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עבר",
+              "hebrewWithNiqqud": "עָבַר"
+            }
+          ]
+        },
+        {
+          "id": "past-3-feminine-singular",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "gender": "feminine",
+            "number": "singular"
+          },
+          "variants": [
+            {
+              "hebrew": "עברה",
+              "hebrewWithNiqqud": "עָבְרָה"
+            }
+          ]
+        },
+        {
+          "id": "past-1-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 1,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "עברנו",
+              "hebrewWithNiqqud": "עָבַרְנוּ"
+            }
+          ]
+        },
+        {
+          "id": "past-2-masculine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "masculine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "עברתם",
+              "hebrewWithNiqqud": "עֲבַרְתֶּם"
+            }
+          ]
+        },
+        {
+          "id": "past-2-feminine-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 2,
+            "gender": "feminine",
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "עברתן",
+              "hebrewWithNiqqud": "עֲבַרְתֶּן"
+            }
+          ]
+        },
+        {
+          "id": "past-3-plural",
+          "grammar": {
+            "kind": "past",
+            "person": 3,
+            "number": "plural"
+          },
+          "variants": [
+            {
+              "hebrew": "עברו",
+              "hebrewWithNiqqud": "עָבְרוּ"
             }
           ]
         }

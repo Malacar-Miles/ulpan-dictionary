@@ -2800,6 +2800,24 @@
     },
     "word-920": {
       "meaning": "préstamo, crédito"
+    },
+    "word-921": {
+      "meaning": "grados (de temperatura)"
+    },
+    "word-922": {
+      "meaning": "más. Por ejemplo, יותר חם — más cálido."
+    },
+    "word-923": {
+      "meaning": "pronóstico. תחזית מזג האוויר — pronóstico del tiempo."
+    },
+    "word-924": {
+      "meaning": "darse prisa, apresurarse"
+    },
+    "word-925": {
+      "meaning": "terminar, completar"
+    },
+    "word-926": {
+      "meaning": "pasar, cruzar, mudarse"
     }
   },
   "lexemes": {
@@ -18349,6 +18367,173 @@
         "noun-feminine-plural": {
           "pronunciations": ["halvaót"],
           "gloss": "préstamos, créditos"
+        }
+      }
+    },
+    "word-921": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["maalá"],
+          "gloss": "grado"
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["maalót"]
+        }
+      }
+    },
+    "word-922": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["yotér"]
+        }
+      }
+    },
+    "word-923": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["tachasít"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["tachasiyót"],
+          "gloss": "pronósticos"
+        }
+      }
+    },
+    "word-924": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lemahér"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["memahér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["memahéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["memaharím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["memaharót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["mihárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["mihárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["mihárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["mihér"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["mihará"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["mihárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["mihartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["mihartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["miharú"]
+        }
+      }
+    },
+    "word-925": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["lesayém"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["mesayém"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["mesayémet"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["mesaymím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["mesaymót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["siyámti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["siyámta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["siyámt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["siyém"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["siymá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["siyámnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["siyamtém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["siyamtén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["siymú"]
+        }
+      }
+    },
+    "word-926": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["laavór"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["ovér"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["ovéret"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["ovrím"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["ovrót"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["avárti"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["avárta"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["avárt"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["avár"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["avrá"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["avárnu"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["avartém"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["avartén"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["avrú"]
         }
       }
     }

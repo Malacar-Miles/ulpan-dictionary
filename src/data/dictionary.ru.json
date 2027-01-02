@@ -2800,6 +2800,24 @@
     },
     "word-920": {
       "meaning": "заём, ссуда, кредит"
+    },
+    "word-921": {
+      "meaning": "градусы (температуры)"
+    },
+    "word-922": {
+      "meaning": "более, больше. Например, יותר חם — теплее."
+    },
+    "word-923": {
+      "meaning": "прогноз. תחזית מזג האוויר — прогноз погоды."
+    },
+    "word-924": {
+      "meaning": "спешить, торопиться"
+    },
+    "word-925": {
+      "meaning": "заканчивать, завершать"
+    },
+    "word-926": {
+      "meaning": "проходить, переходить, переезжать"
     }
   },
   "lexemes": {
@@ -18349,6 +18367,173 @@
         "noun-feminine-plural": {
           "pronunciations": ["hалвао́т"],
           "gloss": "займы, ссуды, кредиты"
+        }
+      }
+    },
+    "word-921": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["маала́"],
+          "gloss": "градус"
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["маало́т"]
+        }
+      }
+    },
+    "word-922": {
+      "forms": {
+        "fixed": {
+          "pronunciations": ["йотэ́р"]
+        }
+      }
+    },
+    "word-923": {
+      "forms": {
+        "noun-feminine-singular": {
+          "pronunciations": ["тахази́т"]
+        },
+        "noun-feminine-plural": {
+          "pronunciations": ["тахазийо́т"],
+          "gloss": "прогнозы"
+        }
+      }
+    },
+    "word-924": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лемаhэ́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["мемаhэ́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["мемаhэ́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["мемаhари́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["мемаhаро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["миhа́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["миhа́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["миhа́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["миhэ́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["миhара́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["миhа́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["миhарте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["миhарте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["миhару́"]
+        }
+      }
+    },
+    "word-925": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лесайэ́м"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["месайэ́м"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["месайэ́мет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["месайми́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["месаймо́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["сия́мти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["сия́мта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["сия́мт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["сийе́м"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["сийма́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["сия́мну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["сиямте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["сиямте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["сийму́"]
+        }
+      }
+    },
+    "word-926": {
+      "forms": {
+        "infinitive": {
+          "pronunciations": ["лааво́р"]
+        },
+        "present-masculine-singular": {
+          "pronunciations": ["овэ́р"]
+        },
+        "present-feminine-singular": {
+          "pronunciations": ["овэ́рет"]
+        },
+        "present-masculine-plural": {
+          "pronunciations": ["оври́м"]
+        },
+        "present-feminine-plural": {
+          "pronunciations": ["овро́т"]
+        },
+        "past-1-singular": {
+          "pronunciations": ["ава́рти"]
+        },
+        "past-2-masculine-singular": {
+          "pronunciations": ["ава́рта"]
+        },
+        "past-2-feminine-singular": {
+          "pronunciations": ["ава́рт"]
+        },
+        "past-3-masculine-singular": {
+          "pronunciations": ["ава́р"]
+        },
+        "past-3-feminine-singular": {
+          "pronunciations": ["авра́"]
+        },
+        "past-1-plural": {
+          "pronunciations": ["ава́рну"]
+        },
+        "past-2-masculine-plural": {
+          "pronunciations": ["аварте́м"]
+        },
+        "past-2-feminine-plural": {
+          "pronunciations": ["аварте́н"]
+        },
+        "past-3-plural": {
+          "pronunciations": ["авру́"]
         }
       }
     }
