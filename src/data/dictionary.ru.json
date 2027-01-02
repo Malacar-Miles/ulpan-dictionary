@@ -3056,6 +3056,26 @@
         "suffix-3-feminine-singular": {
           "pronunciations": ["шма"],
           "gloss": "её имя"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["шме́ну"],
+          "gloss": "наше имя"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["шимхе́м"],
+          "gloss": "ваше имя"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["шимхе́н"],
+          "gloss": "ваше имя"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["шмам"],
+          "gloss": "их имя"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["шман"],
+          "gloss": "их имя"
         }
       }
     },
@@ -3080,6 +3100,26 @@
         "suffix-2-feminine-plural": {
           "pronunciations": ["шломхэ́н"],
           "gloss": "ваше самочувствие"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["шломо́"],
+          "gloss": "его самочувствие"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["шлома́"],
+          "gloss": "её самочувствие"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["шломе́ну"],
+          "gloss": "наше самочувствие"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["шлома́м"],
+          "gloss": "их самочувствие"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["шлома́н"],
+          "gloss": "их самочувствие"
         }
       }
     },
@@ -6501,13 +6541,44 @@
     "word-164": {
       "forms": {
         "phrase-1-singular": {
-          "pronunciations": ["йеш ли"]
+          "pronunciations": ["йеш ли"],
+          "gloss": "у меня есть"
         },
         "phrase-2-masculine-singular": {
-          "pronunciations": ["йеш леха́"]
+          "pronunciations": ["йеш леха́"],
+          "gloss": "у тебя есть"
         },
         "phrase-2-feminine-singular": {
-          "pronunciations": ["йеш лах"]
+          "pronunciations": ["йеш лах"],
+          "gloss": "у тебя есть"
+        },
+        "phrase-3-masculine-singular": {
+          "pronunciations": ["йеш ло"],
+          "gloss": "у него есть"
+        },
+        "phrase-3-feminine-singular": {
+          "pronunciations": ["йеш ла"],
+          "gloss": "у неё есть"
+        },
+        "phrase-1-plural": {
+          "pronunciations": ["йеш ла́ну"],
+          "gloss": "у нас есть"
+        },
+        "phrase-2-masculine-plural": {
+          "pronunciations": ["йеш лахе́м"],
+          "gloss": "у вас есть"
+        },
+        "phrase-2-feminine-plural": {
+          "pronunciations": ["йеш лахе́н"],
+          "gloss": "у вас есть"
+        },
+        "phrase-3-masculine-plural": {
+          "pronunciations": ["йеш лаhе́м"],
+          "gloss": "у них есть"
+        },
+        "phrase-3-feminine-plural": {
+          "pronunciations": ["йеш лаhе́н"],
+          "gloss": "у них есть"
         }
       }
     },
@@ -8370,6 +8441,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["аль"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ала́й"],
+          "gloss": "на мне"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["але́ха"],
+          "gloss": "на тебе"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ала́их"],
+          "gloss": "на тебе"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ала́в"],
+          "gloss": "на нём"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["але́hа"],
+          "gloss": "на ней"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["але́йну"],
+          "gloss": "на нас"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["алейхе́м"],
+          "gloss": "на вас"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["алейхе́н"],
+          "gloss": "на вас"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["алейhе́м"],
+          "gloss": "на них"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["алейhе́н"],
+          "gloss": "на них"
         }
       }
     },
@@ -8377,6 +8488,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["аль яд"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["аль яди́"],
+          "gloss": "возле меня"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["аль ядха́"],
+          "gloss": "возле тебя"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["аль ядэ́х"],
+          "gloss": "возле тебя"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["аль ядо́"],
+          "gloss": "возле него"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["аль яда́"],
+          "gloss": "возле неё"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["аль ядэ́ну"],
+          "gloss": "возле нас"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["аль ядхе́м"],
+          "gloss": "возле вас"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["аль ядхе́н"],
+          "gloss": "возле вас"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["аль яда́м"],
+          "gloss": "возле них"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["аль яда́н"],
+          "gloss": "возле них"
         }
       }
     },
@@ -8384,6 +8535,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["муль"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["мули́"],
+          "gloss": "напротив меня"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["мульха́"],
+          "gloss": "напротив тебя"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["мулэ́х"],
+          "gloss": "напротив тебя"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["муло́"],
+          "gloss": "напротив него"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["мула́"],
+          "gloss": "напротив неё"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["мулэ́ну"],
+          "gloss": "напротив нас"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["мульхе́м"],
+          "gloss": "напротив вас"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["мульхе́н"],
+          "gloss": "напротив вас"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["мула́м"],
+          "gloss": "напротив них"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["мула́н"],
+          "gloss": "напротив них"
         }
       }
     },
@@ -8391,6 +8582,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["та́хат"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["тахта́й"],
+          "gloss": "подо мной"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["тахте́ха"],
+          "gloss": "под тобой"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["тахта́их"],
+          "gloss": "под тобой"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["тахта́в"],
+          "gloss": "под ним"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["тахте́hа"],
+          "gloss": "под ней"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["тахте́йну"],
+          "gloss": "под нами"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["тахтейхе́м"],
+          "gloss": "под вами"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["тахтейхе́н"],
+          "gloss": "под вами"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["тахтейhе́м"],
+          "gloss": "под ними"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["тахтейhе́н"],
+          "gloss": "под ними"
         }
       }
     },
@@ -8398,6 +8629,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["бейн"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["бени́"],
+          "gloss": "между мной и …"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["бенха́"],
+          "gloss": "между тобой и …"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["бенэ́х"],
+          "gloss": "между тобой и …"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["бено́"],
+          "gloss": "между ним и …"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["бена́"],
+          "gloss": "между ней и …"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["бене́йну"],
+          "gloss": "между нами"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["бенейхе́м"],
+          "gloss": "между вами"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["бенейхе́н"],
+          "gloss": "между вами"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["бенейhе́м"],
+          "gloss": "между ними"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["бенейhе́н"],
+          "gloss": "между ними"
         }
       }
     },
@@ -9225,6 +9496,46 @@
       "forms": {
         "preposition": {
           "pronunciations": ["бли"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["бильада́й"],
+          "gloss": "без меня"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["бильадэ́ха"],
+          "gloss": "без тебя"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["бильада́их"],
+          "gloss": "без тебя"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["бильада́в"],
+          "gloss": "без него"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["бильадэ́hа"],
+          "gloss": "без неё"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["бильадэ́йну"],
+          "gloss": "без нас"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["бильадейхе́м"],
+          "gloss": "без вас"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["бильадейхе́н"],
+          "gloss": "без вас"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["бильадейhе́м"],
+          "gloss": "без них"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["бильадейhе́н"],
+          "gloss": "без них"
         }
       }
     },
@@ -12966,6 +13277,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["лифнэ́й"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["лефана́й"],
+          "gloss": "передо мной"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["лефанэ́ха"],
+          "gloss": "перед тобой"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["лефана́их"],
+          "gloss": "перед тобой"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["лефана́в"],
+          "gloss": "перед ним"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["лефанэ́hа"],
+          "gloss": "перед ней"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["лефанэ́йну"],
+          "gloss": "перед нами"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["лифнейхе́м"],
+          "gloss": "перед вами"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["лифнейхе́н"],
+          "gloss": "перед вами"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["лифнейhе́м"],
+          "gloss": "перед ними"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["лифнейhе́н"],
+          "gloss": "перед ними"
         }
       }
     },
@@ -12973,6 +13324,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["ахарэ́й"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ахара́й"],
+          "gloss": "после меня"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["ахарэ́ха"],
+          "gloss": "после тебя"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ахара́их"],
+          "gloss": "после тебя"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ахара́в"],
+          "gloss": "после него"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["ахарэ́hа"],
+          "gloss": "после неё"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["ахарэ́йну"],
+          "gloss": "после нас"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["ахарейхе́м"],
+          "gloss": "после вас"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["ахарейхе́н"],
+          "gloss": "после вас"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["ахарейhе́м"],
+          "gloss": "после них"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["ахарейhе́н"],
+          "gloss": "после них"
         }
       }
     },
@@ -14776,6 +15167,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["хуц ми"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["хуц миме́ни"],
+          "gloss": "кроме меня"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["хуц мимха́"],
+          "gloss": "кроме тебя"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["хуц мимэ́х"],
+          "gloss": "кроме тебя"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["хуц миме́ну"],
+          "gloss": "кроме него"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["хуц миме́на"],
+          "gloss": "кроме неё"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["хуц миме́ну", "хуц меита́ну"],
+          "gloss": "кроме нас"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["хуц микэ́м"],
+          "gloss": "кроме вас"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["хуц микэ́н"],
+          "gloss": "кроме вас"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["хуц меhе́м"],
+          "gloss": "кроме них"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["хуц меhе́н"],
+          "gloss": "кроме них"
         }
       }
     },
@@ -16543,6 +16974,46 @@
         "phrase": {
           "pronunciations": ["лиhйо́т э́цель"],
           "gloss": "быть у кого-либо"
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["эцли́"],
+          "gloss": "у меня"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["эцлеха́"],
+          "gloss": "у тебя"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["эцле́х"],
+          "gloss": "у тебя"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["эцло́"],
+          "gloss": "у него"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["эцла́"],
+          "gloss": "у неё"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["эцле́ну"],
+          "gloss": "у нас"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["эцлехе́м"],
+          "gloss": "у вас"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["эцлехе́н"],
+          "gloss": "у вас"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["эцла́м"],
+          "gloss": "у них"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["эцла́н"],
+          "gloss": "у них"
         }
       }
     },

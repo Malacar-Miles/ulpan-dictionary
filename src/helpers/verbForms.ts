@@ -33,7 +33,8 @@ export const verbCells = (rows: FormRow[], number: string) => {
 
 // The suffix agrees with the owner, complement or object, not the base noun.
 export const suffixAgreement = ({ grammar }: FormRow) => {
-  if (grammar.kind !== 'suffix') return;
+  // Possession phrases such as יש לי carry the suffix on the preposition.
+  if (grammar.kind !== 'suffix' && !(grammar.kind === 'phrase' && grammar.possessor)) return;
   const agreement = grammar.possessor ?? grammar.complement ?? grammar.object;
   if (agreement?.person && (agreement.number === 'singular' || agreement.number === 'plural'))
     return { ...agreement, person: agreement.person };

@@ -10069,6 +10069,90 @@
               "hebrewWithNiqqud": "שְׁמָהּ"
             }
           ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שמנו",
+              "hebrewWithNiqqud": "שְׁמֵנוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שמכם",
+              "hebrewWithNiqqud": "שִׁמְכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שמכן",
+              "hebrewWithNiqqud": "שִׁמְכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שמם",
+              "hebrewWithNiqqud": "שְׁמָם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שמן",
+              "hebrewWithNiqqud": "שְׁמָן"
+            }
+          ]
         }
       ],
       "partOfSpeech": "noun",
@@ -10128,6 +10212,56 @@
           ]
         },
         {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שלומו",
+              "hebrewWithNiqqud": "שְׁלוֹמוֹ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שלומה",
+              "hebrewWithNiqqud": "שְׁלוֹמָהּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שלומנו",
+              "hebrewWithNiqqud": "שְׁלוֹמֵנוּ"
+            }
+          ]
+        },
+        {
           "id": "suffix-2-masculine-plural",
           "grammar": {
             "kind": "suffix",
@@ -10158,6 +10292,40 @@
             {
               "hebrew": "שלומכן",
               "hebrewWithNiqqud": "שְׁלוֹמְכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שלומם",
+              "hebrewWithNiqqud": "שְׁלוֹמָם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "possessor": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "שלומן",
+              "hebrewWithNiqqud": "שְׁלוֹמָן"
             }
           ]
         }
@@ -23167,6 +23335,124 @@
               "hebrewWithNiqqud": "יֵשׁ לָךְ"
             }
           ]
+        },
+        {
+          "id": "phrase-3-masculine-singular",
+          "grammar": {
+            "kind": "phrase",
+            "possessor": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "יש לו",
+              "hebrewWithNiqqud": "יֵשׁ לוֹ"
+            }
+          ]
+        },
+        {
+          "id": "phrase-3-feminine-singular",
+          "grammar": {
+            "kind": "phrase",
+            "possessor": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "יש לה",
+              "hebrewWithNiqqud": "יֵשׁ לָהּ"
+            }
+          ]
+        },
+        {
+          "id": "phrase-1-plural",
+          "grammar": {
+            "kind": "phrase",
+            "possessor": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "יש לנו",
+              "hebrewWithNiqqud": "יֵשׁ לָנוּ"
+            }
+          ]
+        },
+        {
+          "id": "phrase-2-masculine-plural",
+          "grammar": {
+            "kind": "phrase",
+            "possessor": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "יש לכם",
+              "hebrewWithNiqqud": "יֵשׁ לָכֶם"
+            }
+          ]
+        },
+        {
+          "id": "phrase-2-feminine-plural",
+          "grammar": {
+            "kind": "phrase",
+            "possessor": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "יש לכן",
+              "hebrewWithNiqqud": "יֵשׁ לָכֶן"
+            }
+          ]
+        },
+        {
+          "id": "phrase-3-masculine-plural",
+          "grammar": {
+            "kind": "phrase",
+            "possessor": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "יש להם",
+              "hebrewWithNiqqud": "יֵשׁ לָהֶם"
+            }
+          ]
+        },
+        {
+          "id": "phrase-3-feminine-plural",
+          "grammar": {
+            "kind": "phrase",
+            "possessor": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "יש להן",
+              "hebrewWithNiqqud": "יֵשׁ לָהֶן"
+            }
+          ]
         }
       ],
       "partOfSpeech": "expression"
@@ -30682,7 +30968,7 @@
         {
           "id": "fixed",
           "grammar": {
-            "kind": "fixed"
+            "kind": "preposition"
           },
           "variants": [
             {
@@ -30690,9 +30976,178 @@
               "hebrewWithNiqqud": "עַל"
             }
           ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עליי",
+              "hebrewWithNiqqud": "עָלַי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עליך",
+              "hebrewWithNiqqud": "עָלֶיךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עלייך",
+              "hebrewWithNiqqud": "עָלַיִךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עליו",
+              "hebrewWithNiqqud": "עָלָיו"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עליה",
+              "hebrewWithNiqqud": "עָלֶיהָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עלינו",
+              "hebrewWithNiqqud": "עָלֵינוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עליכם",
+              "hebrewWithNiqqud": "עֲלֵיכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עליכן",
+              "hebrewWithNiqqud": "עֲלֵיכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עליהם",
+              "hebrewWithNiqqud": "עֲלֵיהֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "עליהן",
+              "hebrewWithNiqqud": "עֲלֵיהֶן"
+            }
+          ]
         }
       ],
-      "partOfSpeech": "preposition"
+      "partOfSpeech": "preposition",
+      "root": null
     },
     "word-217": {
       "lemma": "על יד",
@@ -30700,12 +31155,180 @@
         {
           "id": "fixed",
           "grammar": {
-            "kind": "fixed"
+            "kind": "preposition"
           },
           "variants": [
             {
               "hebrew": "על יד",
               "hebrewWithNiqqud": "עַל יַד"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידי",
+              "hebrewWithNiqqud": "עַל יָדִי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידך",
+              "hebrewWithNiqqud": "עַל יָדְךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידך",
+              "hebrewWithNiqqud": "עַל יָדֵךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידו",
+              "hebrewWithNiqqud": "עַל יָדוֹ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידה",
+              "hebrewWithNiqqud": "עַל יָדָהּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידנו",
+              "hebrewWithNiqqud": "עַל יָדֵנוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידכם",
+              "hebrewWithNiqqud": "עַל יַדְכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידכן",
+              "hebrewWithNiqqud": "עַל יַדְכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידם",
+              "hebrewWithNiqqud": "עַל יָדָם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "על ידן",
+              "hebrewWithNiqqud": "עַל יָדָן"
             }
           ]
         }
@@ -30718,7 +31341,7 @@
         {
           "id": "fixed",
           "grammar": {
-            "kind": "fixed"
+            "kind": "preposition"
           },
           "variants": [
             {
@@ -30726,9 +31349,178 @@
               "hebrewWithNiqqud": "מוּל"
             }
           ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולי",
+              "hebrewWithNiqqud": "מוּלִי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולך",
+              "hebrewWithNiqqud": "מוּלְךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולך",
+              "hebrewWithNiqqud": "מוּלֵךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולו",
+              "hebrewWithNiqqud": "מוּלוֹ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולה",
+              "hebrewWithNiqqud": "מוּלָהּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולנו",
+              "hebrewWithNiqqud": "מוּלֵנוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולכם",
+              "hebrewWithNiqqud": "מוּלְכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולכן",
+              "hebrewWithNiqqud": "מוּלְכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולם",
+              "hebrewWithNiqqud": "מוּלָם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "מולן",
+              "hebrewWithNiqqud": "מוּלָן"
+            }
+          ]
         }
       ],
-      "partOfSpeech": "preposition"
+      "partOfSpeech": "preposition",
+      "root": null
     },
     "word-219": {
       "lemma": "תחת",
@@ -30736,7 +31528,7 @@
         {
           "id": "fixed",
           "grammar": {
-            "kind": "fixed"
+            "kind": "preposition"
           },
           "variants": [
             {
@@ -30744,9 +31536,178 @@
               "hebrewWithNiqqud": "תַּחַת"
             }
           ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתיי",
+              "hebrewWithNiqqud": "תַּחְתַּי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתיך",
+              "hebrewWithNiqqud": "תַּחְתֶּיךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתייך",
+              "hebrewWithNiqqud": "תַּחְתַּיִךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתיו",
+              "hebrewWithNiqqud": "תַּחְתָּיו"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתיה",
+              "hebrewWithNiqqud": "תַּחְתֶּיהָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתינו",
+              "hebrewWithNiqqud": "תַּחְתֵּינוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתיכם",
+              "hebrewWithNiqqud": "תַּחְתֵּיכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתיכן",
+              "hebrewWithNiqqud": "תַּחְתֵּיכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתיהם",
+              "hebrewWithNiqqud": "תַּחְתֵּיהֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "תחתיהן",
+              "hebrewWithNiqqud": "תַּחְתֵּיהֶן"
+            }
+          ]
         }
       ],
-      "partOfSpeech": "preposition"
+      "partOfSpeech": "preposition",
+      "root": null
     },
     "word-220": {
       "lemma": "בין",
@@ -30754,7 +31715,7 @@
         {
           "id": "fixed",
           "grammar": {
-            "kind": "fixed"
+            "kind": "preposition"
           },
           "variants": [
             {
@@ -30762,9 +31723,178 @@
               "hebrewWithNiqqud": "בֵּין"
             }
           ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "ביני",
+              "hebrewWithNiqqud": "בֵּינִי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בינך",
+              "hebrewWithNiqqud": "בֵּינְךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בינך",
+              "hebrewWithNiqqud": "בֵּינֵךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בינו",
+              "hebrewWithNiqqud": "בֵּינוֹ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בינה",
+              "hebrewWithNiqqud": "בֵּינָהּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בינינו",
+              "hebrewWithNiqqud": "בֵּינֵינוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "ביניכם",
+              "hebrewWithNiqqud": "בֵּינֵיכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "ביניכן",
+              "hebrewWithNiqqud": "בֵּינֵיכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "ביניהם",
+              "hebrewWithNiqqud": "בֵּינֵיהֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "ביניהן",
+              "hebrewWithNiqqud": "בֵּינֵיהֶן"
+            }
+          ]
         }
       ],
-      "partOfSpeech": "preposition"
+      "partOfSpeech": "preposition",
+      "root": null
     },
     "word-221": {
       "lemma": "כי",
@@ -33772,6 +34902,174 @@
             {
               "hebrew": "בלי",
               "hebrewWithNiqqud": "בְּלִי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדיי",
+              "hebrewWithNiqqud": "בִּלְעָדַי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדיך",
+              "hebrewWithNiqqud": "בִּלְעָדֶיךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדייך",
+              "hebrewWithNiqqud": "בִּלְעָדַיִךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדיו",
+              "hebrewWithNiqqud": "בִּלְעָדָיו"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדיה",
+              "hebrewWithNiqqud": "בִּלְעָדֶיהָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדינו",
+              "hebrewWithNiqqud": "בִּלְעָדֵינוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדיכם",
+              "hebrewWithNiqqud": "בִּלְעֲדֵיכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדיכן",
+              "hebrewWithNiqqud": "בִּלְעֲדֵיכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדיהם",
+              "hebrewWithNiqqud": "בִּלְעֲדֵיהֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "בלעדיהן",
+              "hebrewWithNiqqud": "בִּלְעֲדֵיהֶן"
             }
           ]
         }
@@ -48568,7 +49866,7 @@
         {
           "id": "fixed",
           "grammar": {
-            "kind": "fixed"
+            "kind": "preposition"
           },
           "variants": [
             {
@@ -48576,8 +49874,177 @@
               "hebrewWithNiqqud": "לִפְנֵי"
             }
           ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפניי",
+              "hebrewWithNiqqud": "לְפָנַי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפניך",
+              "hebrewWithNiqqud": "לְפָנֶיךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפנייך",
+              "hebrewWithNiqqud": "לְפָנַיִךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפניו",
+              "hebrewWithNiqqud": "לְפָנָיו"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפניה",
+              "hebrewWithNiqqud": "לְפָנֶיהָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפנינו",
+              "hebrewWithNiqqud": "לְפָנֵינוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפניכם",
+              "hebrewWithNiqqud": "לִפְנֵיכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפניכן",
+              "hebrewWithNiqqud": "לִפְנֵיכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפניהם",
+              "hebrewWithNiqqud": "לִפְנֵיהֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "לפניהן",
+              "hebrewWithNiqqud": "לִפְנֵיהֶן"
+            }
+          ]
         }
-      ]
+      ],
+      "root": null
     },
     "word-652": {
       "lemma": "אחרי",
@@ -48586,7 +50053,7 @@
         {
           "id": "fixed",
           "grammar": {
-            "kind": "fixed"
+            "kind": "preposition"
           },
           "variants": [
             {
@@ -48594,8 +50061,177 @@
               "hebrewWithNiqqud": "אַחֲרֵי"
             }
           ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחריי",
+              "hebrewWithNiqqud": "אַחֲרַי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחריך",
+              "hebrewWithNiqqud": "אַחֲרֶיךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחרייך",
+              "hebrewWithNiqqud": "אַחֲרַיִךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחריו",
+              "hebrewWithNiqqud": "אַחֲרָיו"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחריה",
+              "hebrewWithNiqqud": "אַחֲרֶיהָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחרינו",
+              "hebrewWithNiqqud": "אַחֲרֵינוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחריכם",
+              "hebrewWithNiqqud": "אַחֲרֵיכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחריכן",
+              "hebrewWithNiqqud": "אַחֲרֵיכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחריהם",
+              "hebrewWithNiqqud": "אַחֲרֵיהֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אחריהן",
+              "hebrewWithNiqqud": "אַחֲרֵיהֶן"
+            }
+          ]
         }
-      ]
+      ],
+      "root": "א־ח־ר"
     },
     "word-653": {
       "lemma": "או",
@@ -55849,12 +57485,184 @@
         {
           "id": "fixed",
           "grammar": {
-            "kind": "fixed"
+            "kind": "preposition"
           },
           "variants": [
             {
               "hebrew": "חוץ מ־",
               "hebrewWithNiqqud": "חוּץ מִ־"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ ממני",
+              "hebrewWithNiqqud": "חוּץ מִמֶּנִּי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ ממך",
+              "hebrewWithNiqqud": "חוּץ מִמְּךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ ממך",
+              "hebrewWithNiqqud": "חוּץ מִמֵּךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ ממנו",
+              "hebrewWithNiqqud": "חוּץ מִמֶּנּוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ ממנה",
+              "hebrewWithNiqqud": "חוּץ מִמֶּנָּה"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ ממנו",
+              "hebrewWithNiqqud": "חוּץ מִמֶּנּוּ"
+            },
+            {
+              "hebrew": "חוץ מאיתנו",
+              "hebrewWithNiqqud": "חוּץ מֵאִתָּנוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ מכם",
+              "hebrewWithNiqqud": "חוּץ מִכֶּם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ מכן",
+              "hebrewWithNiqqud": "חוּץ מִכֶּן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ מהם",
+              "hebrewWithNiqqud": "חוּץ מֵהֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "חוץ מהן",
+              "hebrewWithNiqqud": "חוּץ מֵהֶן"
             }
           ]
         }
@@ -62809,6 +64617,174 @@
             {
               "hebrew": "להיות אצל",
               "hebrewWithNiqqud": "לִהְיוֹת אֵצֶל"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלי",
+              "hebrewWithNiqqud": "אֶצְלִי"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלך",
+              "hebrewWithNiqqud": "אֶצְלְךָ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלך",
+              "hebrewWithNiqqud": "אֶצְלֵךְ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלו",
+              "hebrewWithNiqqud": "אֶצְלוֹ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-singular",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "singular"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלה",
+              "hebrewWithNiqqud": "אֶצְלָהּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-1-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 1,
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלנו",
+              "hebrewWithNiqqud": "אֶצְלֵנוּ"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלכם",
+              "hebrewWithNiqqud": "אֶצְלְכֶם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-2-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 2,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלכן",
+              "hebrewWithNiqqud": "אֶצְלְכֶן"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-masculine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "masculine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלם",
+              "hebrewWithNiqqud": "אֶצְלָם"
+            }
+          ]
+        },
+        {
+          "id": "suffix-3-feminine-plural",
+          "grammar": {
+            "kind": "suffix",
+            "complement": {
+              "person": 3,
+              "gender": "feminine",
+              "number": "plural"
+            }
+          },
+          "variants": [
+            {
+              "hebrew": "אצלן",
+              "hebrewWithNiqqud": "אֶצְלָן"
             }
           ]
         }

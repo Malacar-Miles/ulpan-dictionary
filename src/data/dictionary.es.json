@@ -3056,6 +3056,26 @@
         "suffix-3-feminine-singular": {
           "pronunciations": ["shma"],
           "gloss": "su nombre (de ella)"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["shménu"],
+          "gloss": "nuestro nombre"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["shimchém"],
+          "gloss": "su nombre (de ustedes)"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["shimchén"],
+          "gloss": "su nombre (de ustedes)"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["shmam"],
+          "gloss": "su nombre (de ellos)"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["shman"],
+          "gloss": "su nombre (de ellas)"
         }
       }
     },
@@ -3080,6 +3100,26 @@
         "suffix-2-feminine-plural": {
           "pronunciations": ["shlomchén"],
           "gloss": "su bienestar (de ustedes)"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["shlomó"],
+          "gloss": "su bienestar (de él)"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["shlomá"],
+          "gloss": "su bienestar (de ella)"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["shloménu"],
+          "gloss": "nuestro bienestar"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["shlomám"],
+          "gloss": "su bienestar (de ellos)"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["shlomán"],
+          "gloss": "su bienestar (de ellas)"
         }
       }
     },
@@ -6501,13 +6541,44 @@
     "word-164": {
       "forms": {
         "phrase-1-singular": {
-          "pronunciations": ["yesh li"]
+          "pronunciations": ["yesh li"],
+          "gloss": "tengo"
         },
         "phrase-2-masculine-singular": {
-          "pronunciations": ["yesh lechá"]
+          "pronunciations": ["yesh lechá"],
+          "gloss": "tienes"
         },
         "phrase-2-feminine-singular": {
-          "pronunciations": ["yesh lach"]
+          "pronunciations": ["yesh lach"],
+          "gloss": "tienes"
+        },
+        "phrase-3-masculine-singular": {
+          "pronunciations": ["yesh lo"],
+          "gloss": "él tiene"
+        },
+        "phrase-3-feminine-singular": {
+          "pronunciations": ["yesh la"],
+          "gloss": "ella tiene"
+        },
+        "phrase-1-plural": {
+          "pronunciations": ["yesh lánu"],
+          "gloss": "tenemos"
+        },
+        "phrase-2-masculine-plural": {
+          "pronunciations": ["yesh lachém"],
+          "gloss": "ustedes tienen"
+        },
+        "phrase-2-feminine-plural": {
+          "pronunciations": ["yesh lachén"],
+          "gloss": "ustedes tienen"
+        },
+        "phrase-3-masculine-plural": {
+          "pronunciations": ["yesh lahém"],
+          "gloss": "ellos tienen"
+        },
+        "phrase-3-feminine-plural": {
+          "pronunciations": ["yesh lahén"],
+          "gloss": "ellas tienen"
         }
       }
     },
@@ -8370,6 +8441,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["al"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["alái"],
+          "gloss": "sobre mí"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["alécha"],
+          "gloss": "sobre ti"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["aláich"],
+          "gloss": "sobre ti"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["aláv"],
+          "gloss": "sobre él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["aléha"],
+          "gloss": "sobre ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["aléinu"],
+          "gloss": "sobre nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["aleichém"],
+          "gloss": "sobre ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["aleichén"],
+          "gloss": "sobre ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["aleihém"],
+          "gloss": "sobre ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["aleihén"],
+          "gloss": "sobre ellas"
         }
       }
     },
@@ -8377,6 +8488,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["al yad"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["al yadí"],
+          "gloss": "al lado de mí"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["al yadchá"],
+          "gloss": "al lado de ti"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["al yadéch"],
+          "gloss": "al lado de ti"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["al yadó"],
+          "gloss": "al lado de él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["al yadá"],
+          "gloss": "al lado de ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["al yadénu"],
+          "gloss": "al lado de nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["al yadchém"],
+          "gloss": "al lado de ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["al yadchén"],
+          "gloss": "al lado de ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["al yadám"],
+          "gloss": "al lado de ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["al yadán"],
+          "gloss": "al lado de ellas"
         }
       }
     },
@@ -8384,6 +8535,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["mul"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["mulí"],
+          "gloss": "frente a mí"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["mulchá"],
+          "gloss": "frente a ti"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["muléch"],
+          "gloss": "frente a ti"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["muló"],
+          "gloss": "frente a él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["mulá"],
+          "gloss": "frente a ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["mulénu"],
+          "gloss": "frente a nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["mulchém"],
+          "gloss": "frente a ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["mulchén"],
+          "gloss": "frente a ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["mulám"],
+          "gloss": "frente a ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["mulán"],
+          "gloss": "frente a ellas"
         }
       }
     },
@@ -8391,6 +8582,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["táchat"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["tachtái"],
+          "gloss": "debajo de mí"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["tachtécha"],
+          "gloss": "debajo de ti"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["tachtáich"],
+          "gloss": "debajo de ti"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["tachtáv"],
+          "gloss": "debajo de él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["tachtéha"],
+          "gloss": "debajo de ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["tachtéinu"],
+          "gloss": "debajo de nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["tachteichém"],
+          "gloss": "debajo de ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["tachteichén"],
+          "gloss": "debajo de ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["tachteihém"],
+          "gloss": "debajo de ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["tachteihén"],
+          "gloss": "debajo de ellas"
         }
       }
     },
@@ -8398,6 +8629,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["beyn"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["bení"],
+          "gloss": "entre … y yo"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["benchá"],
+          "gloss": "entre tú y …"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["benéch"],
+          "gloss": "entre tú y …"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["benó"],
+          "gloss": "entre él y …"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["bená"],
+          "gloss": "entre ella y …"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["benéinu"],
+          "gloss": "entre nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["beneichém"],
+          "gloss": "entre ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["beneichén"],
+          "gloss": "entre ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["beneihém"],
+          "gloss": "entre ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["beneihén"],
+          "gloss": "entre ellas"
         }
       }
     },
@@ -9225,6 +9496,46 @@
       "forms": {
         "preposition": {
           "pronunciations": ["bli"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["biladái"],
+          "gloss": "sin mí"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["biladécha"],
+          "gloss": "sin ti"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["biladáich"],
+          "gloss": "sin ti"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["biladáv"],
+          "gloss": "sin él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["biladéha"],
+          "gloss": "sin ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["biladéinu"],
+          "gloss": "sin nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["biladeichém"],
+          "gloss": "sin ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["biladeichén"],
+          "gloss": "sin ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["biladeihém"],
+          "gloss": "sin ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["biladeihén"],
+          "gloss": "sin ellas"
         }
       }
     },
@@ -12966,6 +13277,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["lifnéi"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["lefanái"],
+          "gloss": "delante de mí"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["lefanécha"],
+          "gloss": "delante de ti"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["lefanáich"],
+          "gloss": "delante de ti"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["lefanáv"],
+          "gloss": "delante de él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["lefanéha"],
+          "gloss": "delante de ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["lefanéinu"],
+          "gloss": "delante de nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["lifneichém"],
+          "gloss": "delante de ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["lifneichén"],
+          "gloss": "delante de ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["lifneihém"],
+          "gloss": "delante de ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["lifneihén"],
+          "gloss": "delante de ellas"
         }
       }
     },
@@ -12973,6 +13324,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["acharéi"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["acharái"],
+          "gloss": "después de mí"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["acharécha"],
+          "gloss": "después de ti"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["acharáich"],
+          "gloss": "después de ti"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["acharáv"],
+          "gloss": "después de él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["acharéha"],
+          "gloss": "después de ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["acharéinu"],
+          "gloss": "después de nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["achareichém"],
+          "gloss": "después de ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["achareichén"],
+          "gloss": "después de ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["achareihém"],
+          "gloss": "después de ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["achareihén"],
+          "gloss": "después de ellas"
         }
       }
     },
@@ -14776,6 +15167,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["chuz mi"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["chuz miméni"],
+          "gloss": "excepto yo"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["chuz mimchá"],
+          "gloss": "excepto tú"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["chuz miméch"],
+          "gloss": "excepto tú"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["chuz miménu"],
+          "gloss": "excepto él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["chuz miména"],
+          "gloss": "excepto ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["chuz miménu", "chuz meitánu"],
+          "gloss": "excepto nosotros/as"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["chuz mikém"],
+          "gloss": "excepto ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["chuz mikén"],
+          "gloss": "excepto ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["chuz mehém"],
+          "gloss": "excepto ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["chuz mehén"],
+          "gloss": "excepto ellas"
         }
       }
     },
@@ -16543,6 +16974,46 @@
         "phrase": {
           "pronunciations": ["lihyót ézel"],
           "gloss": "estar en casa de alguien o en su consulta"
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ezlí"],
+          "gloss": "en mi casa"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["ezlechá"],
+          "gloss": "en tu casa"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ezléch"],
+          "gloss": "en tu casa"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ezló"],
+          "gloss": "en casa de él"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["ezlá"],
+          "gloss": "en casa de ella"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["ezlénu"],
+          "gloss": "en nuestra casa"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["ezlechém"],
+          "gloss": "en casa de ustedes"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["ezlechén"],
+          "gloss": "en casa de ustedes"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["ezlám"],
+          "gloss": "en casa de ellos"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["ezlán"],
+          "gloss": "en casa de ellas"
         }
       }
     },

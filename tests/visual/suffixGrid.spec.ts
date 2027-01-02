@@ -60,7 +60,7 @@ for (const locale of ['en', 'es', 'ru'] as const) {
   });
 }
 
-test('keeps base forms, partial paradigms and separate third-person plurals', async ({ page }) => {
+test('keeps base forms and separate third-person plurals', async ({ page }) => {
   await page.goto('/');
   const search = page.getByRole('searchbox');
   const grid = page.locator('[data-suffix-grid]').first();
@@ -75,11 +75,16 @@ test('keeps base forms, partial paradigms and separate third-person plurals', as
     await expect(grid.locator('mark')).toHaveText(form);
     await expect(grid.getByText('—', { exact: true })).toHaveCount(0);
   }
-  await search.fill('שלומכן');
-  await expect(grid.getByText('—', { exact: true })).toHaveCount(1);
+  for (const form of ['שלומכן', 'יש להם', 'אצלכם', 'חוץ מאיתנו']) {
+    await search.fill(form);
+    const match = page.locator('[data-suffix-grid]').filter({ hasText: form }).first();
+    await expect(match).toBeVisible();
+    await expect(match.locator(':scope > div > div')).toHaveCount(10);
+    await expect(match.getByText('—', { exact: true })).toHaveCount(0);
+  }
   await search.fill('שמות');
   const names = page.locator('[data-suffix-grid]').filter({ hasText: 'שמי' }).first();
-  await expect(names.locator('bdi')).toHaveCount(5);
+  await expect(names.locator('bdi')).toHaveCount(10);
   await expect(names.locator('..').getByText('שמות', { exact: true })).toBeVisible();
-  await expect(names.locator(':scope > div')).toHaveCount(1);
+  await expect(names.locator(':scope > div')).toHaveCount(2);
 });

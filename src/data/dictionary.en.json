@@ -3056,6 +3056,26 @@
         "suffix-3-feminine-singular": {
           "pronunciations": ["shmah"],
           "gloss": "her name"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["SHMEH-noo"],
+          "gloss": "our name"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["sheem-KHEHM"],
+          "gloss": "your name (plural)"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["sheem-KHEHN"],
+          "gloss": "your name (plural)"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["shmahm"],
+          "gloss": "their name"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["shmahn"],
+          "gloss": "their name"
         }
       }
     },
@@ -3080,6 +3100,26 @@
         "suffix-2-feminine-plural": {
           "pronunciations": ["shlohm-KHEHN"],
           "gloss": "how you’re doing"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["shloh-MOH"],
+          "gloss": "how he’s doing"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["shloh-MAH"],
+          "gloss": "how she’s doing"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["shloh-MEH-noo"],
+          "gloss": "how we’re doing"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["shloh-MAHM"],
+          "gloss": "how they’re doing"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["shloh-MAHN"],
+          "gloss": "how they’re doing"
         }
       }
     },
@@ -6501,13 +6541,44 @@
     "word-164": {
       "forms": {
         "phrase-1-singular": {
-          "pronunciations": ["yehsh lee"]
+          "pronunciations": ["yehsh lee"],
+          "gloss": "I have"
         },
         "phrase-2-masculine-singular": {
-          "pronunciations": ["yehsh leh-KHAH"]
+          "pronunciations": ["yehsh leh-KHAH"],
+          "gloss": "you have"
         },
         "phrase-2-feminine-singular": {
-          "pronunciations": ["yehsh lahkh"]
+          "pronunciations": ["yehsh lahkh"],
+          "gloss": "you have"
+        },
+        "phrase-3-masculine-singular": {
+          "pronunciations": ["yehsh loh"],
+          "gloss": "he has"
+        },
+        "phrase-3-feminine-singular": {
+          "pronunciations": ["yehsh lah"],
+          "gloss": "she has"
+        },
+        "phrase-1-plural": {
+          "pronunciations": ["yehsh LAH-noo"],
+          "gloss": "we have"
+        },
+        "phrase-2-masculine-plural": {
+          "pronunciations": ["yehsh lah-KHEHM"],
+          "gloss": "you have (plural)"
+        },
+        "phrase-2-feminine-plural": {
+          "pronunciations": ["yehsh lah-KHEHN"],
+          "gloss": "you have (plural)"
+        },
+        "phrase-3-masculine-plural": {
+          "pronunciations": ["yehsh lah-HEHM"],
+          "gloss": "they have"
+        },
+        "phrase-3-feminine-plural": {
+          "pronunciations": ["yehsh lah-HEHN"],
+          "gloss": "they have"
         }
       }
     },
@@ -8370,6 +8441,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["ahl"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ah-LEYE"],
+          "gloss": "on me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["ah-LEH-khah"],
+          "gloss": "on you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ah-LAH-yeekh"],
+          "gloss": "on you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ah-LAHV"],
+          "gloss": "on him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["ah-LEH-hah"],
+          "gloss": "on her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["ah-LAY-noo"],
+          "gloss": "on us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["ah-lay-KHEHM"],
+          "gloss": "on you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["ah-lay-KHEHN"],
+          "gloss": "on you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["ah-lay-HEHM"],
+          "gloss": "on them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["ah-lay-HEHN"],
+          "gloss": "on them"
         }
       }
     },
@@ -8377,6 +8488,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["ahl yahd"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ahl yah-DEE"],
+          "gloss": "next to me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["ahl yahd-KHAH"],
+          "gloss": "next to you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ahl yah-DEHKH"],
+          "gloss": "next to you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ahl yah-DOH"],
+          "gloss": "next to him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["ahl yah-DAH"],
+          "gloss": "next to her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["ahl yah-DEH-noo"],
+          "gloss": "next to us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["ahl yahd-KHEHM"],
+          "gloss": "next to you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["ahl yahd-KHEHN"],
+          "gloss": "next to you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["ahl yah-DAHM"],
+          "gloss": "next to them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["ahl yah-DAHN"],
+          "gloss": "next to them"
         }
       }
     },
@@ -8384,6 +8535,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["mool"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["moo-LEE"],
+          "gloss": "opposite me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["mool-KHAH"],
+          "gloss": "opposite you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["moo-LEHKH"],
+          "gloss": "opposite you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["moo-LOH"],
+          "gloss": "opposite him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["moo-LAH"],
+          "gloss": "opposite her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["moo-LEH-noo"],
+          "gloss": "opposite us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["mool-KHEHM"],
+          "gloss": "opposite you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["mool-KHEHN"],
+          "gloss": "opposite you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["moo-LAHM"],
+          "gloss": "opposite them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["moo-LAHN"],
+          "gloss": "opposite them"
         }
       }
     },
@@ -8391,6 +8582,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["TAH-khaht"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["tahkh-TEYE"],
+          "gloss": "under me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["tahkh-TEH-khah"],
+          "gloss": "under you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["tahkh-TAH-yeekh"],
+          "gloss": "under you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["tahkh-TAHV"],
+          "gloss": "under him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["tahkh-TEH-hah"],
+          "gloss": "under her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["tahkh-TAY-noo"],
+          "gloss": "under us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["tahkh-tay-KHEHM"],
+          "gloss": "under you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["tahkh-tay-KHEHN"],
+          "gloss": "under you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["tahkh-tay-HEHM"],
+          "gloss": "under them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["tahkh-tay-HEHN"],
+          "gloss": "under them"
         }
       }
     },
@@ -8398,6 +8629,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["bayn"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["beh-NEE"],
+          "gloss": "between me and …"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["behn-KHAH"],
+          "gloss": "between you and …"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["beh-NEHKH"],
+          "gloss": "between you and …"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["beh-NOH"],
+          "gloss": "between him and …"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["beh-NAH"],
+          "gloss": "between her and …"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["beh-NAY-noo"],
+          "gloss": "between us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["beh-nay-KHEHM"],
+          "gloss": "between you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["beh-nay-KHEHN"],
+          "gloss": "between you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["beh-nay-HEHM"],
+          "gloss": "between them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["beh-nay-HEHN"],
+          "gloss": "between them"
         }
       }
     },
@@ -9225,6 +9496,46 @@
       "forms": {
         "preposition": {
           "pronunciations": ["blee"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["beel-ah-DEYE"],
+          "gloss": "without me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["beel-ah-DEH-khah"],
+          "gloss": "without you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["beel-ah-DAH-yeekh"],
+          "gloss": "without you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["beel-ah-DAHV"],
+          "gloss": "without him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["beel-ah-DEH-hah"],
+          "gloss": "without her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["beel-ah-DAY-noo"],
+          "gloss": "without us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["beel-ah-day-KHEHM"],
+          "gloss": "without you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["beel-ah-day-KHEHN"],
+          "gloss": "without you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["beel-ah-day-HEHM"],
+          "gloss": "without them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["beel-ah-day-HEHN"],
+          "gloss": "without them"
         }
       }
     },
@@ -12966,6 +13277,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["leef-NAY"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["leh-fah-NEYE"],
+          "gloss": "before me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["leh-fah-NEH-khah"],
+          "gloss": "before you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["leh-fah-NAH-yeekh"],
+          "gloss": "before you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["leh-fah-NAHV"],
+          "gloss": "before him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["leh-fah-NEH-hah"],
+          "gloss": "before her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["leh-fah-NAY-noo"],
+          "gloss": "before us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["leef-nay-KHEHM"],
+          "gloss": "before you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["leef-nay-KHEHN"],
+          "gloss": "before you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["leef-nay-HEHM"],
+          "gloss": "before them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["leef-nay-HEHN"],
+          "gloss": "before them"
         }
       }
     },
@@ -12973,6 +13324,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["ah-khah-RAY"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ah-khah-REYE"],
+          "gloss": "after me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["ah-khah-REH-khah"],
+          "gloss": "after you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ah-khah-RAH-yeekh"],
+          "gloss": "after you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ah-khah-RAHV"],
+          "gloss": "after him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["ah-khah-REH-hah"],
+          "gloss": "after her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["ah-khah-RAY-noo"],
+          "gloss": "after us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["ah-khah-ray-KHEHM"],
+          "gloss": "after you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["ah-khah-ray-KHEHN"],
+          "gloss": "after you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["ah-khah-ray-HEHM"],
+          "gloss": "after them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["ah-khah-ray-HEHN"],
+          "gloss": "after them"
         }
       }
     },
@@ -14776,6 +15167,46 @@
       "forms": {
         "fixed": {
           "pronunciations": ["khoots mee"]
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["khoots mee-MEH-nee"],
+          "gloss": "except me"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["khoots meem-KHAH"],
+          "gloss": "except you"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["khoots mee-MEHKH"],
+          "gloss": "except you"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["khoots mee-MEH-noo"],
+          "gloss": "except him"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["khoots mee-MEH-nah"],
+          "gloss": "except her"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["khoots mee-MEH-noo", "khoots meh-ee-TAH-noo"],
+          "gloss": "except us"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["khoots mee-KEHM"],
+          "gloss": "except you"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["khoots mee-KEHN"],
+          "gloss": "except you"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["khoots meh-HEHM"],
+          "gloss": "except them"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["khoots meh-HEHN"],
+          "gloss": "except them"
         }
       }
     },
@@ -16543,6 +16974,46 @@
         "phrase": {
           "pronunciations": ["leeh-YOHT EH-tsehl"],
           "gloss": "to be at someone’s place or office"
+        },
+        "suffix-1-singular": {
+          "pronunciations": ["ehts-LEE"],
+          "gloss": "at my place"
+        },
+        "suffix-2-masculine-singular": {
+          "pronunciations": ["ehts-leh-KHAH"],
+          "gloss": "at your place"
+        },
+        "suffix-2-feminine-singular": {
+          "pronunciations": ["ehts-LEHKH"],
+          "gloss": "at your place"
+        },
+        "suffix-3-masculine-singular": {
+          "pronunciations": ["ehts-LOH"],
+          "gloss": "at his place"
+        },
+        "suffix-3-feminine-singular": {
+          "pronunciations": ["ehts-LAH"],
+          "gloss": "at her place"
+        },
+        "suffix-1-plural": {
+          "pronunciations": ["ehts-LEH-noo"],
+          "gloss": "at our place"
+        },
+        "suffix-2-masculine-plural": {
+          "pronunciations": ["ehts-leh-KHEHM"],
+          "gloss": "at your place"
+        },
+        "suffix-2-feminine-plural": {
+          "pronunciations": ["ehts-leh-KHEHN"],
+          "gloss": "at your place"
+        },
+        "suffix-3-masculine-plural": {
+          "pronunciations": ["ehts-LAHM"],
+          "gloss": "at their place"
+        },
+        "suffix-3-feminine-plural": {
+          "pronunciations": ["ehts-LAHN"],
+          "gloss": "at their place"
         }
       }
     },
